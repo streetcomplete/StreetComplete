@@ -18,13 +18,17 @@ import androidx.compose.runtime.saveable.rememberSerializable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.data.osm.osmquests.Answer
 import de.westnordost.streetcomplete.data.osm.osmquests.QuestAction
 import de.westnordost.streetcomplete.quests.steps_ramp.StepsRamp.BICYCLE
 import de.westnordost.streetcomplete.quests.steps_ramp.StepsRamp.STROLLER
 import de.westnordost.streetcomplete.quests.steps_ramp.StepsRamp.WHEELCHAIR
-import de.westnordost.streetcomplete.resources.*
+import de.westnordost.streetcomplete.resources.Res
+import de.westnordost.streetcomplete.resources.quest_generic_confirmation_no
+import de.westnordost.streetcomplete.resources.quest_multiselect_hint
+import de.westnordost.streetcomplete.resources.quest_steps_ramp_separate_wheelchair
+import de.westnordost.streetcomplete.resources.quest_steps_ramp_separate_wheelchair_confirm
+import de.westnordost.streetcomplete.resources.quest_steps_ramp_separate_wheelchair_decline
 import de.westnordost.streetcomplete.ui.common.dialogs.AlertDialog
 import de.westnordost.streetcomplete.ui.common.item_select.ImageWithLabel
 import de.westnordost.streetcomplete.ui.common.item_select.ItemsSelectGrid
@@ -34,7 +38,7 @@ import org.jetbrains.compose.resources.stringResource
 
 @Composable
 fun AddStepsRampForm(
-    on: (QuestAction<StepsRampAnswer>) -> Unit
+    on: (QuestAction<StepsRampAnswer>) -> Unit,
 ) {
     val items = StepsRamp.entries
     var selectedItems by rememberSerializable { mutableStateOf<Set<StepsRamp>>(emptySet()) }
@@ -48,13 +52,15 @@ fun AddStepsRampForm(
             if (selectedItems.contains(WHEELCHAIR)) {
                 confirmWheelchairRampIsSeparate = true
             } else {
-                on(Answer(
-                    StepsRampAnswer(
-                        bicycleRamp = selectedItems.contains(BICYCLE),
-                        strollerRamp = selectedItems.contains(STROLLER),
-                        wheelchairRamp = WheelchairRampStatus.NO
+                on(
+                    Answer(
+                        StepsRampAnswer(
+                            bicycleRamp = selectedItems.contains(BICYCLE),
+                            strollerRamp = selectedItems.contains(STROLLER),
+                            wheelchairRamp = WheelchairRampStatus.NO
+                        )
                     )
-                ))
+                )
             }
         },
     ) {
@@ -66,7 +72,9 @@ fun AddStepsRampForm(
                 Text(stringResource(Res.string.quest_multiselect_hint))
             }
             ItemsSelectGrid(
-                columns = SimpleGridCells.Fixed(2),
+                config = {
+                    repeat(2) { column(1.fr) }
+                },
                 items = StepsRamp.entries,
                 selectedItems = selectedItems,
                 onSelect = { item, selected ->
@@ -90,15 +98,17 @@ fun AddStepsRampForm(
         WheelchairRampIsSeparateDialog(
             onDismissRequest = { confirmWheelchairRampIsSeparate = false },
             onAnswer = { isSeparate ->
-                on(Answer(
-                    StepsRampAnswer(
-                        bicycleRamp = selectedItems.contains(BICYCLE),
-                        strollerRamp = selectedItems.contains(STROLLER),
-                        wheelchairRamp =
-                            if (isSeparate) WheelchairRampStatus.SEPARATE
-                            else WheelchairRampStatus.YES
+                on(
+                    Answer(
+                        StepsRampAnswer(
+                            bicycleRamp = selectedItems.contains(BICYCLE),
+                            strollerRamp = selectedItems.contains(STROLLER),
+                            wheelchairRamp =
+                                if (isSeparate) WheelchairRampStatus.SEPARATE
+                                else WheelchairRampStatus.YES
+                        )
                     )
-                ))
+                )
             }
         )
     }

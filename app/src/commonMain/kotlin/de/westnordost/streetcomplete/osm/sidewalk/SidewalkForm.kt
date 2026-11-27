@@ -6,7 +6,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.osm.Sides
 import de.westnordost.streetcomplete.ui.common.dialogs.SimpleItemSelectDialog
 import de.westnordost.streetcomplete.ui.common.item_select.ImageWithLabel
@@ -51,7 +50,7 @@ fun SidewalkForm(
         val selectableItems = remember { listOf(Sidewalk.YES, Sidewalk.NO, Sidewalk.SEPARATE) }
         SimpleItemSelectDialog(
             onDismissRequest = { showPickerForSide = null },
-            columns = SimpleGridCells.Fixed(3),
+            gridConfig = { repeat(3) { column(1.fr) } },
             items = selectableItems,
             onSelected = { sidewalk ->
                 onValueChanged(

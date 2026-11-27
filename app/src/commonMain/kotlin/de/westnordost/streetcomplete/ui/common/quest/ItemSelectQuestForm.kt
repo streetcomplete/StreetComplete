@@ -16,7 +16,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.data.osm.osmquests.Answer
 import de.westnordost.streetcomplete.data.osm.osmquests.QuestAction
 import de.westnordost.streetcomplete.data.preferences.Preferences
@@ -79,7 +78,7 @@ inline fun <reified I> ItemSelectQuestForm(
                 Text(stringResource(Res.string.quest_roofShape_select_one))
             }
             ItemSelectGrid(
-                columns = SimpleGridCells.Fixed(itemsPerRow),
+                config = { repeat(itemsPerRow) { column(1.fr) } },
                 items = reorderedItems,
                 selectedItem = selectedItem,
                 onSelect = { selectedItem = it },

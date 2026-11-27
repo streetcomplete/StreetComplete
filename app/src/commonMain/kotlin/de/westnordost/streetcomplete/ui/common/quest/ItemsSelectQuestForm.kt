@@ -17,18 +17,17 @@ import androidx.compose.runtime.saveable.rememberSerializable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.data.osm.osmquests.Answer
 import de.westnordost.streetcomplete.data.osm.osmquests.QuestAction
 import de.westnordost.streetcomplete.data.preferences.Preferences
 import de.westnordost.streetcomplete.data.preferences.addLastPicked
 import de.westnordost.streetcomplete.data.preferences.getLastPicked
-import de.westnordost.streetcomplete.resources.*
+import de.westnordost.streetcomplete.resources.Res
+import de.westnordost.streetcomplete.resources.quest_multiselect_hint
 import de.westnordost.streetcomplete.ui.common.item_select.ItemsSelectGrid
 import de.westnordost.streetcomplete.util.takeFavorites
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
-import kotlin.collections.plus
 
 /** Quest form that lets the user select several items from a set of [items], displayed in a grid
  *  with a width of [itemsPerRow].
@@ -79,7 +78,9 @@ inline fun <reified I> ItemsSelectQuestForm(
                 Text(stringResource(Res.string.quest_multiselect_hint))
             }
             ItemsSelectGrid(
-                columns = SimpleGridCells.Fixed(itemsPerRow),
+                config = {
+                    repeat(itemsPerRow) { column(1.fr) }
+                },
                 items = reorderedItems,
                 selectedItems = selectedItems,
                 onSelect = { item, selected ->

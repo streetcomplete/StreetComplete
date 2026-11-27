@@ -10,19 +10,16 @@ import androidx.compose.material.MaterialTheme
 import androidx.compose.material.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.runtime.MutableState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.data.osm.mapdata.Element
 import de.westnordost.streetcomplete.data.osm.osmquests.Answer
 import de.westnordost.streetcomplete.data.osm.osmquests.QuestAction
 import de.westnordost.streetcomplete.resources.*
-import de.westnordost.streetcomplete.screens.settings.presets.EditTypePresetSelection
 import de.westnordost.streetcomplete.ui.common.dialogs.AreYouSureDialog
 import de.westnordost.streetcomplete.ui.common.item_select.ImageWithLabel
 import de.westnordost.streetcomplete.ui.common.item_select.ItemsSelectGrid
@@ -65,7 +62,9 @@ fun AddRecyclingContainerMaterialsForm(
                 Text(stringResource(Res.string.quest_multiselect_hint))
             }
             ItemsSelectGrid(
-                columns = SimpleGridCells.Fixed(4),
+                config = {
+                    repeat(4) { column(1.fr) }
+                },
                 items = RecyclingMaterial.entries,
                 selectedItems = selectedItems,
                 onSelect = { item, selected ->

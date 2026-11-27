@@ -34,7 +34,6 @@ import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.osm.street_parking.ParkingOrientation
 import de.westnordost.streetcomplete.osm.street_parking.ParkingPosition
 import de.westnordost.streetcomplete.osm.street_parking.StreetParking
@@ -153,7 +152,9 @@ fun StreetParkingSelectionDialog(
     modifier: Modifier = Modifier,
 ) {
     ItemSelectGrid(
-        columns = SimpleGridCells.Fixed(2),
+        config = {
+            repeat(2) { column(1.fr) }
+        },
         items = StreetParkingSelection.entries,
         selectedItem = null,
         onSelect = { if (it != null) onSelect(it) },
@@ -181,7 +182,9 @@ fun StreetParkingSelectionDialog(
     }
 
     ItemSelectGrid(
-        columns = SimpleGridCells.Fixed(2),
+        config = {
+            repeat(2) { column(1.fr) }
+        },
         items = parkingPositionAndOrientations,
         selectedItem = null,
         onSelect = { if (it != null) onSelect(it) },
