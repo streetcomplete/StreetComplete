@@ -93,7 +93,11 @@ mokkery {
 kotlin {
     android {
         namespace = "de.westnordost.streetcomplete"
-        compileSdk = 37
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 1
+            }
+        }
         minSdk = 25
 
         androidResources {
