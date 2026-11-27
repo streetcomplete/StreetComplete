@@ -5,7 +5,6 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.targets.native.tasks.KotlinNativeSimulatorTest
 import java.io.FileWriter
 
-
 /** App version name */
 val appVersionName = "64.1"
 
@@ -225,12 +224,6 @@ kotlin {
                 // Map
                 implementation(libs.maplibre.compose)
 
-                // non-lazy grid
-                // NOTE: might replace with
-                // https://developer.android.com/develop/ui/compose/layouts/adaptive/grid
-                // when that API is not experimental anymore
-                implementation(libs.compose.grid)
-
                 // reorderable lists (raw Compose API is pretty complicated)
                 implementation(libs.reorderable)
 
@@ -352,7 +345,8 @@ tasks.register<UpdateContributorStatisticsTask>("updateContributorStatistics") {
     )
     val skipWords = listOf("lint", "linter", "reorder imports", "organize imports")
     skipCommitRegex = Regex(".*\\b(${skipWords.joinToString("|")})\\b.*", RegexOption.IGNORE_CASE)
-    targetFile = projectDir.resolve("src/commonMain/composeResources/files/credits_contributors.yml")
+    targetFile =
+        projectDir.resolve("src/commonMain/composeResources/files/credits_contributors.yml")
     // gradle, py, bat, java and mjs don't exist anymore in this repo but they used to
     codeFileRegex = Regex(".*\\.(java|kt|kts|py|gradle|bat|mjs)$")
     /* photos, illustrations, sounds ... but not YAML, JSON, ... because most of these are updated
@@ -426,7 +420,8 @@ tasks.register<UpdateAppTranslationCompletenessTask>("updateTranslationCompleten
     mustIncludeLanguagePercentage = 90
     apiToken = properties["app.streetcomplete.POEditorAPIToken"] as String
     projectId = poEditorProjectId
-    targetFiles = { projectDir.resolve("src/commonMain/composeResources/values-$it/translation_info.xml") }
+    targetFiles =
+        { projectDir.resolve("src/commonMain/composeResources/values-$it/translation_info.xml") }
 }
 
 tasks.register<UpdateInfoPlistTranslationsTask>("updateIosTranslations") {
