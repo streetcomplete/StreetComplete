@@ -24,7 +24,7 @@ class AddCrossingIsland : OsmElementQuestType<Boolean> {
           highway = crossing
           and foot != no
           and !crossing:island
-          and crossing != island
+          and crossing !~ island|informal
           and crossing:continuous != yes
     """.toElementFilterExpression() }
 
