@@ -35,7 +35,7 @@ fun LazyQuestColumn(
     LazyColumn(
         state = listState,
         contentPadding = contentPadding,
-        modifier = modifier.scrollbar(listState, contentPadding = contentPadding),
+        modifier = modifier.scrollbar(listState),
     ) {
         items(items, key = { it -> it.name }) { item ->
             Column(Modifier

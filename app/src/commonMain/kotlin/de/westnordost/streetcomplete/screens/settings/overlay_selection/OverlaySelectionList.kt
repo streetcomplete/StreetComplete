@@ -51,17 +51,14 @@ fun OverlaySelectionList(
             top = contentPadding.calculateTopPadding(),
             end = contentPadding.calculateEndPadding(layoutDirection)
         ))
-
-        val listPadding = PaddingValues(
-            start = contentPadding.calculateStartPadding(layoutDirection),
-            end = contentPadding.calculateEndPadding(layoutDirection),
-            bottom = contentPadding.calculateBottomPadding()
-        )
-
         LazyColumn(
             state = listState,
-            contentPadding = listPadding,
-            modifier = Modifier.scrollbar(listState, contentPadding = listPadding)
+            contentPadding = PaddingValues(
+                start = contentPadding.calculateStartPadding(layoutDirection),
+                end = contentPadding.calculateEndPadding(layoutDirection),
+                bottom = contentPadding.calculateBottomPadding()
+            ),
+            modifier = Modifier.scrollbar(listState)
         ) {
             itemsIndexed(items) { index, item ->
                 Column {

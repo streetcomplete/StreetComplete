@@ -139,7 +139,7 @@ private fun LocaleSelectionList(
     LazyColumn(
         state = listState,
         contentPadding = contentPadding,
-        modifier = modifier.scrollbar(listState, contentPadding = contentPadding),
+        modifier = modifier.scrollbar(listState),
     ) {
         items(locales, key = { it?.toLanguageTag().orEmpty() }) { locale ->
             val isSelected = selectedLocale == locale
