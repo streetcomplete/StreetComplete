@@ -16,6 +16,7 @@ import de.westnordost.streetcomplete.util.ktx.nowAsEpochMilliseconds
 import dev.mokkery.answering.returns
 import dev.mokkery.every
 import dev.mokkery.matcher.any
+import dev.mokkery.matcher.matches
 import dev.mokkery.mock
 import dev.mokkery.verify
 import kotlin.test.BeforeTest
@@ -104,6 +105,29 @@ class ElementEditsControllerImplTest {
         verify { db.markSynced(edit0Synced.id) }
         verify { idProvider.updateIds(updates.idUpdates) }
         verify { listener.onSyncedEdit(edit0Synced) }
+    }
+
+    @Test fun `add edit based on element whose temporary id was already replaced on upload`() {
+        // node -1 has been uploaded and is now node 2
+        every { elementsDb.getAllByElement(NODE, -1) } returns listOf()
+        ctrl.markSynced(edit(), MapDataUpdates(idUpdates = listOf(ElementIdUpdate(NODE, -1, 2))))
+
+        // then, an edit that is still based on node -1 is added
+        val action = mock<ElementEditAction>()
+        every { action.elementKeys } returns listOf(ElementKey(NODE, -1))
+
+        val actionNew = mock<ElementEditAction>()
+        every { actionNew.elementKeys } returns listOf(ElementKey(NODE, 2))
+        every { actionNew.newElementsCount } returns NewElementsCount(0, 0, 0)
+
+        every { action.idsUpdatesApplied(mapOf(ElementKey(NODE, -1) to 2L)) } returns actionNew
+
+        ctrl.add(QUEST_TYPE, pGeom(), "test", action, true)
+
+        // it must be added with node 2 instead
+        verify { db.put(matches { it.action == actionNew }) }
+        verify { elementsDb.put(any(), listOf(ElementKey(NODE, 2))) }
+        verify { listener.onAddedEdit(matches { it.action == actionNew }) }
     }
 
     @Test fun `undo unsynced`() {
