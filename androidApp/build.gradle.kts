@@ -8,7 +8,11 @@ plugins {
 
 android {
     namespace = "de.westnordost.streetcomplete.app"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "de.westnordost.streetcomplete"

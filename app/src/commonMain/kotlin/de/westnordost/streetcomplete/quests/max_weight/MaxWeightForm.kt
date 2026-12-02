@@ -17,7 +17,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.intl.Locale
 import androidx.compose.ui.unit.dp
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.data.meta.WeightMeasurementUnit
 import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.ui.common.Button2
@@ -80,7 +79,7 @@ fun MaxWeightForm(
     if (showSelectionDialog) {
         SimpleItemSelectDialog(
             onDismissRequest = { showSelectionDialog = false },
-            columns = SimpleGridCells.Fixed(2),
+            gridConfig = { repeat(2) { column(1.fr) } },
             items = selectableWeightRestrictions,
             onSelected = { onSignAdded(it) },
             itemContent = { Image(painterResource(it.getIcon(countryCode)), null) }

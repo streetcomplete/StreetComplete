@@ -24,7 +24,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.Hyphens
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.data.overlays.Action
 import de.westnordost.streetcomplete.data.preferences.Preferences
 import de.westnordost.streetcomplete.data.preferences.addLastPicked
@@ -127,7 +126,7 @@ inline fun <reified I> ItemPairSelectOverlayForm(
     if (expandedIndex != -1) {
         SimpleItemSelectDialog(
             onDismissRequest = { expandedIndex = -1 },
-            columns = SimpleGridCells.Fixed(itemsPerRow),
+            gridConfig = { repeat(itemsPerRow) { column(1.fr) } },
             items = items,
             onSelected = {
                 selectedItemPair = Pair(

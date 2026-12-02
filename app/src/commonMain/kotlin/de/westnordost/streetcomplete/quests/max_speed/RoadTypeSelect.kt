@@ -10,7 +10,6 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.ui.common.item_select.ImageWithLabel
 import de.westnordost.streetcomplete.ui.common.item_select.ItemSelectGrid
@@ -41,7 +40,9 @@ fun RoadTypeSelect(
             )
         }
         ItemSelectGrid(
-            columns = SimpleGridCells.Fixed(cells),
+            config = {
+                repeat(cells) { column(1.fr) }
+            },
             items = selectable,
             selectedItem = roadType,
             onSelect = onRoadType,

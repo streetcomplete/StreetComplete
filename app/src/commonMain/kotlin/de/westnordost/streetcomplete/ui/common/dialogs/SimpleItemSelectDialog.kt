@@ -1,6 +1,7 @@
 package de.westnordost.streetcomplete.ui.common.dialogs
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.GridConfigurationScope
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -14,7 +15,6 @@ import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.ui.common.item_select.ItemSelectGrid
 import de.westnordost.streetcomplete.ui.ktx.fadingVerticalScrollEdges
@@ -25,7 +25,7 @@ import org.jetbrains.compose.resources.stringResource
 @Composable
 fun <I> SimpleItemSelectDialog(
     onDismissRequest: () -> Unit,
-    columns: SimpleGridCells,
+    gridConfig: GridConfigurationScope.() -> Unit,
     items: List<I>,
     onSelected: (item: I) -> Unit,
     modifier: Modifier = Modifier,
@@ -56,7 +56,7 @@ fun <I> SimpleItemSelectDialog(
                     .padding(horizontal = 24.dp),
                 ) {
                     ItemSelectGrid(
-                        columns = columns,
+                        config = gridConfig,
                         items = items,
                         selectedItem = null,
                         onSelect = { if (it != null) select(it) },

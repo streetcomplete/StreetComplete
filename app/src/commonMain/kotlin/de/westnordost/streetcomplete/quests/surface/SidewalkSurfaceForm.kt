@@ -6,7 +6,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.osm.Sides
 import de.westnordost.streetcomplete.osm.surface.Surface
 import de.westnordost.streetcomplete.osm.surface.icon
@@ -75,7 +74,7 @@ import org.jetbrains.compose.resources.stringResource
     showPickerForSide?.let { side ->
         SimpleItemSelectDialog(
             onDismissRequest = { showPickerForSide = null },
-            columns = SimpleGridCells.Fixed(3),
+            gridConfig = { repeat(3) { column(1.fr) } },
             items = Surface.getSelectableValuesForWays(countryCode),
             onSelected = { surface ->
                 onValueChanged(when (side) {

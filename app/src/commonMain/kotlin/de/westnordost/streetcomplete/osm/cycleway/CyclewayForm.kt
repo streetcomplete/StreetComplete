@@ -7,7 +7,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import com.cheonjaeung.compose.grid.SimpleGridCells
 import de.westnordost.streetcomplete.data.meta.CountryInfo
 import de.westnordost.streetcomplete.osm.Sides
 import de.westnordost.streetcomplete.osm.oneway.Direction
@@ -95,7 +94,7 @@ fun CyclewayForm(
 
         SimpleItemSelectDialog(
             onDismissRequest = { showPickerForSide = null },
-            columns = SimpleGridCells.Fixed(3),
+            gridConfig = { repeat(3) { column(1.fr) } },
             items = selectableCycleways,
             onSelected = { cycleway ->
                 onValueChanged(
