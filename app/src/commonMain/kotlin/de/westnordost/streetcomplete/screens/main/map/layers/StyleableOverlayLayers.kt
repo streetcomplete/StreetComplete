@@ -9,7 +9,6 @@ import androidx.compose.ui.unit.sp
 import de.westnordost.streetcomplete.screens.main.map.MapImages
 import de.westnordost.streetcomplete.screens.main.map.byZoom
 import de.westnordost.streetcomplete.screens.main.map.iconNamePrefix
-import de.westnordost.streetcomplete.screens.main.map.inMeters
 import de.westnordost.streetcomplete.screens.main.map.isArea
 import de.westnordost.streetcomplete.screens.main.map.isLines
 import de.westnordost.streetcomplete.screens.main.map.isPoint
@@ -26,6 +25,7 @@ import org.maplibre.compose.expressions.dsl.convertToNumber
 import org.maplibre.compose.expressions.dsl.convertToString
 import org.maplibre.compose.expressions.dsl.feature
 import org.maplibre.compose.expressions.dsl.image
+import org.maplibre.compose.expressions.dsl.meters
 import org.maplibre.compose.expressions.dsl.not
 import org.maplibre.compose.expressions.dsl.offset
 import org.maplibre.compose.expressions.dsl.plus
@@ -108,8 +108,8 @@ fun StyleableOverlayLayers(
     val opacity = feature["opacity"].convertToNumber()
     val color = feature["color"].convertToColor()
     val outlineColor = feature["outline-color"].convertToColor()
-    val width = inMeters(feature["width"].asNumber())
-    val casingWidth = inMeters(0.5f)
+    val width = feature["width"].asNumber().meters
+    val casingWidth = const(0.5f).meters
 
     LineLayer(
         id = "overlay-lines-casing",
@@ -192,8 +192,8 @@ fun StyleableOverlaySideLayer(source: VectorSource, isBridge: Boolean) {
     val dashed = feature["dashed"].convertToBoolean()
     val opacity = feature["opacity"].convertToNumber()
     val color = feature["color"].convertToColor()
-    val width = inMeters(feature["width"].asNumber())
-    val offset = inMeters(feature["offset"].asNumber())
+    val width = feature["width"].asNumber().meters
+    val offset = feature["offset"].asNumber().meters
     val bridgeString = if (isBridge) "-bridge" else ""
     val bridgeMatch = if (isBridge) bridge else !bridge
 

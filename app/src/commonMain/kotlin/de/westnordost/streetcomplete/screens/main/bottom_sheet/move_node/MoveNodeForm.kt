@@ -77,8 +77,8 @@ fun MoveNodeForm(
     OnMap {
         val mapState = checkNotNull(LocalMapState.current)
         Canvas(Modifier.matchParentSize()) {
-            val start = mapState.screenLocationFromPosition(node.position.toPosition()) ?: return@Canvas
-            val end = mapState.screenLocationFromPosition(mapPosition.toPosition()) ?: return@Canvas
+            val start = mapState.viewport?.screenLocationFromPosition(node.position.toPosition()) ?: return@Canvas
+            val end = mapState.viewport?.screenLocationFromPosition(mapPosition.toPosition()) ?: return@Canvas
             drawArrow(
                 color = arrowColor,
                 strokeWidth = arrowWidthPx,
