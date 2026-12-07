@@ -21,7 +21,18 @@ class MarkCompletedHighwayConstruction : OsmFilterQuestType<CompletedConstructio
           (highway = construction or highway and construction = minor)
           and (!opening_date or opening_date < today)
           and older today -2 weeks
+          and access !~ no|private
     """
+    /*
+    Don't ask for `access=no` because when the user answers that the construction is done (#7420):
+
+    1. removing the `access` key may damage the data in cases where the completed road actually
+       should also be tagged with that, e.g. bus-only ways (`access=no` + `psv=designated`)
+
+    2. not touching the `access` key may leave behind incorrect data just as well, when the previous
+       user added `access=no` just to denote that the road is not accessible during construction
+    */
+
     override val changesetComment = "Determine whether road construction is now completed"
     override val wikiLink = "Tag:highway=construction"
     override val icon = Res.drawable.quest_road_construction
