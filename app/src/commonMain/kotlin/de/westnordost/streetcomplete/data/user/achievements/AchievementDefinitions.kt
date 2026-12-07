@@ -65,14 +65,6 @@ val links = listOf(
         Res.drawable.link_neis_one,
         Res.string.link_neis_one_description,
     ),
-    Link(
-        "disaster.ninja",
-        "https://disaster.ninja/live/#position=11,46;zoom=3",
-        "disaster.ninja",
-        LinkCategory.INTRO,
-        Res.drawable.link_kontur,
-        Res.string.link_disaster_ninja_description
-    ),
 
     Link(
         "mapillary",
@@ -245,7 +237,7 @@ val links = listOf(
     ),
     Link(
         "mapy_tactile",
-        "https://hapticke.mapy.cz/?x=14.4343228&y=50.0652972&z=19&lang=en",
+        "https://hapticke.mapy.com/",
         "Mapy.cz Tactile",
         LinkCategory.MAPS,
         Res.drawable.link_mapy_tactile,
@@ -320,14 +312,6 @@ val links = listOf(
     ),
 
     Link(
-        "openrouteservice-wheelchair",
-        "https://classic-maps.openrouteservice.org/directions?b=3",
-        "Openrouteservice (Wheelchair)",
-        LinkCategory.SHOWCASE,
-        Res.drawable.link_heigit,
-        Res.string.link_openrouteservice_wheelchair_description
-    ),
-    Link(
         "touch_mapper",
         "https://touch-mapper.org",
         "Touch Mapper",
@@ -361,7 +345,7 @@ val links = listOf(
     ),
     Link(
         "openrouteservice",
-        "https://maps.openrouteservice.org",
+        "https://routing.heigit.org/ors/",
         "Openrouteservice",
         LinkCategory.SHOWCASE,
         Res.drawable.link_heigit,
@@ -426,16 +410,8 @@ val links = listOf(
         Res.string.link_show_me_the_way_description
     ),
     Link(
-        "osm-haiku",
-        "https://satellitestud.io/osm-haiku/app",
-        "OpenStreetMap Haiku",
-        LinkCategory.GOODIES,
-        Res.drawable.link_haiku,
-        Res.string.link_osm_haiku_description
-    ),
-    Link(
         "openorienteeringmap",
-        "https://oomap.co.uk/global/",
+        "https://oomap.ptlnet.com/",
         "OpenOrienteeringMap",
         LinkCategory.GOODIES,
         Res.drawable.link_openorienteeringmap,
@@ -525,7 +501,7 @@ val achievements = listOf(
 
             6 to links("myosmatic"),
 
-            8 to links("osm-haiku"),
+
 
             10 to links("umap"),
 
@@ -553,7 +529,7 @@ val achievements = listOf(
             3 to links("neis-one"), // who-is-around-me, leaderboards etc fits into "community intro"
             4 to links("ideditor"),
             5 to links("learnosm"), // learnosm mostly concerns itself with tutorials about how to use editors
-            6 to links("disaster.ninja"),
+
             7 to links("vespucci", "gomap", "josm"), // together because all are full-featured-editors for each their platform
             8 to links("ohsomehex"),
             9 to links("notesreview"),
@@ -678,7 +654,7 @@ val achievements = listOf(
         { lvl -> (lvl + 1) * 10 },
         mapOf(
             1 to links("wheelmap"),
-            2 to links("openrouteservice-wheelchair")
+
         )
     ),
 
