@@ -89,11 +89,11 @@ fun SettingsScreen(
             navigationIcon = { IconButton(onClick = onClickBack) { BackIcon() } },
         )
         Column(Modifier
+            .scrollbar(scrollState)
+            .verticalScroll(scrollState)
             .windowInsetsPadding(WindowInsets.safeDrawing.only(
                 WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom
             ))
-            .scrollbar(scrollState)
-            .verticalScroll(scrollState)
         ) {
             PreferenceCategory(stringResource(Res.string.pref_category_quests)) {
 

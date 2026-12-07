@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material.AppBarDefaults
 import androidx.compose.material.Divider
@@ -29,6 +30,7 @@ import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.ui.common.BackIcon
 import de.westnordost.streetcomplete.ui.common.HtmlText
 import de.westnordost.streetcomplete.ui.ktx.plus
+import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import de.westnordost.streetcomplete.ui.theme.titleLarge
 import org.jetbrains.compose.resources.stringResource
 
@@ -53,7 +55,7 @@ fun ChangelogScreen(
                 ).asPaddingValues()
                 ChangelogList(
                     changelog = changelog,
-                    paddingValues = insets + PaddingValues(16.dp),
+                    paddingValues = insets,
                     modifier = Modifier.consumeWindowInsets(insets)
                 )
             }
@@ -67,23 +69,28 @@ fun ChangelogList(
     modifier: Modifier = Modifier,
     paddingValues: PaddingValues = PaddingValues()
 ) {
+    val listState = rememberLazyListState()
+
     LazyColumn(
-        modifier = modifier,
-        contentPadding = paddingValues
+        state = listState,
+        contentPadding = paddingValues,
+        modifier = modifier.scrollbar(listState, fixedSizing = true),
     ) {
         itemsIndexed(
             items = changelog.entries.toList(),
             key = { index, _ -> index }
         ) { index, (version, html) ->
-            if (index > 0) Divider(modifier = Modifier.padding(vertical = 16.dp))
-            Text(
-                text = version,
-                style = MaterialTheme.typography.titleLarge
-            )
-            HtmlText(
-                html = html,
-                style = MaterialTheme.typography.body2,
-            )
+            Column(Modifier.padding(16.dp)) {
+                if (index > 0) Divider(modifier = Modifier.padding(bottom = 16.dp))
+                Text(
+                    text = version,
+                    style = MaterialTheme.typography.titleLarge
+                )
+                HtmlText(
+                    html = html,
+                    style = MaterialTheme.typography.body2,
+                )
+            }
         }
     }
 }

@@ -36,6 +36,7 @@ import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.ui.common.BackIcon
 import de.westnordost.streetcomplete.ui.common.BulletSpan
 import de.westnordost.streetcomplete.ui.common.HtmlText
+import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import de.westnordost.streetcomplete.ui.theme.titleLarge
 import de.westnordost.streetcomplete.util.ktx.displayName
 import org.jetbrains.compose.resources.stringResource
@@ -47,6 +48,8 @@ fun CreditsScreen(
     onClickBack: () -> Unit
 ) {
     val credits by viewModel.credits.collectAsState()
+
+    val scrollState = rememberScrollState()
 
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
@@ -60,7 +63,8 @@ fun CreditsScreen(
                     credits = credits,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .verticalScroll(rememberScrollState())
+                        .scrollbar(scrollState)
+                        .verticalScroll(scrollState)
                         .windowInsetsPadding(WindowInsets.safeDrawing.only(
                             WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom
                         ))

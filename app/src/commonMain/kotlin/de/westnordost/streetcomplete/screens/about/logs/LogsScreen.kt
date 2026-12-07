@@ -43,6 +43,7 @@ import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.ui.common.BackIcon
 import de.westnordost.streetcomplete.ui.common.CenteredLargeTitleHint
 import de.westnordost.streetcomplete.ui.common.FloatingActionButton
+import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import de.westnordost.streetcomplete.ui.util.rememberShareFileLauncher
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.painterResource
@@ -116,7 +117,9 @@ fun LogsScreen(
                 LazyColumn(
                     state = listState,
                     contentPadding = insets,
-                    modifier = Modifier.consumeWindowInsets(insets)
+                    modifier = Modifier
+                        .consumeWindowInsets(insets)
+                        .scrollbar(listState)
                 ) {
                     itemsIndexed(logs) { index, item ->
                         if (index > 0) Divider()

@@ -2,11 +2,13 @@ package de.westnordost.streetcomplete.screens.user.links
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyGridScope
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
@@ -14,6 +16,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import de.westnordost.streetcomplete.data.user.achievements.Link
 import de.westnordost.streetcomplete.data.user.achievements.links
+import de.westnordost.streetcomplete.ui.ktx.scrollbar
 
 @Composable
 fun LazyGroupedLinksColumn(
@@ -61,12 +64,13 @@ private fun LazyLinksGrid(
     contentPadding: PaddingValues = PaddingValues.Zero,
     content: LazyGridScope.() -> Unit
 ) {
+    val listState = rememberLazyGridState()
+
     LazyVerticalGrid(
         columns = GridCells.Adaptive(minSize = 280.dp),
-        modifier = modifier,
+        modifier = modifier.scrollbar(listState, fixedSizing = true),
+        state = listState,
         contentPadding = contentPadding,
-        horizontalArrangement = Arrangement.spacedBy(16.dp),
-        verticalArrangement = Arrangement.spacedBy(8.dp),
         content = content
     )
 }

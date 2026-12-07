@@ -23,6 +23,7 @@ import androidx.compose.ui.unit.dp
 import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.ui.common.BackIcon
 import de.westnordost.streetcomplete.ui.common.HtmlText
+import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import org.jetbrains.compose.resources.stringResource
 
 /** Shows the privacy statement */
@@ -30,6 +31,8 @@ import org.jetbrains.compose.resources.stringResource
 fun PrivacyStatementScreen(
     onClickBack: () -> Unit
 ) {
+    val scrollState = rememberScrollState()
+
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
             title = { Text(stringResource(Res.string.about_title_privacy_statement)) },
@@ -45,7 +48,8 @@ fun PrivacyStatementScreen(
                     stringResource(Res.string.privacy_html_image_upload2),
                 modifier = Modifier
                     .fillMaxWidth()
-                    .verticalScroll(rememberScrollState())
+                    .scrollbar(scrollState)
+                    .verticalScroll(scrollState)
                     .windowInsetsPadding(WindowInsets.safeDrawing.only(
                         WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom
                     ))

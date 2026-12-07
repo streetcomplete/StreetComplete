@@ -35,7 +35,7 @@ fun LinksScreen(viewModel: LinksViewModel) {
             LazyGroupedLinksColumn(
                 allLinks = it,
                 modifier = Modifier.fillMaxSize().consumeWindowInsets(insets),
-                contentPadding = insets + PaddingValues(16.dp)
+                contentPadding = insets
             )
         }
         if (!hasLinks) {
