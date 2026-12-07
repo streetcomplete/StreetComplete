@@ -30,7 +30,7 @@ import org.jetbrains.compose.resources.stringResource
 /** Display a single link category from the link collection */
 @Composable
 fun LinkCategoryRow(category: LinkCategory, modifier: Modifier = Modifier) {
-    Column(modifier) {
+    Column(modifier.padding(16.dp)) {
         Spacer(Modifier.padding(top = 8.dp))
         Text(stringResource(category.title), style = MaterialTheme.typography.titleLarge)
         Text(stringResource(category.description), style = MaterialTheme.typography.body1)
@@ -60,7 +60,7 @@ fun LinkRow(link: Link, modifier: Modifier = Modifier) {
     Row(
         modifier = modifier
             .clickable { uriHandler.tryOpenUri(link.url) }
-            .padding(8.dp),
+            .padding(16.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         // if no icon, the space should still be filled

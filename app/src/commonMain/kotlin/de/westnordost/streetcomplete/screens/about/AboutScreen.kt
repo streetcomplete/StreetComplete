@@ -30,6 +30,7 @@ import de.westnordost.streetcomplete.ui.common.NextScreenIcon
 import de.westnordost.streetcomplete.ui.common.OpenInBrowserIcon
 import de.westnordost.streetcomplete.ui.common.settings.Preference
 import de.westnordost.streetcomplete.ui.common.settings.PreferenceCategory
+import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import de.westnordost.streetcomplete.ui.ktx.tryOpenUri
 import de.westnordost.streetcomplete.util.ktx.displayLanguage
 import org.jetbrains.compose.resources.stringResource
@@ -49,6 +50,8 @@ fun AboutScreen(
 
     val uriHandler = LocalUriHandler.current
 
+    val scrollState = rememberScrollState()
+
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
             title = { Text(stringResource(Res.string.action_about2)) },
@@ -56,7 +59,8 @@ fun AboutScreen(
             navigationIcon = { IconButton(onClick = onClickBack) { BackIcon() } },
         )
         Column(modifier = Modifier
-            .verticalScroll(rememberScrollState())
+            .scrollbar(scrollState)
+            .verticalScroll(scrollState)
             .windowInsetsPadding(WindowInsets.safeDrawing.only(
                 WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom
             ))

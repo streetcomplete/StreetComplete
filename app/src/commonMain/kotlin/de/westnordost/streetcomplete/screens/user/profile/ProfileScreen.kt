@@ -38,6 +38,7 @@ import androidx.compose.ui.unit.coerceAtMost
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import de.westnordost.streetcomplete.resources.*
+import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import de.westnordost.streetcomplete.ui.ktx.toDp
 import de.westnordost.streetcomplete.ui.ktx.tryOpenUri
 import de.westnordost.streetcomplete.ui.theme.headlineLarge
@@ -66,13 +67,16 @@ fun ProfileScreen(viewModel: ProfileViewModel) {
     val daysActive by viewModel.daysActive.collectAsState()
     val datesActive by viewModel.datesActive.collectAsState()
 
+    val scrollState = rememberScrollState()
+
     Column(
         modifier = Modifier
-            .verticalScroll(rememberScrollState())
-            .padding(16.dp)
+            .scrollbar(scrollState)
+            .verticalScroll(scrollState)
             .windowInsetsPadding(WindowInsets.safeDrawing.only(
                 WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom
-            )),
+            ))
+            .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
         // Basic user info

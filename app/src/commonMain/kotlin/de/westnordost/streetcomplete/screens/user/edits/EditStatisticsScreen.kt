@@ -99,7 +99,7 @@ fun EditStatisticsScreen(
                             if (editTypeStatistics != null) {
                                 EditTypeStatisticsColumn(
                                     statistics = editTypeStatistics,
-                                    contentPadding = insets + PaddingValues(top = 16.dp)
+                                    contentPadding = insets
                                 )
                             }
                         }
@@ -111,7 +111,7 @@ fun EditStatisticsScreen(
                                     statistics = countryStatistics,
                                     flagAlignments = alignments,
                                     isCurrentWeek = isCurrentWeek,
-                                    contentPadding = insets + PaddingValues(top = 16.dp)
+                                    contentPadding = insets
                                 )
                             }
                         }
