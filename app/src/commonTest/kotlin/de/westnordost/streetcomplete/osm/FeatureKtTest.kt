@@ -96,13 +96,25 @@ class FeatureKtTest {
     }
 
     @Test
-    fun `updates check date`() {
+    fun `updates check date when desired or when already set`() {
         assertEquals(
             setOf(
                 StringMapEntryAdd("a", "b"),
                 StringMapEntryAdd("check_date", nowAsCheckDateString()),
             ),
             feature(addTags = mapOf("a" to "b")).appliedTo(mapOf(), updateCheckDate = true)
+        )
+        assertEquals(
+            setOf(StringMapEntryAdd("a", "b"),),
+            feature(addTags = mapOf("a" to "b")).appliedTo(mapOf(), updateCheckDate = false)
+        )
+        // but check date is already present
+        assertEquals(
+            setOf(
+                StringMapEntryAdd("a", "b"),
+                StringMapEntryModify("check_date", "1", nowAsCheckDateString()),
+            ),
+            feature(addTags = mapOf("a" to "b", "check_date" to "1")).appliedTo(mapOf(), updateCheckDate = false)
         )
     }
 }

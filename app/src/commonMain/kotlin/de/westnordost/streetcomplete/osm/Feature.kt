@@ -28,7 +28,7 @@ fun Feature.applyTo(tags: Tags, previousFeature: Feature? = null, updateCheckDat
             tags[key] = value
         }
     }
-    if (updateCheckDate) {
+    if (updateCheckDate || tags.hasCheckDate()) {
         tags.updateCheckDate()
     }
 }
