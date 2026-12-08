@@ -114,7 +114,7 @@ class FeatureKtTest {
                 StringMapEntryAdd("a", "b"),
                 StringMapEntryModify("check_date", "1", nowAsCheckDateString()),
             ),
-            feature(addTags = mapOf("a" to "b", "check_date" to "1")).appliedTo(mapOf(), updateCheckDate = false)
+            feature(addTags = mapOf("a" to "b")).appliedTo(mapOf("check_date" to "1"), updateCheckDate = false)
         )
     }
 }
