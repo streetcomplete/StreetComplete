@@ -684,12 +684,20 @@ class SphericalEarthMathTest {
         for (pos in square) {
             assertTrue(pos.isInPolygon(square))
         }
+        val rhombus = p(0.0, 0.0).createRhombus(10.0)
+        for (pos in rhombus) {
+            assertTrue(pos.isInPolygon(rhombus))
+        }
     }
 
     @Test fun `point at polygon vertex at 180th meridian is in polygon`() {
         val square = p(180.0, 0.0).createSquareWithPointsAtCenterOfEdges(10.0)
         for (pos in square) {
             assertTrue(pos.isInPolygon(square))
+        }
+        val rhombus = p(180.0, 0.0).createRhombus(10.0)
+        for (pos in rhombus) {
+            assertTrue(pos.isInPolygon(rhombus))
         }
     }
 
@@ -737,8 +745,16 @@ class SphericalEarthMathTest {
         // four checks here because the ray could be cast in any direction
         assertFalse(p(-2.0, 1.0).isInPolygon(rhombus))
         assertFalse(p(-2.0, 0.0).isInPolygon(rhombus))
+        assertFalse(p(-2.0, -1.0).isInPolygon(rhombus))
         assertFalse(p(1.0, -2.0).isInPolygon(rhombus))
         assertFalse(p(0.0, -2.0).isInPolygon(rhombus))
+        assertFalse(p(-1.0, -2.0).isInPolygon(rhombus))
+    }
+
+    @Test fun `point in polygon whose ray passes the rings first node is in polygon`() {
+        // the rhombus started at its east tip
+        val rhombus = listOf(p(1.0, 0.0), p(0.0, -1.0), p(-1.0, 0.0), p(0.0, 1.0), p(1.0, 0.0))
+        assertTrue(p(0.0, 0.0).isInPolygon(rhombus))
     }
 
     @Test fun `point outside polygon whose ray intersects a vertex at 180th meridian is outside polygon`() {
