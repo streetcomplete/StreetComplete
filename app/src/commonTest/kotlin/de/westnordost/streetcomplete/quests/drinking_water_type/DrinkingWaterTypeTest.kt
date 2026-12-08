@@ -4,7 +4,6 @@ import de.westnordost.streetcomplete.data.osm.edits.update_tags.StringMapChanges
 import de.westnordost.streetcomplete.data.osm.edits.update_tags.StringMapEntryAdd
 import de.westnordost.streetcomplete.data.osm.edits.update_tags.StringMapEntryChange
 import de.westnordost.streetcomplete.data.osm.edits.update_tags.StringMapEntryDelete
-import de.westnordost.streetcomplete.osm.SURVEY_MARK_KEY
 import de.westnordost.streetcomplete.osm.nowAsCheckDateString
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -111,7 +110,7 @@ class DrinkingWaterTypeTest {
     @Test fun `keep as disused`() {
         assertEquals(
             setOf(
-                StringMapEntryAdd(SURVEY_MARK_KEY, nowAsCheckDateString()),
+                StringMapEntryAdd("check_date", nowAsCheckDateString()),
             ),
             DrinkingWaterType.DISUSED_DRINKING_WATER.appliedTo(mapOf(
                 "disused:amenity" to "drinking_water"
