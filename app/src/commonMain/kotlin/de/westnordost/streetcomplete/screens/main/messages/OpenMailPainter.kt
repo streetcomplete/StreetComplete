@@ -14,8 +14,8 @@ import de.westnordost.streetcomplete.ui.util.interpolateColors
 
 @Composable
 fun openMailPainter(progress: Float): VectorPainter = rememberVectorPainter(
-    defaultWidth = 288.dp,
-    defaultHeight = 288.dp,
+    defaultWidth = 304.dp,
+    defaultHeight = 304.dp,
     viewportWidth = 288f,
     viewportHeight = 288f,
     autoMirror = false

@@ -7,10 +7,10 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.Button
 import androidx.compose.material.Icon
@@ -22,6 +22,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalDensity
@@ -69,6 +70,7 @@ fun UnreadMessagesDialog(
         ) {
             Envelope(
                 opening = envelopeOpen.value,
+                onClickOpenMessages = { onDismissRequest(); onClickOpenMessages() },
                 modifier = modifier.graphicsLayer {
                     val e = envelope.value
                     rotationZ = e * 40f
@@ -78,19 +80,28 @@ fun UnreadMessagesDialog(
                     translationY = -e * 60 * density
                 }
             ) {
-                UnreadMessagesContent(
-                    unreadMessageCount = unreadMessageCount,
-                    onClickOpenMessages = { onDismissRequest(); onClickOpenMessages() },
-                    modifier = Modifier.graphicsLayer {
-                        val c = content.value
-                        val scale = 0.8f + 0.2f * c
-                        scaleX = scale
-                        scaleY = scale
-                        alpha = c
-                        translationY = (140f * (1f - c)) * density
-                    }
-                    .shadow(24.dp)
-                )
+                Surface(
+                    shape = MaterialTheme.shapes.medium,
+                    modifier = modifier
+                        .width(260.dp)
+                        .graphicsLayer {
+                            val c = content.value
+                            val scale = 0.8f + 0.2f * c
+                            scaleX = scale
+                            scaleY = scale
+                            alpha = c
+                            translationY = (80f * (1f - c)) * density
+                        }
+                        .shadow(24.dp)
+                ) {
+                    Text(
+                        text = stringResource(Res.string.unread_messages_message, unreadMessageCount),
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier
+                            .padding(24.dp)
+                            .padding(bottom = 88.dp)
+                    )
+                }
             }
         }
     }
@@ -100,49 +111,36 @@ fun UnreadMessagesDialog(
 private fun Envelope(
     opening: Float,
     modifier: Modifier = Modifier,
+    onClickOpenMessages: () -> Unit,
     content: @Composable BoxScope.() -> Unit
 ) {
     Box(
         modifier = modifier,
-        contentAlignment = Alignment.TopCenter
+        contentAlignment = Alignment.BottomCenter
     ) {
         Image(painterResource(Res.drawable.mail_back), null)
         if (opening > 0.5f) Image(openMailPainter(progress = opening), null)
-        Box(Modifier.align(Alignment.BottomCenter).padding(bottom = 112.dp)) {
+        Box(Modifier
+            .align(Alignment.BottomCenter)
+            .padding(bottom = 32.dp)
+        ) {
             content()
         }
         Image(painterResource(Res.drawable.mail_front), null)
         if (opening <= 0.5f) Image(openMailPainter(progress = opening), null)
-    }
-}
 
-@Composable
-private fun UnreadMessagesContent(
-    unreadMessageCount: Int,
-    onClickOpenMessages: () -> Unit,
-    modifier: Modifier = Modifier
-) {
-    Surface(
-        shape = MaterialTheme.shapes.medium,
-        modifier = modifier.width(240.dp)
-    ) {
-        Column(
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(16.dp),
-            modifier = Modifier.padding(24.dp)
+        Button(
+            onClick = onClickOpenMessages,
+            modifier = Modifier
+                .alpha(opening)
+                .padding(bottom = 24.dp)
         ) {
-            Text(
-                text = stringResource(Res.string.unread_messages_message, unreadMessageCount),
-                textAlign = TextAlign.Center,
-            )
-            Button(onClick = onClickOpenMessages) {
-                Row(
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Icon(painterResource(Res.drawable.ic_open_in_browser_24), null)
-                    Text(stringResource(Res.string.unread_messages_button))
-                }
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(painterResource(Res.drawable.ic_open_in_browser_24), null)
+                Text(stringResource(Res.string.unread_messages_button))
             }
         }
     }
