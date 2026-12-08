@@ -93,7 +93,11 @@ mokkery {
 kotlin {
     android {
         namespace = "de.westnordost.streetcomplete"
-        compileSdk = 37
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 2
+            }
+        }
         minSdk = 25
 
         androidResources {
@@ -226,6 +230,9 @@ kotlin {
                 // https://developer.android.com/develop/ui/compose/layouts/adaptive/grid
                 // when that API is not experimental anymore
                 implementation(libs.compose.grid)
+
+                // scrollbar
+                implementation(libs.compose.fast.scrollbar)
 
                 // reorderable lists (raw Compose API is pretty complicated)
                 implementation(libs.reorderable)

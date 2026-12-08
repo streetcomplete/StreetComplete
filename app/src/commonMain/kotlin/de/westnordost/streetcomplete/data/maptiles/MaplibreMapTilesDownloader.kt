@@ -112,6 +112,7 @@ private suspend fun OfflineStorage.awaitPacks(): Set<OfflinePack> =
 private val DownloadProgress.isFinished: Boolean get() = when (this) {
     is DownloadProgress.Healthy -> status == DownloadStatus.Complete
     is DownloadProgress.Error,
-    is DownloadProgress.TileLimitExceeded -> true
+    is DownloadProgress.TileLimitExceeded,
+    is DownloadProgress.Deleted -> true
     else -> false
 }

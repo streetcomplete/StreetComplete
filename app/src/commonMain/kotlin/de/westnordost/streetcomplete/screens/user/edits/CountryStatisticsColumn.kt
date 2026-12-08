@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -20,6 +21,7 @@ import androidx.compose.ui.unit.dp
 import de.westnordost.streetcomplete.data.flags.FlagAlignment
 import de.westnordost.streetcomplete.data.flags.FlagAlignments
 import de.westnordost.streetcomplete.data.user.statistics.CountryStatistics
+import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import de.westnordost.streetcomplete.ui.theme.GrassGreen
 
 /** Simple bar chart of solved quests by country */
@@ -33,6 +35,8 @@ fun CountryStatisticsColumn(
 ) {
     var showInfo by remember { mutableStateOf<CountryStatistics?>(null) }
 
+    val listState = rememberLazyListState()
+
     val countUpAnim = remember(statistics) { Animatable(0f) }
     LaunchedEffect(statistics) {
         countUpAnim.animateTo(1f, tween(2000))
@@ -41,8 +45,9 @@ fun CountryStatisticsColumn(
     // list is sorted by largest count descending
     val maxCount = statistics.firstOrNull()?.count ?: 0
     LazyColumn(
-        modifier = modifier,
-        contentPadding = contentPadding
+        contentPadding = contentPadding,
+        state = listState,
+        modifier = modifier.scrollbar(listState),
     ) {
         items(statistics) { item ->
             BarChartRow(

@@ -94,7 +94,7 @@ fun AddMaxPhysicalHeightForm(
             onClickMeasure = { lengthUnit ->
                 arMeasureAppLauncher.measure(
                     lengthUnit = lengthUnit,
-                    measureVertical = false,
+                    measureVertical = true,
                     onResult = ::onMeasureResult
                 )
             },

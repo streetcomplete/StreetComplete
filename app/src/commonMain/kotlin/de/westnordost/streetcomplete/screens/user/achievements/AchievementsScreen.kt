@@ -43,7 +43,7 @@ fun AchievementsScreen(viewModel: AchievementsViewModel) {
                     showAchievement = achievement to level
                 },
                 modifier = Modifier.fillMaxSize().consumeWindowInsets(insets),
-                contentPadding = insets + PaddingValues(16.dp)
+                contentPadding = insets
             )
         }
         if (!hasAchievements) {

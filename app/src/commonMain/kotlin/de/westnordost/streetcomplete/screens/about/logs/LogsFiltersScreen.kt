@@ -24,6 +24,7 @@ import de.westnordost.streetcomplete.data.logs.LogsFilters
 import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.ui.common.BackIcon
 import de.westnordost.streetcomplete.ui.common.ClearIcon
+import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import org.jetbrains.compose.resources.stringResource
 
 /** Allows to change filters for logs screen */
@@ -33,6 +34,8 @@ fun LogsFiltersScreen(
     onFiltersChange: (LogsFilters) -> Unit,
     onClickBack: () -> Unit,
 ) {
+    val scrollState = rememberScrollState()
+
     Column(Modifier.fillMaxSize()) {
         TopAppBar(
             title = { Text(stringResource(Res.string.title_logs_filters)) },
@@ -43,7 +46,8 @@ fun LogsFiltersScreen(
             verticalArrangement = Arrangement.spacedBy(16.dp),
             modifier = Modifier
                 .fillMaxWidth()
-                .verticalScroll(rememberScrollState())
+                .scrollbar(scrollState)
+                .verticalScroll(scrollState)
                 .windowInsetsPadding(WindowInsets.safeDrawing.only(
                     WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom
                 ))

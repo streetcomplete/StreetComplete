@@ -19,7 +19,6 @@ import de.westnordost.streetcomplete.resources.location_nyan
 import de.westnordost.streetcomplete.resources.location_shadow
 import de.westnordost.streetcomplete.resources.location_view_direction
 import de.westnordost.streetcomplete.screens.main.map.animateLatLonAsState
-import de.westnordost.streetcomplete.screens.main.map.inMeters
 import de.westnordost.streetcomplete.screens.main.map.toGeometry
 import de.westnordost.streetcomplete.ui.theme.Location
 import de.westnordost.streetcomplete.util.ktx.isApril1st
@@ -27,6 +26,7 @@ import de.westnordost.streetcomplete.util.math.normalizeDegrees
 import org.jetbrains.compose.resources.painterResource
 import org.maplibre.compose.expressions.dsl.const
 import org.maplibre.compose.expressions.dsl.image
+import org.maplibre.compose.expressions.dsl.meters
 import org.maplibre.compose.expressions.value.CirclePitchAlignment
 import org.maplibre.compose.expressions.value.IconPitchAlignment
 import org.maplibre.compose.expressions.value.IconRotationAlignment
@@ -61,10 +61,7 @@ fun CurrentLocationLayers(
         source = source,
         opacity = const(0.15f),
         color = const(Color.Location),
-        radius = inMeters(
-            width = animatedAccuracy,
-            latitude = animatedPosition.latitude
-        ),
+        radius = const(animatedAccuracy).meters,
         strokeOpacity = const(0.5f),
         strokeColor = const(Color.Location),
         strokeWidth = const(1.dp),

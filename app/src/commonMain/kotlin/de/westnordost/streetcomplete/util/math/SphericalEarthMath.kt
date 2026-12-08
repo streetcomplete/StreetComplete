@@ -13,6 +13,8 @@ import kotlin.math.acos
 import kotlin.math.asin
 import kotlin.math.atan2
 import kotlin.math.cos
+import kotlin.math.max
+import kotlin.math.min
 import kotlin.math.pow
 import kotlin.math.sign
 import kotlin.math.sin
@@ -396,38 +398,54 @@ fun List<LatLon>.centerPointOfPolygon(): LatLon {
  */
 fun LatLon.isInPolygon(polygon: List<LatLon>): Boolean {
     var oddNumberOfIntersections = false
-    var lastWasIntersectionAtVertex = false
     val lon = longitude
     val lat = latitude
-    polygon.asSequenceOfPairs().forEach { (first, second) ->
+    for ((first, second) in polygon.asSequenceOfPairs()) {
         val lat0 = first.latitude
         val lat1 = second.latitude
-        // scanline check, disregard line segments parallel to the cast ray
-        if (lat0 != lat1 && inside(lat, lat0, lat1)) {
-            val lon0 = first.longitude
-            val lon1 = second.longitude
+        // only regard line segments that can intersect with a horizontal ray cast from this point
+        if (!inside(lat, lat0, lat1)) continue
+
+        val lon0 = first.longitude
+        val lon1 = second.longitude
+
+        // line segment is parallel to the cast ray: if this point is on that line segment, it's in
+        // the polygon! Otherwise, that line segment can be ignored
+        if (lat0 == lat1) {
+            val d0 = normalizeLongitude(lon0 - lon)
+            val d1 = normalizeLongitude(lon1 - lon)
+            if (inside(0.0, d0, d1)) return true
+        } else {
             val vt = (lat - lat1) / (lat0 - lat1)
             val intersectionLongitude = normalizeLongitude(lon1 + vt * normalizeLongitude(lon0 - lon1))
             val lonDiff = normalizeLongitude(intersectionLongitude - lon)
-            // position is on polygon boundary
+
+            // point is on polygon boundary: So it's inside!
             if (lonDiff == 0.0) return true
-            // ray crosses polygon boundary. ignore if this intersection was already counted
-            // when looking at the last intersection
-            val isIntersectionAtVertex = lat == lat1
-            if (lonDiff > 0 && !lastWasIntersectionAtVertex) {
-                oddNumberOfIntersections = !oddNumberOfIntersections
+
+            // horizontal ray cast from this point crosses polygon boundary
+            if (lonDiff > 0) {
+                // half-open rule: Intersections with vertices of the polygon outline should not
+                // be counted twice. We could just check for `lat != lat1` but this would miss one
+                // important special case:
+                // Intersections at the tip of line segments shaped like /\ or \/ makes the ray not
+                // cross the polygon outline, hence they should not be counted. (see also #7428
+                // for an illustration). The below check ensures they are counted 0 or 2 times
+                // respectively, i.e. an even number, canceling each other out.
+                if ((lat0 > lat) != (lat1 > lat)) {
+                    oddNumberOfIntersections = !oddNumberOfIntersections
+                }
             }
-            lastWasIntersectionAtVertex = isIntersectionAtVertex
         }
     }
     return oddNumberOfIntersections
 }
 
 private fun inside(v: Double, bound0: Double, bound1: Double): Boolean =
-    if (bound0 < bound1) v in bound0..bound1 else v in bound1..bound0
+    v >= min(bound0, bound1) && v <= max(bound0, bound1)
 
 /**
- * Returns the area of a this multipolygon, assuming the outer shell is defined counterclockwise and
+ * Returns the area of this multipolygon, assuming the outer shell is defined counterclockwise and
  * any holes are defined clockwise
  */
 fun List<List<LatLon>>.measuredMultiPolygonArea(globeRadius: Double = EARTH_RADIUS): Double =
