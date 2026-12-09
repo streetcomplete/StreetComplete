@@ -19,6 +19,10 @@ class ElementEditsControllerImpl(
 
     private val lock = ReentrantLock()
 
+    /* Temporary ids replaced by real ids on upload, for edits added afterward that still refer to
+     * the temporary id (e.g. a quest form was open during upload). Temporary ids are never reused. */
+    private val replacedElementIds = HashMap<ElementKey, Long>()
+
     /* ----------------------- Unsynced edits and syncing them -------------------------------- */
 
     override fun add(
@@ -80,6 +84,7 @@ class ElementEditsControllerImpl(
         }
         var syncSuccess = false
         lock.withLock {
+            replacedElementIds.putAll(idUpdatesMap)
             val editIdsToUpdate = elementUpdates.idUpdates.flatMapTo(HashSet()) {
                 editElementsDB.getAllByElement(it.elementType, it.oldElementId)
             }
@@ -126,18 +131,23 @@ class ElementEditsControllerImpl(
     /* ------------------------------------ add/sync/delete ------------------------------------- */
 
     private fun add(edit: ElementEdit) {
-        lock.withLock {
-            editsDB.put(edit)
-            editElementsDB.put(edit.id, edit.action.elementKeys)
-            val createdElementsCount = edit.action.newElementsCount
+        val addedEdit = lock.withLock {
+            val rekeyedEdit = with(edit) {
+                if (action.elementKeys.none { it in replacedElementIds }) this
+                else copy(action = action.idsUpdatesApplied(replacedElementIds))
+            }
+            editsDB.put(rekeyedEdit)
+            editElementsDB.put(rekeyedEdit.id, rekeyedEdit.action.elementKeys)
+            val createdElementsCount = rekeyedEdit.action.newElementsCount
             elementIdProviderDB.assign(
-                edit.id,
+                rekeyedEdit.id,
                 createdElementsCount.nodes,
                 createdElementsCount.ways,
                 createdElementsCount.relations
             )
+            rekeyedEdit
         }
-        onAddedEdit(edit)
+        onAddedEdit(addedEdit)
     }
 
     private fun delete(edit: ElementEdit) {
