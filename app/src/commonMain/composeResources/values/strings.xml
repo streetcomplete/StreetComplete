@@ -1243,7 +1243,7 @@
 
     <string name="quest_lit_title">Is it lit here?</string>
 
-    <string name="quest_lockable_title">Can you lock this while charging?</string>
+    <string name="quest_lockable_title">Can you lock your device or battery inside a locker while charging?</string>
 
     <string name="quest_maxheight_title">Measure the maximum height here.</string>
     <string name="quest_maxheight_below_bridge_title">Measure the height below the highlighted bridge (or other structure).</string>
