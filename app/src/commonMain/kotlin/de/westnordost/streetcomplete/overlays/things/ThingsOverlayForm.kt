@@ -23,6 +23,8 @@ import de.westnordost.streetcomplete.data.preferences.addLastPicked
 import de.westnordost.streetcomplete.data.preferences.getLastPicked
 import de.westnordost.streetcomplete.osm.applyTo
 import de.westnordost.streetcomplete.osm.things.getThingOrDisusedThing
+import de.westnordost.streetcomplete.osm.toElement
+import de.westnordost.streetcomplete.quests.existence.isThingWhoseExistenceIsResurveyed
 import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.screens.main.bottom_sheet.note.animateFallDown
 import de.westnordost.streetcomplete.ui.common.Pin
@@ -90,7 +92,11 @@ import kotlin.time.Duration.Companion.milliseconds
 
                 val tags = HashMap<String, String>()
                 val builder = StringMapChangesBuilder(tags)
-                feature.applyTo(builder)
+
+                feature.applyTo(
+                    tags = builder,
+                    updateCheckDate = feature.toElement().isThingWhoseExistenceIsResurveyed()
+                )
                 builder.create().applyTo(tags)
                 on(Edit(CreateNodeAction(geometry.center, tags)))
             }
