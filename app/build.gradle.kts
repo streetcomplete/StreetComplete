@@ -247,7 +247,7 @@ kotlin {
                 implementation(libs.filekit.dialogsCompose)
 
                 // multiplatform webview (for login via OAuth)
-                implementation(libs.compose.webview)
+                implementation(libs.nucleus.webview)
             }
         }
         androidMain {

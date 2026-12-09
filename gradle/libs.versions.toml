@@ -5,11 +5,8 @@ kotlin = "2.4.21"
 agp = "9.5.1"
 compose = "1.13.0"
 buildkonfig = "0.24.1"
-# Keep compatible with Kotlin: https://mokkery.dev/docs/Setup/#compatibility
-mokkery = "3.6.0"
-# A development build of Nucleus 3.0, as it fixes some issues with maplibre-compose. Update to 3.0
-# once released
-nucleus = "3.0.0-dev-202610230652"
+mokkery = "3.6.0" # Keep compatible with Kotlin: https://mokkery.dev/docs/Setup/#compatibility
+nucleus = "3.0.4"
 
 # Kotlin
 kotlinxCoroutines = "1.11.0"
@@ -42,7 +39,6 @@ composeFastScrollbar = "0.3.0"
 qrose = "1.3.1"
 bignum = "0.4.0"
 filekit = "0.17.1"
-composeWebview = "1.0.3"
 
 # Android
 # The Jetpack Compose version that the Compose Multiplatform version above depends on, which
@@ -166,7 +162,7 @@ maplibre-compose = { module = "org.maplibre.compose:maplibre-compose", version.r
 
 # Desktop window, application and OS integration
 nucleus-application = { module = "dev.nucleusframework:nucleus.nucleus-application", version.ref = "nucleus" }
-nucleus-decoratedWindowTao = { module = "dev.nucleusframework:nucleus.decorated-window-tao", version.ref = "nucleus" }
+nucleus-windowRuntime = { module = "dev.nucleusframework:nucleus.window-runtime", version.ref = "nucleus" }
 nucleus-systemInfo = { module = "dev.nucleusframework:nucleus.system-info", version.ref = "nucleus" }
 nucleus-share = { module = "dev.nucleusframework:nucleus.share", version.ref = "nucleus" }
 
@@ -199,7 +195,7 @@ filekit-dialogsCompose = { module = "io.github.vinceglb:filekit-dialogs-compose"
 filekit-core = { module = "io.github.vinceglb:filekit-core", version.ref = "filekit" }
 
 # Webview for OAuth login
-compose-webview = { module = "dev.nucleusframework:composewebview", version.ref = "composeWebview" }
+nucleus-webview = { module = "dev.nucleusframework:nucleus.webview", version.ref = "nucleus" }
 
 # Scheduling background jobs (Android)
 androidx-work-runtime = { module = "androidx.work:work-runtime-ktx", version.ref = "work" }
