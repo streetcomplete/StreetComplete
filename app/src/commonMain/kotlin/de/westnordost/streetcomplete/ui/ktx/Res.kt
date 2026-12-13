@@ -9,8 +9,6 @@ import kotlinx.serialization.decodeFromString
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.MissingResourceException
 
-expect fun Res.exists(path: String): Boolean
-
 suspend inline fun <reified T> Res.readYaml(path: String, yaml: Yaml = Yaml.default): T {
     val yml = readBytes(path).decodeToString()
     return withContext(Dispatchers.Default) { yaml.decodeFromString(yml) }
