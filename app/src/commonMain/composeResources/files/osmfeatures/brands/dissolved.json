@@ -1,12 +1,13 @@
 {
   "_meta": {
-    "version": "7.2.20260530",
-    "generated": "2026-05-30T15:58:55.677Z",
-    "url": "https://cdn.jsdelivr.net/npm/name-suggestion-index@7.2.20260530/dist/wikidata/dissolved.json",
-    "hash": "499fd0f3d00d63c16269e544e7a03671"
+    "version": "9.0.20261121",
+    "generated": "2026-11-21T06:01:33.486Z",
+    "url": "https://cdn.jsdelivr.net/npm/name-suggestion-index@9.0.20261121/dist/wikidata/dissolved.json",
+    "hash": "8ce05de5345b72bd8d348a05ac33e6e4"
   },
   "dissolved": {
     "100manvolt-f86f5e": [{"date": "2025-04-01T00:00:00.000Z"}],
+    "212655-023e9c": [{"date": "2026-05-31T00:00:00.000Z"}],
     "21d03b-14ecc6": [{"date": "2013-01-01T00:00:00.000Z"}],
     "21d03b-16dca8": [{"date": "2013-01-01T00:00:00.000Z"}],
     "6aba18-313f17": [{"date": "1994-01-01T00:00:00.000Z", "upgrade": "Q4397882"}],
@@ -23,8 +24,8 @@
     "aek-ba1eb0": [{"date": "2022-01-01T00:00:00.000Z"}],
     "aek-d1325e": [{"date": "2022-01-01T00:00:00.000Z"}],
     "aek-dc3d2f": [{"date": "2022-01-01T00:00:00.000Z"}],
-    "agip-025116": [{"date": "2013-01-01T00:00:00.000Z", "upgrade": "Q565594"}],
-    "agip-98293a": [{"date": "2013-01-01T00:00:00.000Z", "upgrade": "Q565594"}],
+    "agipeni-025116": [{"date": "2013-01-01T00:00:00.000Z", "upgrade": "Q565594"}],
+    "agipeni-98293a": [{"date": "2013-01-01T00:00:00.000Z", "upgrade": "Q565594"}],
     "agsmveronaspa-2c5517": [{"date": "2020-12-31T00:00:00.000Z", "upgrade": "Q124713351"}],
     "agsmveronaspa-60858d": [{"date": "2020-12-31T00:00:00.000Z", "upgrade": "Q124713351"}],
     "ako-1267b5": [{"date": "2024-01-01T00:00:00.000Z", "upgrade": "Q3317555"}],
@@ -84,7 +85,6 @@
     "camaieu-1cb4e7": [{"date": "2022-10-01T00:00:00.000Z"}],
     "capio-5b16c3": [{"date": "2018-01-01T00:00:00.000Z"}],
     "capio-ee5a4b": [{"date": "2018-01-01T00:00:00.000Z"}],
-    "carphonewarehouse-eb0c8f": [{"date": "2014-01-01T00:00:00.000Z"}],
     "cashmax-f9c954": [{"date": "2019-07-01T00:00:00.000Z"}],
     "catholichealthinitiatives-888e5a": [{"date": "2019-01-31T00:00:00.000Z"}],
     "celcom-c82acb": [{"date": "2022-11-30T00:00:00.000Z", "upgrade": "Q3268530"}],
@@ -107,6 +107,8 @@
     "communitystore-652b3e": [{"date": "2022-07-15T00:00:00.000Z"}],
     "coopshop-6b65f1": [{"date": "2020-10-01T00:00:00.000Z"}],
     "cora-ea1ce5": [{"date": "2024-11-17T00:00:00.000Z", "upgrade": "Q1273376"}],
+    "cosmote-94bf33": [{"date": "2024-01-02T00:00:00.000Z", "upgrade": "Q206678"}],
+    "creditdunord-3bfa97": [{"date": "2023-01-01T00:00:00.000Z"}],
     "crodux-3bc7ea": [{"date": "2022-11-02T00:00:00.000Z", "upgrade": "Q108169059"}],
     "crodux-a8f5c5": [{"date": "2022-11-02T00:00:00.000Z", "upgrade": "Q108169059"}],
     "cyxtera-918717": [{"date": "2024-01-01T00:00:00.000Z", "upgrade": "Q127304226"}],
@@ -116,7 +118,6 @@
     "dccirculator-1c082e": [{"date": "2024-12-31T00:00:00.000Z"}],
     "dccirculator-1f3ff5": [{"date": "2024-12-31T00:00:00.000Z"}],
     "derbydiocesanacademytrust2-7a837c": [{"date": "2025-11-05T00:00:00.000Z"}],
-    "dewind-19ecba": [{"date": "2006-01-01T00:00:00.000Z"}],
     "dioceseofbristolacademiestrust-7a837c": [{"date": "2025-10-14T00:00:00.000Z"}],
     "dowchemicalcompany-0a386a": [{"date": "2017-01-01T00:00:00.000Z"}],
     "dowchemicalcompany-301545": [{"date": "2017-01-01T00:00:00.000Z"}],
@@ -142,6 +143,8 @@
     "eletropaulo-ddc6a3": [{"date": "1999-01-01T00:00:00.000Z", "upgrade": "Q23777954"}],
     "elpasocorporation-0a386a": [{"date": "2012-01-01T00:00:00.000Z", "upgrade": "Q931032"}],
     "elpasocorporation-cbbbb7": [{"date": "2012-01-01T00:00:00.000Z", "upgrade": "Q931032"}],
+    "emtu-2ef076": [{"date": "2025-11-04T00:00:00.000Z"}],
+    "emtu-d1e432": [{"date": "2025-11-04T00:00:00.000Z"}],
     "eneldistribucionperu-40a90a": [{"date": "2024-08-01T00:00:00.000Z", "upgrade": "Q131364674"}],
     "eneldistribucionperu-c900f8": [{"date": "2024-08-01T00:00:00.000Z", "upgrade": "Q131364674"}],
     "energimidt-3aeb55": [{"date": "2016-01-01T00:00:00.000Z"}],
@@ -197,11 +200,17 @@
     "forpackningsinsamlingen-43c9f4": [{"date": "2024-01-01T00:00:00.000Z"}],
     "fransabank-18595f": [{"date": "2022-05-04T00:00:00.000Z", "upgrade": "Q3919652"}],
     "fransabank-4aad73": [{"date": "2022-05-04T00:00:00.000Z", "upgrade": "Q3919652"}],
+    "furnascentraiseletricas-0aa22a": [{"date": "2024-07-01T00:00:00.000Z", "upgrade": "Q1328252"}],
+    "furnascentraiseletricas-241a4c": [{"date": "2024-07-01T00:00:00.000Z", "upgrade": "Q1328252"}],
+    "furnascentraiseletricas-3ce1ab": [{"date": "2024-07-01T00:00:00.000Z", "upgrade": "Q1328252"}],
+    "furnascentraiseletricas-acc4a0": [{"date": "2024-07-01T00:00:00.000Z", "upgrade": "Q1328252"}],
+    "furnascentraiseletricas-dc5268": [{"date": "2024-07-01T00:00:00.000Z", "upgrade": "Q1328252"}],
+    "furnascentraiseletricas-ddc6a3": [{"date": "2024-07-01T00:00:00.000Z", "upgrade": "Q1328252"}],
     "galiciamas-841353": [{"date": "2025-06-23T00:00:00.000Z", "upgrade": "Q5414064"}],
     "galiciamas-b67a7c": [{"date": "2025-06-23T00:00:00.000Z", "upgrade": "Q5414064"}],
     "ganderoutdoors-a7317e": [{"date": "2017-01-01T00:00:00.000Z"}],
     "geers-b91cc2": [{"date": "2018-08-31T00:00:00.000Z"}],
-    "generalelectric-74685d": [{"date": "2024-04-02T00:00:00.000Z", "upgrade": "Q1485061"}],
+    "generalelectric-74685d": [{"date": "2024-01-01T00:00:00.000Z", "upgrade": "Q118957699"}],
     "glitreenergi-44cc7f": [{"date": "2022-11-29T00:00:00.000Z", "upgrade": "Q4355084"}],
     "glitreenergi-7fe9fe": [{"date": "2022-11-29T00:00:00.000Z", "upgrade": "Q4355084"}],
     "glitreenergi-ba6ae8": [{"date": "2022-11-29T00:00:00.000Z", "upgrade": "Q4355084"}],
@@ -211,6 +220,7 @@
     "hallopizza-6ea233": [{"date": "2017-10-17T00:00:00.000Z", "upgrade": "Q839466"}],
     "hammer-db1fbb": [{"date": "2026-01-01T00:00:00.000Z"}],
     "harveys-5a41a5": [{"date": "2020-06-01T00:00:00.000Z"}],
+    "hellweg-601db4": [{"date": "2026-01-01T00:00:00.000Z"}],
     "high5-6c61eb": [{"date": "2017-09-06T00:00:00.000Z", "upgrade": "Q871302"}],
     "holden-224beb": [{"date": "2021-01-01T00:00:00.000Z", "upgrade": "Q112728701"}],
     "holden-e02034": [{"date": "2021-01-01T00:00:00.000Z", "upgrade": "Q112728701"}],
@@ -229,9 +239,9 @@
     "innogy-edd896": [{"date": "2020-06-02T00:00:00.000Z"}],
     "innogybucherschrank-49b5a5": [{"date": "2020-06-02T00:00:00.000Z"}],
     "interxion-918717": [{"date": "2019-10-01T00:00:00.000Z", "upgrade": "Q5275969"}],
-    "ip-16b3c2": [{"date": "2007-03-10T00:00:00.000Z", "upgrade": "Q646807"}],
-    "ip-445a61": [{"date": "2007-03-10T00:00:00.000Z", "upgrade": "Q646807"}],
+    "invitel-a3dfca": [{"date": "2022-01-01T00:00:00.000Z"}],
     "jennyfer-ecfb3e": [{"date": "2025-05-28T00:00:00.000Z"}],
+    "joannfabricsandcrafts-94ee6e": [{"date": "2025-05-30T00:00:00.000Z"}],
     "justin-970b0c": [{"date": "2022-01-01T00:00:00.000Z"}],
     "kandmelektronik-8969c7": [{"date": "2013-03-07T00:00:00.000Z"}],
     "karnatakagraminbank-34f411": [{"date": "2025-04-30T00:00:00.000Z"}],
@@ -243,9 +253,11 @@
     "kellymoorepaints-c9fb37": [{"date": "2024-01-13T00:00:00.000Z"}],
     "kentuckyonehealth-888e5a": [{"date": "2019-01-01T00:00:00.000Z", "upgrade": "Q131345725"}],
     "kinkiosakabank-d7a9e7": [{"date": "2019-03-31T00:00:00.000Z", "upgrade": "Q62679053"}],
+    "kmarket-5dea79": [{"date": "2025-10-31T00:00:00.000Z", "upgrade": "Q1739782"}],
     "korpslandelijkepolitiediensten-4a64b4": [{"date": "2013-01-01T00:00:00.000Z"}],
     "lahalleauxchaussures-c57706": [{"date": "2019-01-31T00:00:00.000Z", "upgrade": "Q100728296"}],
     "laplazadedia-0513f1": [{"date": "2023-01-01T00:00:00.000Z"}],
+    "lesekiosk-1271c4": [{"date": "2025-10-31T00:00:00.000Z"}],
     "lesmouettes-c59f88": [{"date": "2018-09-02T00:00:00.000Z", "upgrade": "Q139418123"}],
     "lesmouettes-f112f1": [{"date": "2018-09-02T00:00:00.000Z", "upgrade": "Q139418123"}],
     "lila-00e183": [{"date": "2019-01-01T00:00:00.000Z", "upgrade": "Q65156365"}],
@@ -262,17 +274,19 @@
     "lublin-e4f380": [{"date": "2024-07-01T00:00:00.000Z", "upgrade": "Q126952443"}],
     "marathonoil-15c306": [{"date": "2024-01-01T00:00:00.000Z"}],
     "marathonoil-46297b": [{"date": "2024-01-01T00:00:00.000Z"}],
+    "marktbackerei-bcfc22": [{"date": "2021-01-01T00:00:00.000Z"}],
     "marktkauf-0a839e": [{"date": "2006-01-01T00:00:00.000Z"}],
     "mayersche-65e1d5": [{"date": "2019-09-01T00:00:00.000Z", "upgrade": "Q2408854"}],
     "merchants-878d90": [{"date": "2018-11-01T00:00:00.000Z"}],
-    "metrowestyorkshire-c3b96b": [{"date": "2014-04-01T00:00:00.000Z"}],
-    "metrowestyorkshire-e094f5": [{"date": "2014-04-01T00:00:00.000Z"}],
+    "metrowestyorkshire-c3b96b": [{"date": "2014-04-01T00:00:00.000Z", "upgrade": "Q134572735"}],
+    "metrowestyorkshire-e094f5": [{"date": "2014-04-01T00:00:00.000Z", "upgrade": "Q134572735"}],
     "mfomatratzen-c61a29": [{"date": "2025-01-01T00:00:00.000Z"}],
     "ministerievanoorlog-889726": [{"date": "1959-01-01T00:00:00.000Z"}],
     "ministerodellistruzionedelluniversitaedellaricerca-5be443": [
       {"date": "2020-01-01T00:00:00.000Z", "upgrade": "Q3858483"}
     ],
     "ministerstwoedukacjiinauki-83282a": [{"date": "2023-12-31T00:00:00.000Z"}],
+    "muybici-12e11f": [{"date": "2025-01-01T00:00:00.000Z"}],
     "myshoes-0833e2": [{"date": "2024-01-01T00:00:00.000Z"}],
     "nationaleconomicanddevelopmentauthority-7987d4": [
       {"date": "2025-04-10T00:00:00.000Z", "upgrade": "Q134305440"}
@@ -300,7 +314,14 @@
     "nomi-9e6a6c": [{"date": "2015-01-01T00:00:00.000Z", "upgrade": "Q2925147"}],
     "nordkynkraftlag-7fe9fe": [{"date": "2023-10-24T00:00:00.000Z"}],
     "nordkynkraftlag-ba6ae8": [{"date": "2023-10-24T00:00:00.000Z"}],
+    "norgesnett-05f310": [{"date": "2025-11-18T00:00:00.000Z", "upgrade": "Q117833205"}],
+    "norgesnett-5b4abc": [{"date": "2025-11-18T00:00:00.000Z", "upgrade": "Q117833205"}],
+    "norgesnett-7fe9fe": [{"date": "2025-11-18T00:00:00.000Z", "upgrade": "Q117833205"}],
+    "norgesnett-ba6ae8": [{"date": "2025-11-18T00:00:00.000Z", "upgrade": "Q117833205"}],
+    "norgesnett-c20ae5": [{"date": "2025-11-18T00:00:00.000Z", "upgrade": "Q117833205"}],
+    "norgesnett-e0b869": [{"date": "2025-11-18T00:00:00.000Z", "upgrade": "Q117833205"}],
     "npowerlimited-9ac094": [{"date": "2021-01-01T00:00:00.000Z"}],
+    "ocharleys-96af40": [{"date": "2026-01-01T00:00:00.000Z"}],
     "oebel-f4e057": [{"date": "2019-10-07T00:00:00.000Z"}],
     "ohiopower-2f96e1": [{"date": "2014-01-01T00:00:00.000Z", "upgrade": "Q109015295"}],
     "ohiopower-7dabf9": [{"date": "2014-01-01T00:00:00.000Z", "upgrade": "Q109015295"}],
@@ -315,15 +336,14 @@
     "partagocv-173b8a": [{"date": "2024-06-01T00:00:00.000Z"}],
     "pasadenatransit-62dc11": [{"date": "2023-01-01T00:00:00.000Z"}],
     "pasadenatransit-e0ee7e": [{"date": "2023-01-01T00:00:00.000Z"}],
-    "peekandcloppenburg-65e711": [{"date": "2024-01-01T00:00:00.000Z"}],
     "petroamazonas-0772ca": [{"date": "2020-12-01T00:00:00.000Z"}],
     "petroamazonas-b68855": [{"date": "2020-12-01T00:00:00.000Z"}],
     "petrocat-80ab21": [{"date": "2024-01-01T00:00:00.000Z"}],
     "petrocat-83f854": [{"date": "2024-01-01T00:00:00.000Z"}],
-    "pitpoint-b2225d": [{"date": "2020-01-01T00:00:00.000Z"}],
-    "pitpoint-ce6b96": [{"date": "2020-01-01T00:00:00.000Z"}],
-    "pitpoint-e7c13f": [{"date": "2020-01-01T00:00:00.000Z"}],
-    "pitpoint-fcc280": [{"date": "2020-01-01T00:00:00.000Z"}],
+    "plantagen-8e04ed": [{"date": "2020-12-15T00:00:00.000Z"}],
+    "plantasjen-664184": [{"date": "2020-12-15T00:00:00.000Z"}],
+    "postbank-0eb427": [{"date": "2026-01-01T00:00:00.000Z"}],
+    "postbank-da35c8": [{"date": "2026-01-01T00:00:00.000Z"}],
     "pragathikrishnagraminbank-34f411": [{"date": "2019-01-04T00:00:00.000Z"}],
     "pragathikrishnagraminbank-ad0527": [{"date": "2019-01-04T00:00:00.000Z"}],
     "praktiker-eb3505": [{"date": "2014-01-01T00:00:00.000Z"}],
@@ -340,8 +360,6 @@
     "proximus-d4d0f4": [{"date": "2010-01-01T00:00:00.000Z"}],
     "proximusshop-6be163": [{"date": "2010-01-01T00:00:00.000Z"}],
     "redbox-7e3927": [{"date": "2024-07-10T00:00:00.000Z"}],
-    "regiobank-5333ab": [{"date": "2025-07-01T00:00:00.000Z", "upgrade": "Q2084143"}],
-    "regiobank-fb21a8": [{"date": "2025-07-01T00:00:00.000Z", "upgrade": "Q2084143"}],
     "republicbank-9bba96": [{"date": "2024-04-26T00:00:00.000Z", "upgrade": "Q16976594"}],
     "republicbank-9c6083": [{"date": "2024-04-26T00:00:00.000Z", "upgrade": "Q16976594"}],
     "repvagkraftlag-7fe9fe": [{"date": "2023-10-24T00:00:00.000Z"}],
@@ -351,6 +369,8 @@
     "romtelecom-273726": [{"date": "2014-01-01T00:00:00.000Z"}],
     "roteb-fcd61b": [{"date": "2019-01-01T00:00:00.000Z", "upgrade": "Q133810292"}],
     "rtmart-eda947": [{"date": "2025-07-31T00:00:00.000Z", "upgrade": "Q135550746"}],
+    "ruch-4bc172": [{"date": "2025-01-01T00:00:00.000Z"}],
+    "ruch-5bd120": [{"date": "2025-01-01T00:00:00.000Z"}],
     "safarienergy-b3811d": [{"date": "2022-01-01T00:00:00.000Z"}],
     "saltzerhealth-802e45": [{"date": "2024-03-29T00:00:00.000Z"}],
     "seagullbook-1bd7b6": [{"date": "2025-12-01T00:00:00.000Z"}],
@@ -360,18 +380,11 @@
     "serviceking-878d90": [{"date": "2022-01-01T00:00:00.000Z", "upgrade": "Q121435028"}],
     "sharenow-663d52": [{"date": "2024-04-29T00:00:00.000Z", "upgrade": "Q131572664"}],
     "shopko-592fe0": [{"date": "2019-06-23T00:00:00.000Z"}],
+    "shoprite-46096d": [{"date": "2025-02-01T00:00:00.000Z", "upgrade": "Q487494"}],
     "sidestep-0833e2": [{"date": "2023-01-01T00:00:00.000Z"}],
     "simplybasic-dd9aae": [{"date": "2021-04-01T00:00:00.000Z", "upgrade": "Q2832081"}],
     "simplycity-dd9aae": [{"date": "2021-04-01T00:00:00.000Z", "upgrade": "Q2832081"}],
     "simplystore-dd9aae": [{"date": "2021-04-01T00:00:00.000Z", "upgrade": "Q2832081"}],
-    "snsbank-5333ab": [
-      {"date": "2025-07-01T00:00:00.000Z", "upgrade": "Q2084143"},
-      {"date": "2017-01-01T00:00:00.000Z", "upgrade": "Q2084143"}
-    ],
-    "snsbank-fb21a8": [
-      {"date": "2025-07-01T00:00:00.000Z", "upgrade": "Q2084143"},
-      {"date": "2017-01-01T00:00:00.000Z", "upgrade": "Q2084143"}
-    ],
     "southlakelanddistrictcouncil-081ccb": [
       {"date": "2023-04-01T00:00:00.000Z", "upgrade": "Q111962803"}
     ],
@@ -380,12 +393,14 @@
     ],
     "spardabank-694ab5": [{"date": "2017-08-19T00:00:00.000Z"}],
     "spardabank-fc110f": [{"date": "2017-08-19T00:00:00.000Z"}],
+    "sparnordbank-198cfd": [{"date": "2026-01-01T00:00:00.000Z"}],
+    "sparnordbank-cc27e5": [{"date": "2026-01-01T00:00:00.000Z"}],
     "sprint-ce3e5c": [{"date": "2020-04-01T00:00:00.000Z", "upgrade": "Q3511885"}],
     "stagecoachmerseysideandsouthlancashire-c3b96b": [
-      {"date": "2025-12-01T00:00:00.000Z", "upgrade": "Q138865951"}
+      {"date": "2025-12-01T00:00:00.000Z", "upgrade": "Q7596840"}
     ],
     "stagecoachmerseysideandsouthlancashire-e094f5": [
-      {"date": "2025-12-01T00:00:00.000Z", "upgrade": "Q138865951"}
+      {"date": "2025-12-01T00:00:00.000Z", "upgrade": "Q7596840"}
     ],
     "statravel-9aaf3f": [{"date": "2020-08-21T00:00:00.000Z"}],
     "stavo-114cf3": [{"date": "2024-11-21T00:00:00.000Z"}],
@@ -400,6 +415,9 @@
     "tangedco-9c9b0c": [{"date": "2024-01-01T00:00:00.000Z"}],
     "tangedco-e3e44a": [{"date": "2024-01-01T00:00:00.000Z"}],
     "telecommtelegrafos-66ddc0": [{"date": "2022-01-01T00:00:00.000Z", "upgrade": "Q125290403"}],
+    "telefonica-1b5ba5": [{"date": "1988-01-01T00:00:00.000Z", "upgrade": "Q160229"}],
+    "telefonica-85bb10": [{"date": "1988-01-01T00:00:00.000Z", "upgrade": "Q160229"}],
+    "telefonica-de3c7f": [{"date": "1988-01-01T00:00:00.000Z", "upgrade": "Q160229"}],
     "texasdepartmentofaginganddisabilityservices-12e3f7": [
       {"date": "2017-09-01T00:00:00.000Z", "upgrade": "Q7707726"}
     ],
@@ -407,6 +425,9 @@
     "theoriginalfactoryshop-622078": [{"date": "2026-01-01T00:00:00.000Z"}],
     "theredstartlearningpartnership-7a837c": [{"date": "2024-10-15T00:00:00.000Z"}],
     "thomascook-9aaf3f": [{"date": "2019-09-23T00:00:00.000Z"}],
+    "three-556014": [{"date": "2025-05-31T00:00:00.000Z", "upgrade": "Q134966676"}],
+    "three-b64a30": [{"date": "2025-05-31T00:00:00.000Z", "upgrade": "Q134966676"}],
+    "tilbords-17151f": [{"date": "2020-01-16T00:00:00.000Z"}],
     "tnt-91a3cc": [{"date": "2021-01-01T00:00:00.000Z"}],
     "tnt-9c1a6c": [{"date": "2021-01-01T00:00:00.000Z"}],
     "tnt-b58716": [{"date": "2021-01-01T00:00:00.000Z"}],
@@ -414,6 +435,8 @@
     "topaz-dba262": [{"date": "2018-06-01T00:00:00.000Z"}],
     "tra-acc966": [{"date": "2023-12-31T00:00:00.000Z", "upgrade": "Q112151129"}],
     "tra-fff7ea": [{"date": "2023-12-31T00:00:00.000Z", "upgrade": "Q112151129"}],
+    "transgironde-c59f88": [{"date": "2021-01-01T00:00:00.000Z", "upgrade": "Q139418123"}],
+    "transgironde-f112f1": [{"date": "2021-01-01T00:00:00.000Z", "upgrade": "Q139418123"}],
     "tromsogfinnmarkfylkeskommune-ee5f1f": [{"date": "2024-01-01T00:00:00.000Z"}],
     "tuodi-0cb133": [{"date": "2023-01-01T00:00:00.000Z"}],
     "twsrad-8f14ce": [{"date": "2025-09-25T00:00:00.000Z"}],
@@ -426,7 +449,42 @@
     ],
     "unocalcorporation-e92df5": [{"date": "2005-08-10T00:00:00.000Z"}],
     "unocalcorporation-fbf18f": [{"date": "2005-08-10T00:00:00.000Z"}],
+    "unox-285e25": [{"date": "2023-11-06T00:00:00.000Z"}],
+    "unox-38cbf4": [{"date": "2023-11-06T00:00:00.000Z"}],
+    "unox-56bd0e": [{"date": "2023-11-06T00:00:00.000Z"}],
+    "unox-7aa565": [{"date": "2023-11-06T00:00:00.000Z"}],
+    "unox-9449e0": [{"date": "2023-11-06T00:00:00.000Z"}],
     "velocityaachen-130ced": [{"date": "2025-01-01T00:00:00.000Z"}],
+    "verkehrsverbundoberelbe-2f6bfc": [
+      {"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}
+    ],
+    "verkehrsverbundoberelbe-3d3c93": [
+      {"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}
+    ],
+    "verkehrsverbundoberelbe-789f3b": [
+      {"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}
+    ],
+    "verkehrsverbundoberelbe-98c5a8": [
+      {"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}
+    ],
+    "verkehrsverbundoberelbe-bc141d": [
+      {"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}
+    ],
+    "verkehrsverbundoberelbe-da20e0": [
+      {"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}
+    ],
+    "verkehrsverbundoberelbe-e4e422": [
+      {"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}
+    ],
+    "verkehrsverbundoberelbe-eda87f": [
+      {"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}
+    ],
+    "verkehrsverbundpforzheimenzkreis-3e162d": [
+      {"date": "2026-12-13T00:00:00.000Z", "upgrade": "Q1733986"}
+    ],
+    "verkehrsverbundpforzheimenzkreis-41163e": [
+      {"date": "2026-12-13T00:00:00.000Z", "upgrade": "Q1733986"}
+    ],
     "vestfoldogtelemarkfylkeskommune-ee5f1f": [{"date": "2024-01-01T00:00:00.000Z"}],
     "vew-26c4cf": [{"date": "2000-01-01T00:00:00.000Z", "upgrade": "Q138133"}],
     "vew-ad09f9": [{"date": "2000-01-01T00:00:00.000Z", "upgrade": "Q138133"}],
@@ -466,6 +524,10 @@
     "vozrozhdeniebank-da35c8": [{"date": "2021-01-01T00:00:00.000Z", "upgrade": "Q1549389"}],
     "weltbild-65e1d5": [{"date": "2024-01-01T00:00:00.000Z"}],
     "willcom-33bb94": [{"date": "2014-01-01T00:00:00.000Z"}],
-    "willcom-e34f5c": [{"date": "2014-01-01T00:00:00.000Z"}]
+    "willcom-e34f5c": [{"date": "2014-01-01T00:00:00.000Z"}],
+    "zvon-2f6bfc": [{"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}],
+    "zvon-84ea36": [{"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}],
+    "zvon-eda87f": [{"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}],
+    "zvon-fd31d0": [{"date": "2026-01-01T00:00:00.000Z", "upgrade": "Q142213959"}]
   }
 }
