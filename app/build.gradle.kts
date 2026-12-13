@@ -39,7 +39,7 @@ val presetsVersion = "v7.3.0"
 /** Version of the Name Suggestion Index to use
  *  see https://github.com/osmlab/name-suggestion-index/tags for latest version (without leading "v"
  *  */
-val nsiVersion = "7.2.20260530"
+val nsiVersion = "9.0.20261121"
 
 /** Project ID of the crowdsource translation platform (from where to pull translations from) */
 val poEditorProjectId = "97843"
@@ -398,12 +398,6 @@ tasks.register<UpdateNsiPresetsTask>("updateNsiPresets") {
     version = nsiVersion
     targetDir = projectDir.resolve("src/commonMain/composeResources/files/osmfeatures/brands")
 }
-
-// tasks.register<DownloadBrandLogosTask>("downloadBrandLogos") {
-//     group = "streetcomplete"
-//     version = nsiVersion
-//     targetDir = projectDir.resolve("src/commonMain/composeResources/files/osmfeatures/brands")
-// }
 
 tasks.register<DownloadAndConvertPresetIconsTask>("downloadAndConvertPresetIcons") {
     group = "streetcomplete"

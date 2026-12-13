@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "version": "9.0.20261121",
+    "generated": "2026-11-21T06:01:33.499Z",
+    "url": "https://cdn.jsdelivr.net/npm/name-suggestion-index@9.0.20261121/dist/json/trees.json",
+    "hash": "9473708e17f7023095b7174971391b54"
+  },
+  "trees": {
+    "brands": {
+      "emoji": "🍔",
+      "mainTag": "brand:wikidata",
+      "sourceTags": ["brand", "name"],
+      "nameTags": {
+        "primary": "^(name|name:[\\w-]+)$",
+        "alternate": "^(brand|brand:[\\w-]+|brand:short:[\\w-]+|operator|operator:[\\w-]+|operator:short:[\\w-]+|\\w+_name|\\w+_name:[\\w-]+)$"
+      }
+    },
+    "flags": {
+      "emoji": "🚩",
+      "mainTag": "flag:wikidata",
+      "nameTags": {
+        "primary": "^(flag:name|flag:name:[\\w-]+)$",
+        "alternate": "^(country|country:[\\w-]+|flag|flag:[\\w-]+|subject|subject:[\\w-]+)$"
+      }
+    },
+    "operators": {
+      "emoji": "💼",
+      "mainTag": "operator:wikidata",
+      "sourceTags": ["operator"],
+      "nameTags": {
+        "primary": "^(name|name:[\\w-]+|operator|operator:[\\w-]+)$",
+        "alternate": "^(brand|brand:[\\w-]+|brand:short:[\\w-]+|operator:short:[\\w-]+|\\w+_name|\\w+_name:[\\w-]+)$"
+      }
+    },
+    "transit": {
+      "emoji": "🚇",
+      "mainTag": "network:wikidata",
+      "sourceTags": ["network"],
+      "nameTags": {
+        "primary": "^network$",
+        "alternate": "^(operator|operator:[\\w-]+|operator:short:[\\w-]+|network:[\\w-]+|network:short:[\\w-]+|\\w+_name|\\w+_name:[\\w-]+)$"
+      }
+    }
+  }
+}

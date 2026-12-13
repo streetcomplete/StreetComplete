@@ -19,6 +19,10 @@
 - Add disabling a quest type in "Can't Say" dialog (#7266, #6765), by @Amaanprobably, thanks @VeryUsual
 - Zoom buttons by default show on large screens (#7282)
 
+### Fixes
+
+- Android: Treat gracefully if the system doesn't allow access to rotation sensor (#7392)
+
 ## v64.1
 
 ### Fixes

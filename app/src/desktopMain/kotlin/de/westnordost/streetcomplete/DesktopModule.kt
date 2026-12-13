@@ -19,20 +19,22 @@ import de.westnordost.streetcomplete.data.maptiles.MapLibreMapTilesDownloader
 import de.westnordost.streetcomplete.data.maptiles.MapTilesDownloader
 import de.westnordost.streetcomplete.data.upload.DesktopUploadController
 import de.westnordost.streetcomplete.data.upload.UploadController
+import de.westnordost.streetcomplete.resources.Res
 import de.westnordost.streetcomplete.screens.about.AppStoreInfo
 import de.westnordost.streetcomplete.screens.about.DesktopAppStoreInfo
 import de.westnordost.streetcomplete.ui.util.measure.ArSupportChecker
 import de.westnordost.streetcomplete.util.error_reporting.CrashReportHolder
 import de.westnordost.streetcomplete.util.error_reporting.CrashReportsUncaughtExceptionHandler
+import de.westnordost.streetcomplete.util.resources.DesktopResourceAccessAdapter
 import de.westnordost.streetcomplete.util.sound.DesktopSoundEffectPlayer
 import de.westnordost.streetcomplete.util.sound.SoundEffectPlayer
 import io.github.vinceglb.filekit.FileKit
 import io.github.vinceglb.filekit.cacheDir
 import io.github.vinceglb.filekit.filesDir
 import io.github.vinceglb.filekit.path
-import kotlinx.io.buffered
+import kotlinx.coroutines.runBlocking
+import kotlinx.io.Buffer
 import kotlinx.io.files.Path
-import kotlinx.io.files.SystemFileSystem
 import org.koin.core.qualifier.named
 import org.koin.dsl.module
 import org.koin.dsl.onClose
@@ -51,25 +53,20 @@ const val DESKTOP_APP_ID = "de.westnordost.streetcomplete.desktop"
 
 /** Services for the local development launcher; metadata is read directly from the checkout. */
 val desktopModule = module {
-    // TODO desktop: compose resources are packaged in the jar, but osmfeatures can only read presets
-    //      from the file system (or Android assets), so they are read directly from the checkout
-    //      for now. Read them via Res once osmfeatures accepts a ResourceAccessAdapter, see
-    //      https://github.com/westnordost/osmfeatures/pull/34
-    val resourcesDir = Path(requireNotNull(System.getProperty("streetcomplete.resources")))
-
     // metadata
 
     single<de.westnordost.countryboundaries.CountryBoundaries> {
-        SystemFileSystem.source(Path(resourcesDir, "boundaries.ser")).buffered().use {
-            de.westnordost.countryboundaries.CountryBoundaries.deserializeFrom(it)
-        }
+        val bytes = runBlocking { Res.readBytes("files/boundaries.ser") }
+        val buffer = Buffer()
+        buffer.write(bytes)
+        de.westnordost.countryboundaries.CountryBoundaries.deserializeFrom(buffer)
     }
 
     single<FeatureDictionary> {
+        val basePath = "composeResources/de.westnordost.streetcomplete.resources/files/osmfeatures/"
         FeatureDictionary.create(
-            fileSystem = SystemFileSystem,
-            presetsBasePath = Path(resourcesDir, "osmfeatures/default").toString(),
-            brandPresetsBasePath = Path(resourcesDir, "osmfeatures/brands").toString(),
+            presetsAccess = DesktopResourceAccessAdapter(basePath + "default"),
+            brandPresetsAccess = DesktopResourceAccessAdapter(basePath + "brands"),
         )
     }
 

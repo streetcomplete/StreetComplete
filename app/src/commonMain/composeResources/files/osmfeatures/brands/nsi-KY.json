@@ -1,0 +1,1 @@
+{"nsi":{"brands/craft/signmaker":{"properties":{"path":"brands/craft/signmaker","exclude":{"generic":["^signmaker$"]}},"items":[{"id":"fastsigns-4c87b7","displayName":"Fastsigns","locationSet":{"include":["ae","ca","cl","gb","ky","mx","sa","us"]},"tags":{"brand:wikidata":"Q5437127","craft":"signmaker","name":"Fastsigns","brand":"Fastsigns"},"matchTags":["shop/sign"]}]}}}
