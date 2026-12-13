@@ -86,6 +86,13 @@ open class UpdateNsiPresetsTask : DefaultTask() {
                         includes.addAll(validIncludes)
                     }
                 }
+                // remove unnecessary location sets
+                if (includes != null && (includes.singleOrNull() as? NsiLocationSetEntry.Code)?.code == "001") {
+                    item.locationSet?.include = null
+                }
+                if (item.locationSet?.include.isNullOrEmpty() && item.locationSet?.exclude.isNullOrEmpty()) {
+                    item.locationSet = null
+                }
 
                 // ALL (remaining) includes and excludes must be parsable. E.g. a preset that should
                 // be available in all of USA except in a 50km radius around Whateverdale should be
@@ -183,31 +190,31 @@ data class NsiCategory(
 
 @Serializable
 data class NsiCategoryProperties(
-    var path: String,
-    var exclude: NsiExclude,
-    var preserveTags: ArrayList<String>? = null,
+    val path: String,
+    val exclude: NsiExclude,
+    val preserveTags: ArrayList<String>? = null,
 )
 
 @Serializable
 data class NsiExclude(
-    var generic: ArrayList<String>,
-    var named: ArrayList<String>? = null,
+    val generic: ArrayList<String>,
+    val named: ArrayList<String>? = null,
 )
 
 @Serializable
 data class NsiItem(
-    var id: String,
-    var displayName: String,
-    var locationSet: NsiLocationSet?,
-    var tags: HashMap<String, String>,
-    var matchNames: ArrayList<String>? = null,
-    var matchTags: ArrayList<String>? = null,
-    var preserveTags: ArrayList<String>? = null,
+    val id: String,
+    val displayName: String,
+    var locationSet: NsiLocationSet? = null,
+    val tags: HashMap<String, String>,
+    val matchNames: ArrayList<String>? = null,
+    val matchTags: ArrayList<String>? = null,
+    val preserveTags: ArrayList<String>? = null,
 )
 
 @Serializable
 data class NsiLocationSet(
-    var include: ArrayList<NsiLocationSetEntry>,
+    var include: ArrayList<NsiLocationSetEntry>? = null,
     var exclude: ArrayList<NsiLocationSetEntry>? = null,
 )
 
