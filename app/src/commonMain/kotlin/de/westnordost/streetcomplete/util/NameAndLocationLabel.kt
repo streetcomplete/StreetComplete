@@ -229,8 +229,9 @@ private suspend fun getHouseNumberLabel(
     val subHouseNumber = tags["addr:unit"] ?: tags["addr:flats"]
 
     if (houseName != null) {
+        val houseNameEx = if (subHouseNumber != null) "$houseName $subHouseNumber" else houseName
         return getString(resourceEnvironment, Res.string.at_housename)
-            .formatAnnotated(houseName.inItalics())
+            .formatAnnotated(houseNameEx.inItalics())
     }
     if (conscriptionNumber != null) {
         val number = if (streetNumber != null) "$conscriptionNumber/$streetNumber" else conscriptionNumber
@@ -254,6 +255,7 @@ fun getShortHouseNumber(tags: Map<String, String>): String? {
     val subHouseNumber = tags["addr:unit"] ?: tags["addr:flats"]
 
     return when {
+        houseName != null  && subHouseNumber != null -> "$houseName $subHouseNumber"
         houseName != null -> houseName
         conscriptionNumber != null && streetNumber != null -> "$conscriptionNumber / $streetNumber"
         conscriptionNumber != null -> conscriptionNumber
