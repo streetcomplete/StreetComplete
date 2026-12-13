@@ -13,6 +13,7 @@ enum class Surface(val osmValue: String?) {
     UNHEWN_COBBLESTONE("unhewn_cobblestone"),
     GRASS_PAVER("grass_paver"),
     METAL("metal"),
+    METAL_GRID("metal_grid"),
     WOOD("wood"),
 
     // unpaved
@@ -117,8 +118,6 @@ enum class Surface(val osmValue: String?) {
             "brick" to PAVING_STONES, // ...same, both tags fight for dominance, not documented
 
             "chipseal" to ASPHALT, // subtype/asphalt-alike surface
-
-            "metal_grid" to METAL, // more specific than metal
         )
     }
 }

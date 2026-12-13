@@ -282,6 +282,7 @@ surface_gravel.jpg             CC-BY 3.0         https://commons.wikimedia.org/w
 surface_laterite.jpg           CC0               https://commons.wikimedia.org/wiki/File:Dry_laterite_road_with_blocky_desiccation_cracking_between_wheel_tracks.jpg
 surface_mud.jpg                CC-BY-SA 3.0      https://commons.wikimedia.org/wiki/File:Dirt_road,_Ond%C5%99ejovsko_(4).jpg (Pavel Ševela [sevela.p])
 surface_metal.jpg              Public Domain     https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg (Titus Tscharntke)
+surface_metal_grid.jpg         CC-BY-SA 3.0      https://commons.wikimedia.org/wiki/File:Press_grating.jpg (Belt777)
 surface_paved.jpg              CC0               https://www.goodfreephotos.com/united-states/indiana/hoosier-hill/hooiser-hill-road-near-the-top-indiana.jpg.php
 surface_paving_stones.jpg      CC-BY-SA 4.0      Tobias Zwick with modifications by Mateusz Konieczny
 surface_rock.jpg               CC-BY-SA 4.0      https://commons.wikimedia.org/wiki/File:Rock_Trail_Surface_at_Patapsco_Valley_State_Park.jpg

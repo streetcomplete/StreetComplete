@@ -24,6 +24,8 @@ val INVALID_SURFACES = setOf(
     "paving_stones:30", // deprecated
     "paving_stones:20", // deprecated
 
+    "dirt/sand", // undocumented, got jumpstarted by some import, 3 orders of magnitude used less than 'dirt'
+
     "turf", // ambiguous (natural turf or artificial turf)
 
     "yes", "none", "footway",

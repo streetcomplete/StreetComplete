@@ -21,6 +21,7 @@ val Surface.title: StringResource get() = when (this) {
     WOOD -> Res.string.quest_surface_value_wood
     WOODCHIPS -> Res.string.quest_surface_value_woodchips
     METAL -> Res.string.quest_surface_value_metal
+    METAL_GRID -> Res.string.quest_surface_value_metal_grid
     GRAVEL -> Res.string.quest_surface_value_gravel
     PEBBLES -> Res.string.quest_surface_value_pebblestone
     GRASS -> Res.string.quest_surface_value_grass
@@ -52,6 +53,7 @@ val Surface.icon: DrawableResource? get() = when (this) {
     WOOD -> Res.drawable.surface_wood
     WOODCHIPS -> Res.drawable.surface_woodchips
     METAL -> Res.drawable.surface_metal
+    METAL_GRID -> Res.drawable.surface_metal_grid
     GRAVEL -> Res.drawable.surface_gravel
     PEBBLES -> Res.drawable.surface_pebblestone
     GRASS -> Res.drawable.surface_grass
