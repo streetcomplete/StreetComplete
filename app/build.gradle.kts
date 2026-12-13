@@ -399,12 +399,6 @@ tasks.register<UpdateNsiPresetsTask>("updateNsiPresets") {
     targetDir = projectDir.resolve("src/commonMain/composeResources/files/osmfeatures/brands")
 }
 
-// tasks.register<DownloadBrandLogosTask>("downloadBrandLogos") {
-//     group = "streetcomplete"
-//     version = nsiVersion
-//     targetDir = projectDir.resolve("src/commonMain/composeResources/files/osmfeatures/brands")
-// }
-
 tasks.register<DownloadAndConvertPresetIconsTask>("downloadAndConvertPresetIcons") {
     group = "streetcomplete"
     version = presetsVersion
