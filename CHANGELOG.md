@@ -5,19 +5,32 @@
 ### New Quests
 
 - _"Does a sign indicate two-way cycling here? If not, which direction do cyclists go?"_ (#7268, #6817), by @Amaanprobably, @wielandb, @mcliquid
+- _"How much do you need to pay to park here?"_, asked for certain bicycle parkings (#7418), by @paulklie
+
+### Overlay improvements
+
+- Buildings: Can now differentiate between current building use/status and original one (#7043, #5506), thanks @Amaanprobably
+- Places, Things: Suggestions for brands are up-to-date again (#7445)
 
 ### Quest improvements
 
 - Level of POIs: Asked in more places, such as public buildings or generally indoor-mapped places  (#7235), by @paulklie
 - Bus stops: Don't ask anything for unmarked bus stops (#7370)
+- Fee: Allow to answer that only non-customers must pay a fee (#7117, #7402)
 - Ask some quests for more types of places (#7376, #7401, #7389), by @paulklie
-- Other minor improvements (#7364, #7369, #7301), thanks @paulklie
-- Other minor fixes (#7381, …)
+- Parking charge: Also ask for motorcycle parkings (#7417), by @paulklie
+- Max physical height: Fix measure app didn't start in vertical mode (#7441)
+- Surfaces: Add metal grid as answer option (#7395)
+- Other minor improvements (#7364, #7369, #7301, #7408, #7279), thanks @paulklie
+- Other minor fixes (#7381, #7420, #7428, #7446 …)
 
 ### General improvements
 
+- The check date is now always set when answering quests (#7412, #6832), thanks @paulklie
+- Add scrollbars to various screens (#7411), thanks @Amaanprobably
 - Add disabling a quest type in "Can't Say" dialog (#7266, #6765), by @Amaanprobably, thanks @VeryUsual
 - Zoom buttons by default show on large screens (#7282)
+- Other minor improvements (#7421, #7403, #7423, #7416, #7390 …)
 
 ### Fixes
 
