@@ -22,6 +22,7 @@ import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.unit.dp
+import de.westnordost.streetcomplete.ApplicationConstants
 import de.westnordost.streetcomplete.data.osmtracks.Trackpoint
 import de.westnordost.streetcomplete.quests.note_comments.NoteForm
 import de.westnordost.streetcomplete.resources.*
@@ -104,7 +105,10 @@ fun CreateNoteForm(
                 fab = {
                     FloatingOkButton(
                         visible = noteText.isNotBlank(),
-                        onClick = { onLeaveNote(noteText.trim(), noteImagePaths, trackpoints) },
+                        onClick = {
+                            val context = "via ${ApplicationConstants.USER_AGENT}:"
+                            onLeaveNote("$context\n\n${noteText.trim()}", noteImagePaths, trackpoints)
+                        },
                     )
                 },
             )
