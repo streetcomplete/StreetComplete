@@ -284,12 +284,12 @@
           "terms": ["hazardní hry", "ruleta", "kostky", "poker", "blackjack"]
         },
         "amenity/charging_station": {
-          "name": "Nabíjecí stanice",
-          "terms": ["ev", "elektrický vůz", "přebíječka"]
+          "name": "Dobíjecí stanice elektrovozidel",
+          "terms": ["dobijeci stanice", "dobíječka", "dobijecka", "dobíjecí lokalita", "dobijeci lokalita", "nabíjecí stanice", "nabijeci stanice", "nabíjecí lokalita", "nabijeci lokalita"]
         },
         "amenity/charging_station/charging_station_bicycle": {
-          "name": "Nabíječka elektrokol",
-          "terms": ["nabíjecí stanice pro elektrokola", "nabíječka", "nabíjecí stanice", "elektrokolo", "stanice pro elektrokola", "elektrické kolo", "nabíječ", "nabíječka akumulátoru elektrokola"]
+          "name": "Dobíjecí stanice elektrokol",
+          "terms": ["dobijeci stanice elektrokol", "nabíjecí stanice pro elektrokola", "nabijeci stanice pro elektrokola", "nabíječka", "nabijecka", "nabíječka akumulátoru elektrokola"]
         },
         "amenity/childcare": {
           "name": "Jesle / předškolní péče",
@@ -385,7 +385,7 @@
         },
         "amenity/device_charging_station": {
           "name": "Nabíječka mobilních zařízení",
-          "terms": ["nabíjecí stanice", "nabíjecí místo", "nabíjecí místo pro telefon", "nabíjení zařízení", "nabíječka pro zařízení", "nabíječka telefonu", "místo pro nabíjení", "nabíjecí stanoviště", "nabíjecí stanice pro mobilní zařízení", "nabíjecí kiosek", "dobíječka"]
+          "terms": ["nabíjecí stanice", "nabíjecí místo", "nabíjecí místo pro telefon", "nabíjení zařízení", "nabíječka pro zařízení", "nabíječka telefonu", "místo pro nabíjení", "nabíjecí stanoviště", "nabíjecí kiosek", "dobíječka"]
         },
         "amenity/dive_centre": {
           "name": "Centrum potápění",
@@ -1206,8 +1206,8 @@
           "terms": ["hraní na dopravu", "výuka dopravy", "dopravní výuka", "hřiště"]
         },
         "amenity/trolley_bay": {
-          "name": "Stanoviště s nákupními vozíky",
-          "terms": ["nákupní vozíky", "nakupni voziky", "stanoviste", "vozíky", "voziky"]
+          "name": "Stání s vozíky na nákup / zavazadla",
+          "terms": ["nákupní vozíky", "nakupni voziky", "stanoviste", "vozíky", "voziky", "zavazadla"]
         },
         "amenity/vacuum_cleaner": {
           "name": "Vysavač",
@@ -2028,12 +2028,12 @@
           "terms": ["klimatizace", "topenítopeni", "větrání", "vetrani", "vzduchotechnika", "ventilace"]
         },
         "craft/insulator": {
-          "name": "Firma na izolace",
-          "terms": ["zateplování", "zateplení", "izolace"]
+          "name": "Zateplování budov",
+          "terms": ["zateplování", "zatepovani", "zateplení", "izatepleni", "zolace"]
         },
         "craft/joiner": {
           "name": "Truhlář",
-          "terms": ["nábytek"]
+          "terms": ["truhlar", "nábytek", "nabytek"]
         },
         "craft/key_cutter": {
           "name": "Výroba klíčů",
@@ -2663,8 +2663,8 @@
           "terms": ["nájezd", "najezd", "sjezd", "výjezd", "vyjezd", "příjezd", "prijezd", "rampa", "exit", "dálniční nájezd", "dalnicni najezd", "dálniční sjezd", "dalnicni sjezd"]
         },
         "highway/passing_place": {
-          "name": "Místo k vyhýbání",
-          "terms": ["vyhýbací záliv"]
+          "name": "Místo pro vyhýbání",
+          "terms": ["vyhýbání", "vyhybani", "vyhnutí", "vyhnuti"]
         },
         "highway/path": {
           "name": "Pěšina",
@@ -3748,8 +3748,8 @@
           "terms": ["japonská brána", "brána", "oblouk", "šintoistická brána", "šintoistická svatyně"]
         },
         "man_made/charge_point": {
-          "name": "Dobíjecí bod EV",
-          "terms": ["ev", "elektrické vozidlo", "dobíjecí stanoviště", "nabíjecí stanice", "dobíjecí bod"]
+          "name": "Dobíjecí bod elektrovozidel",
+          "terms": ["dobijeci bod elektrovozidel", "dobíjecí stanoviště", "nabíjecí bod", "nabijeci bod"]
         },
         "man_made/chimney": {
           "name": "Komín",
@@ -4130,7 +4130,7 @@
           "terms": ["značka plynového potrubí", "identifikátor", "označení", "olejová značka", "značka potrubí", "deska", "tyč", "sloupek", "cedule"]
         },
         "marker/utility/power": {
-          "name": "Označník energetických sítí",
+          "name": "Označník elektrických sítí",
           "terms": ["elektrické vedení", "identifikátor", "označení", "deska", "tyč", "sloupek", "síťový kabel", "elektřina", "cedule"]
         },
         "military/bunker": {
@@ -4384,7 +4384,7 @@
         },
         "natural/wetland/reedbed": {
           "name": "Rákosina",
-          "terms": ["rákos", "sitina", "orobinec"]
+          "terms": ["rakosina", "sitina", "orobinec"]
         },
         "natural/wetland/saltmarsh": {
           "name": "Slanisko",
@@ -4764,12 +4764,12 @@
           "terms": ["kladina", "balanc", "rovnováha", "kláda", "zavěšená kláda", "dětské hřiště", "kláda ve vzduchu"]
         },
         "playground/basketrotator": {
-          "name": "Kolotoč (koš)",
-          "terms": ["košík", "kolotoč", "koš", "košíkový kolotoč", "koš okolo tyče"]
+          "name": "Kolotoč s hnízdem",
+          "terms": ["kolotoc s hnizdem", "kolotoč s košem", "kolotoc s kosem", "otočné hnízdo", "otocne hnizdo", "hnízdo", "hnizdo", "lanový kolotoč", "lanovy kolotoc"]
         },
         "playground/basketswing": {
-          "name": "Houpací koš",
-          "terms": ["košík", "houpačka", "koš", "košíková houpačka", "houpačka s košem", "houpací koš"]
+          "name": "Houpací hnízdo",
+          "terms": ["houpaci hnizdo", "hnízdo", "hnizdo", "houpací koš", "houpaci kos", "houpačka", "houpacka"]
         },
         "playground/bridge": {
           "name": "Most na hraní",
@@ -5001,6 +5001,10 @@
           "name": "Spínače",
           "terms": ["rozvodna", "rozváděč"]
         },
+        "power/terminal": {
+          "name": "Energetická kotva budovy",
+          "terms": ["připojení", "spojení", "elektrická svorka", "elektrický terminál", "připojení k elektrickému vedení", "přípojka"]
+        },
         "power/tower": {
           "name": "Elektrický stožár",
           "terms": ["sloup vysokého napětí", "vysoké napětí"]
@@ -5130,6 +5134,14 @@
         },
         "public_transport/stop_area": {
           "name": "Oblast zastávky",
+          "relation": {
+            "role_labels": {
+              "entrance": "Vchod",
+              "subway_entrance": "Vstup do metra",
+              "stop": "Zastávka",
+              "platform": "Nástupiště"
+            }
+          },
           "terms": ["plocha zastávky", "plocha železniční stanice", "plocha vlakové stanice", "plocha stanice hromadné dopravy", "oblast stanice", "oblast zastávkyí", "mhd", "hromadná doprava", "veřejná doprava", "oblast zastávky"]
         },
         "public_transport/stop_position": {
@@ -6212,8 +6224,8 @@
           "terms": ["turisticka informacni kancelar", "tik", "turistické informační centrum", "turisticke informacni centrum", "tic", "turistické informace", "informace pro turisty", "průvodce", "pruvodce", "kancelář průvodce", "kancelar pruvodce", "centrum pro turisty"]
         },
         "tourism/information/route_marker": {
-          "name": "Turistická značka",
-          "terms": ["mohyla", "malovaný požár", "vlajka na trase", "značka na cestě", "kamenná hromada", "požár stezky", "traťový sloupek", "značka cesty"]
+          "name": "Malá turistická značka",
+          "terms": ["mala turisticka znacka", "turistická značka", "turisticka znacka"]
         },
         "tourism/information/terminal": {
           "name": "Informační panel/terminál",
@@ -6522,11 +6534,31 @@
         },
         "type/route": {
           "name": "Trasa",
-          "terms": ["trasa", "cesta", "linka", "stopa", "značka", "spojení"]
+          "terms": ["trasa", "cesta", "linka", "stopa", "značka", "spojení"],
+          "relation": {
+            "role_labels": {
+              "": "Segment trasy",
+              "forward": "Segment trasy (po směru)",
+              "backward": "Segment trasy (proti směru)"
+            }
+          }
         },
         "type/route/aerialway": {
           "name": "Trasa nadzemní dopravy",
-          "terms": ["lanovka", "nadzemní doprava", "linka", "trasa", "trasa lanové dráhy", "lanová dráha", "nadzemní linka"]
+          "terms": ["lanovka", "nadzemní doprava", "linka", "trasa", "trasa lanové dráhy", "lanová dráha", "nadzemní linka"],
+          "relation": {
+            "role_labels": {
+              "": "Segment trasy",
+              "backward": "Segment trasy (proti směru)",
+              "forward": "Segment trasy (po směru)",
+              "platform": "Nástupiště",
+              "platform_entry_only": "Nástupiště (pouze nástup)",
+              "platform_exit_only": "Nástupiště (pouze výstup)",
+              "stop": "Zastávka",
+              "stop_entry_only": "Zastávka (pouze nástup)",
+              "stop_exit_only": "Zastávka (pouze výstup)"
+            }
+          }
         },
         "type/route/bicycle": {
           "name": "Cyklotrasa",
@@ -6534,6 +6566,19 @@
         },
         "type/route/bus": {
           "name": "Autobusová trasa",
+          "relation": {
+            "role_labels": {
+              "": "Segment trasy",
+              "backward": "Segment trasy (proti směru)",
+              "forward": "Segment trasy (po směru)",
+              "platform": "Nástupiště",
+              "platform_entry_only": "Nástupiště (pouze nástup)",
+              "platform_exit_only": "Nástupiště (pouze výstup)",
+              "stop": "Zastávka",
+              "stop_entry_only": "Zastávka (pouze nástup)",
+              "stop_exit_only": "Zastávka (pouze výstup)"
+            }
+          },
           "terms": ["autobusová trasa", "autobusová linka", "autobus", "bus", "autobusové spojení", "autobusový spoj"]
         },
         "type/route/climbing": {
@@ -6546,7 +6591,20 @@
         },
         "type/route/ferry": {
           "name": "Trajektová trasa",
-          "terms": ["trajekt", "trasa", "linka", "loď", "trasa trajektu"]
+          "terms": ["trajekt", "trasa", "linka", "loď", "trasa trajektu"],
+          "relation": {
+            "role_labels": {
+              "": "Segment trasy",
+              "backward": "Segment trasy (proti směru)",
+              "forward": "Segment trasy (po směru)",
+              "platform": "Nástupiště",
+              "platform_entry_only": "Nástupiště (pouze nástup)",
+              "platform_exit_only": "Nástupiště (pouze výstup)",
+              "stop": "Zastávka",
+              "stop_entry_only": "Zastávka (pouze nástup)",
+              "stop_exit_only": "Zastávka (pouze výstup)"
+            }
+          }
         },
         "type/route/foot": {
           "name": "Turistická trasa",
@@ -6562,11 +6620,37 @@
         },
         "type/route/light_rail": {
           "name": "Trasa lehké dráhy",
-          "terms": ["trasa rychlodráhy", "trasa lehké dráhy", "rychlodrážní trasa", "lehká dráha", "rychlodráha", "trasa pro lehkou železnici"]
+          "terms": ["trasa rychlodráhy", "trasa lehké dráhy", "rychlodrážní trasa", "lehká dráha", "rychlodráha", "trasa pro lehkou železnici"],
+          "relation": {
+            "role_labels": {
+              "": "Segment trasy",
+              "backward": "Segment trasy (proti směru)",
+              "forward": "Segment trasy (po směru)",
+              "platform": "Nástupiště",
+              "platform_entry_only": "Nástupiště (pouze nástup)",
+              "platform_exit_only": "Nástupiště (pouze výstup)",
+              "stop": "Zastávka",
+              "stop_entry_only": "Zastávka (pouze nástup)",
+              "stop_exit_only": "Zastávka (pouze výstup)"
+            }
+          }
         },
         "type/route/monorail": {
           "name": "Dráha jednokolejky",
-          "terms": ["trasa jednokolejné dráhy", "trasa monorailu", "trasa jednokolejky", "dráha jednokolejky", "trať monorailu"]
+          "terms": ["trasa jednokolejné dráhy", "trasa monorailu", "trasa jednokolejky", "dráha jednokolejky", "trať monorailu"],
+          "relation": {
+            "role_labels": {
+              "": "Segment trasy",
+              "backward": "Segment trasy (proti směru)",
+              "forward": "Segment trasy (po směru)",
+              "platform": "Nástupiště",
+              "platform_entry_only": "Nástupiště (pouze nástup)",
+              "platform_exit_only": "Nástupiště (pouze výstup)",
+              "stop": "Zastávka",
+              "stop_entry_only": "Zastávka (pouze nástup)",
+              "stop_exit_only": "Zastávka (pouze výstup)"
+            }
+          }
         },
         "type/route/mtb": {
           "name": "Trasa pro horská kola",
@@ -6590,19 +6674,71 @@
         },
         "type/route/subway": {
           "name": "Trasa metra",
-          "terms": ["trasa metra", "trasa pro metro", "metro", "trasa podzemky", "trasa u-bahn", "podzemní trasa"]
+          "terms": ["trasa metra", "trasa pro metro", "metro", "trasa podzemky", "trasa u-bahn", "podzemní trasa"],
+          "relation": {
+            "role_labels": {
+              "": "Segment trasy",
+              "backward": "Segment trasy (proti směru)",
+              "forward": "Segment trasy (po směru)",
+              "platform": "Nástupiště",
+              "platform_entry_only": "Nástupiště (pouze nástup)",
+              "platform_exit_only": "Nástupiště (pouze výstup)",
+              "stop": "Zastávka",
+              "stop_entry_only": "Zastávka (pouze nástup)",
+              "stop_exit_only": "Zastávka (pouze výstup)"
+            }
+          }
         },
         "type/route/train": {
           "name": "Železniční trasa",
-          "terms": ["železniční trasa", "vlaková trasa", "železniční linka", "vlaková linka", "kolej", "koleje", "železnice", "dráhy", "dráha", "železniční cesta", "železniční cesty", "drážní"]
+          "terms": ["železniční trasa", "vlaková trasa", "železniční linka", "vlaková linka", "kolej", "koleje", "železnice", "dráhy", "dráha", "železniční cesta", "železniční cesty", "drážní"],
+          "relation": {
+            "role_labels": {
+              "": "Segment trasy",
+              "backward": "Segment trasy (proti směru)",
+              "forward": "Segment trasy (po směru)",
+              "platform": "Nástupiště",
+              "platform_entry_only": "Nástupiště (pouze nástup)",
+              "platform_exit_only": "Nástupiště (pouze výstup)",
+              "stop": "Zastávka",
+              "stop_entry_only": "Zastávka (pouze nástup)",
+              "stop_exit_only": "Zastávka (pouze výstup)"
+            }
+          }
         },
         "type/route/tram": {
           "name": "Tramvajová trasa",
-          "terms": ["tramvajová trasa", "tramvajová linka", "kolej", "koleje", "tramvaj", "linka tramvaje"]
+          "terms": ["tramvajová trasa", "tramvajová linka", "kolej", "koleje", "tramvaj", "linka tramvaje"],
+          "relation": {
+            "role_labels": {
+              "": "Segment trasy",
+              "backward": "Segment trasy (proti směru)",
+              "forward": "Segment trasy (po směru)",
+              "platform": "Nástupiště",
+              "platform_entry_only": "Nástupiště (pouze nástup)",
+              "platform_exit_only": "Nástupiště (pouze výstup)",
+              "stop": "Zastávka",
+              "stop_entry_only": "Zastávka (pouze nástup)",
+              "stop_exit_only": "Zastávka (pouze výstup)"
+            }
+          }
         },
         "type/route/trolleybus": {
           "name": "Trolejbusová trasa",
-          "terms": ["trolejbus", "trolejbusový", "trolejbusová", "trolejbusu", "spojení", "linka", "spoj", "trolej", "trolley", "bus", "mhd", "městská doprava", "městská hromadná doprava"]
+          "terms": ["trolejbus", "trolejbusový", "trolejbusová", "trolejbusu", "spojení", "linka", "spoj", "trolej", "trolley", "bus", "mhd", "městská doprava", "městská hromadná doprava"],
+          "relation": {
+            "role_labels": {
+              "": "Segment trasy",
+              "backward": "Segment trasy (proti směru)",
+              "forward": "Segment trasy (po směru)",
+              "platform": "Nástupiště",
+              "platform_entry_only": "Nástupiště (pouze nástup)",
+              "platform_exit_only": "Nástupiště (pouze výstup)",
+              "stop": "Zastávka",
+              "stop_entry_only": "Zastávka (pouze nástup)",
+              "stop_exit_only": "Zastávka (pouze výstup)"
+            }
+          }
         },
         "type/route_master": {
           "name": "Řídicí relace trasy",
@@ -6750,6 +6886,10 @@
         "railway/station": {
           "name": "Železniční stanice",
           "terms": ["železniční stanice", "železnice", "vhd", "hd", "hromadná doprava", "veřejná doprava", "nádraží", "vlak", "vlaková stanice", "vlakové nádraží", "železniční nádraží"]
+        },
+        "railway/stop": {
+          "name": "Místo zastavení vlaku",
+          "terms": ["misto zastaveni vlaku", "zastavení vlaku", "zastaveni vlaku"]
         },
         "office/travel_agent": {
           "name": "Cestovní kancelář",
@@ -6961,8 +7101,8 @@
           "terms": ["noha", "nohy", "chodidla", "kotník", "kotnik", "podiatrie"]
         },
         "amenity/charging_station/charging_station_bicycle_designated": {
-          "name": "Nabíječka elektrokol",
-          "terms": ["nabíjecí stanice pro elektrokola", "nabíječka", "nabíjecí stanice", "elektrokolo", "stanice pro elektrokola", "elektrické kolo", "nabíječ", "nabíječka akumulátoru elektrokola"]
+          "name": "Dobíjecí stanice elektrokol",
+          "terms": ["dobijeci stanice elektrokol", "nabíjecí stanice pro elektrokola", "nabijeci stanice pro elektrokola", "nabíječka", "nabijecka", "nabíječka akumulátoru elektrokola"]
         },
         "aerialway/station": {
           "name": "Stanice lanovky",

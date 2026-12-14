@@ -347,7 +347,6 @@
     <string name="quest_generic_item_invalid_value">حدد قيمة أكثر دقة</string>
     <string name="quest_buildingType_answer_multiple_types">له أغراض متعددة</string>
     <string name="quest_buildingType_answer_multiple_types_description">ما عليك سوى تحديد الغرض الرئيسي من هذا المبنى. على سبيل المثال إذا كان هناك محل في الطابق الأرضي مع شقق فوقه، فهو لا يزال مبنى سكني بشكل أساسي.</string>
-    <string name="quest_buildingType_answer_construction_site">لا يزال قيد الإنشاء</string>
     <string name="quest_buildingType_residential">سكني</string>
     <string name="quest_buildingType_residential_description">سكن وبناء يعيش به الناس</string>
     <string name="quest_buildingType_house">منزل - بيت</string>
@@ -572,7 +571,6 @@
     <string name="link_welcome_mat_description">معلومات عامة حول خريطة الشارع المفتوحة وكيفية العمل مع خريطة الشارع المفتوحة كمنظمة</string>
     <string name="link_mapillary_description">تطبيق وخدمة مشاركة صور الشوارع والطرق للعديد من المساهمين، وهي أداة تسمح بشكل صريح باستخدام صورها للمساهمة في خريطة الشارع المفتوحة</string>
     <string name="link_openstreetcam_description">تطبيق وخدمة مشاركة صور الشارع للعديد من المساهمين، مع إذن صريح للاستخدام للمساهمة في خريطة الشارع المفتوحة</string>
-    <string name="link_openrouteservice_wheelchair_description">التنقل خطوة بخطوة للكراسي المتحركة</string>
     <string name="link_nominatim_description">المشفر الجغرافي لبيانات خريطة الشارع المفتوحة، الذي تستخدمه العديد من الخدمات الأخرى</string>
     <string name="link_city_roads_description">جعل جميع طرق المدينة قابلة للطباعة على القمصان والأكواب …</string>
     <string name="link_myosmatic_description">قم بإنشاء خرائط مدينة قابلة للطباعة في بضع خطوات سهلة، اختياريًا باستخدام دليل الشارع</string>
@@ -580,7 +578,6 @@
     <string name="link_show_me_the_way_description">شاهد تعديلات خريطة الشارع المفتوحة تحدث في الوقت الفعلي</string>
     <string name="link_osrm_description">أسرع محرك ملاحة وتوجيه يعتمد على خريطة الشارع المفتوحة</string>
     <string name="link_openrouteservice_description">التنقل لمختلف المركبات والمشاة، ولكل منها ما يفضله. يمكن أن تظهر أيضًا خطوط متوازنة (المناطق المتاحة في غضون X دقيقة من نقطة البداية).</string>
-    <string name="link_osm_haiku_description">استخدام بيانات خريطة الشارع المفتوحة لإنشاء الهايكو (نوع من الشعر الياباني)</string>
     <string name="link_openinframap_description">خريطة توضح البنية التحتية للطاقة والاتصالات والغاز والنفط</string>
     <string name="link_openorienteeringmap_description">إنشاء خرائط قابلة للطباعة لرياضة التوجيه</string>
     <string name="link_openstreetbrowser_description">خريطة لتصفح بيانات خريطة الشارع المفتوحة حسب الفئة والنوع</string>
@@ -695,13 +692,10 @@
     <string name="pref_title_sync2">تحميل الإجابات تلقائيًا</string>
     <string name="open_url">رابط مفتوح</string>
     <string name="quest_buildingType_silo">صومعة</string>
-    <string name="quest_buildingType_historic">تاريخي/قديم</string>
-    <string name="quest_buildingType_historic_description">بناء ذو قيمة تاريخية، شيد لغرض غير معروف أو غير واضح</string>
     <string name="quest_buildingType_abandoned">مهجور</string>
     <string name="quest_buildingType_abandoned_description">مبنى غير مستخدم وظيفته أو غرضه الأصلي غير معروف</string>
     <string name="quest_buildingType_ruins">أطلال/أنقاض/خرائب</string>
     <string name="quest_buildingType_ruins_description">مبنى مهجور أو تالف و / أو غير معروف</string>
-    <string name="link_disaster_ninja_description">الخريطة التي تظهر الكوارث الطبيعية الأخيرة، مثيرة للاهتمام لواضعي الخرائط الإنسانية. يعرض أيضًا العديد من الإحصائيات الشيقة لتحليل مدى دقة وحداثة الأماكن.</string>
     <string name="quest_lanes_title">كم عدد مسارات الطريق الواحد للسيارات في هذا الطريق؟</string>
     <string name="quest_lanes_answer_noLanes">لا توجد مسارات بعلامات ولافتات مرورية</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">يوجد مسار ذو اتجاهين للانعطاف إلى اليسار</string>

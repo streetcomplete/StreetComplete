@@ -158,7 +158,7 @@ Zadané informácie sa priamo pridávajú do OpenStreetMap vo vašom mene bez po
     <string name="quest_sport_ice_hockey">Ľadový hokej</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Vyberte:</string>
+    <string name="quest_select_hint">Vyberte</string>
     <string name="quest_sport_manySports_confirmation_description">Je toto ihrisko určené výhradne pre tieto športy (je tu označenie a vybavenie), alebo je to univerzálne ihrisko pre rôzne druhy hier?</string>
     <string name="quest_manySports_confirmation_specific">Výhradne tieto</string>
     <string name="quest_manySports_confirmation_generic">Všeobecné použitie</string>
@@ -363,7 +363,6 @@ Ak pozdĺž cesty nie je žiadna značka obmedzujúca rýchlosť na zvýraznenej
     <string name="quest_generic_item_invalid_value">Vyberte prosím presnejšiu možnosť.</string>
     <string name="quest_buildingType_answer_multiple_types">Má viac účelov</string>
     <string name="quest_buildingType_answer_multiple_types_description">Jednoducho vyberte hlavný účel tejto budovy. Napríklad ak sú na prízemí obchody a nad nimi sú byty, je to stále hlavne bytový dom.</string>
-    <string name="quest_buildingType_answer_construction_site">Stále vo výstavbe</string>
     <string name="quest_buildingType_residential">Bytový dom</string>
     <string name="quest_buildingType_residential_description">budova kde žijú ľudia</string>
     <string name="quest_buildingType_house">Dom</string>
@@ -586,7 +585,6 @@ A nakoniec, nezabudnite na bezpečnosť - všímajte si vášho okolia a nevstup
     <string name="link_welcome_mat_description">Všeobecné informácie o OpenStreetMap a ako pracovať s OSM ako organizácia</string>
     <string name="link_mapillary_description">Služba a aplikácie pre zdieľanie crowdsourcovaných fotiek ulíc s výslovným oprávnením pre ich použitie pre prispievanie do OSM</string>
     <string name="link_openstreetcam_description">Služba a aplikácie pre zdieľanie crowdsourcovaných fotiek ulíc s výslovným oprávnením pre ich použitie pre prispievanie do OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Postupná navigácia pre vozičkárov</string>
     <string name="link_nominatim_description">Geokóder pre OSM dáta používaný množstvom ďalších služieb</string>
     <string name="link_city_roads_description">Vyrendrujte si všetky cesty v meste pre tlač na tričká, hrnčeky atď.</string>
     <string name="link_myosmatic_description">Jednoducho si vygenerujte tlačiteľné mapy miest, voliteľne aj so zoznamom ulíc</string>
@@ -594,7 +592,6 @@ A nakoniec, nezabudnite na bezpečnosť - všímajte si vášho okolia a nevstup
     <string name="link_show_me_the_way_description">Pozrite sa, ako sa dejú úpravy OSM v reálnom čase</string>
     <string name="link_osrm_description">Najrýchlejší navigačný engine</string>
     <string name="link_openrouteservice_description">Navigácia pre rôzne vozidlá a pre peších s možnosťou nastavenia preferencií. Môžete zobraziť aj isochrony (oblasť dosiahnuteľnú za X minút sa z miesta).</string>
-    <string name="link_osm_haiku_description">Použiť OSM dáta na vygenerovanie haiku (forma japonskej poézie)</string>
     <string name="link_openinframap_description">Mapa zobrazujúca energetickú, telekomunikačné, plynovú a ropnú infraštruktúru</string>
     <string name="link_openorienteeringmap_description">Vytvorte si tlačiteľnú mapu pre orientačný šport</string>
     <string name="link_openstreetbrowser_description">Mapa umožňujúca prechádzanie OpenStreetMap mapy podľa kategórií</string>
@@ -708,13 +705,10 @@ Pamätajte, že táto aplikácia sa pýta na súpisné číslo budovy až po ur�
     <string name="pref_title_sync2">Nahrať odpoveď automaticky</string>
     <string name="open_url">Otvoriť URL adresu</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Historická</string>
-    <string name="quest_buildingType_historic_description">budova historického významu, ktorá neslúži žiadnym občianskym, náboženským, alebo komerčným účelom</string>
     <string name="quest_buildingType_abandoned">Opustená</string>
     <string name="quest_buildingType_abandoned_description">nevyužívaná budova, ktorej pôvodná funkcia alebo účel nie je známy</string>
     <string name="quest_buildingType_ruins">Ruina</string>
     <string name="quest_buildingType_ruins_description">opustená, zničená a neidentifikovateľná budova</string>
-    <string name="link_disaster_ninja_description">Mapa, ktorá zobrazuje aktuálne prírodné katastrofy, zaujímavá pre humanitárnych maperov. Ďalej sú tu zaujímavé štatistiky, podľa ktorých je možné analyzovať, ako sú miesta dobre zmapovaná a aktuálne.</string>
     <string name="quest_lanes_title">Koľko jazdných pruhov pre autá má táto cesta?</string>
     <string name="quest_lanes_answer_noLanes">Bez vyznačených pruhov</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Má obojsmerný pruh pre odbočenie vľavo</string>

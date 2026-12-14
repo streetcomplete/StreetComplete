@@ -158,7 +158,7 @@ Le informazioni inserite vengono aggiunte direttamente su OpenStreetMap a tuo no
     <string name="quest_sport_ice_hockey">Hockey su ghiaccio</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Seleziona:</string>
+    <string name="quest_select_hint">Seleziona</string>
     <string name="quest_sport_manySports_confirmation_description">Questo campo è costruito specificamente per questi sport (sono disegnate le linee, c'è l'attrezzatura specifica) oppure si tratta di un campo generico utilizzabile per qualsiasi di sport?</string>
     <string name="quest_manySports_confirmation_specific">Nello specifico questi</string>
     <string name="quest_manySports_confirmation_generic">Utilizzo generico</string>
@@ -363,7 +363,6 @@ Se non ci sono cartelli lungo tutta la strada nel tratto evidenziato allora si a
     <string name="quest_generic_item_invalid_value">Selezionare un valore più specifico.</string>
     <string name="quest_buildingType_answer_multiple_types">Ha più usi</string>
     <string name="quest_buildingType_answer_multiple_types_description">Seleziona lo scopo principale di questo edificio. Es. se c'è un negozio al piano terra con appartamenti sopra di esso, si tratta sempre di un condominio.</string>
-    <string name="quest_buildingType_answer_construction_site">È ancora in costruzione</string>
     <string name="quest_buildingType_residential">Residenziale</string>
     <string name="quest_buildingType_residential_description">un edificio dove le persone vivono</string>
     <string name="quest_buildingType_house">Casa</string>
@@ -588,7 +587,6 @@ Infine, ricorda di stare al sicuro: fa attenzione a ciò che ti circonda e non e
     <string name="link_welcome_mat_description">Informazioni generali su OpenStreetMap e come lavorare con OSM come organizzazione</string>
     <string name="link_mapillary_description">Un servizio e un'app per condividere immagini stradali create dagli utenti, con un permesso esplicito per usarle e contribuire a OSM</string>
     <string name="link_openstreetcam_description">Un servizio e un'app per condividere immagini stradali create dagli utenti, con un permesso esplicito per usarle e contribuire a OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Navigazione passo-passo per utenti in carrozzina</string>
     <string name="link_nominatim_description">Il geocoder per i dati OSM, utilizzato da molti altri servizi</string>
     <string name="link_city_roads_description">Mostra tutte le strade di una città, per stamparle su magliette, tazze, ecc.</string>
     <string name="link_myosmatic_description">Genera mappe cittadine stampabili in pochi semplici passi, opzionalmente con un elenco di strade</string>
@@ -596,7 +594,6 @@ Infine, ricorda di stare al sicuro: fa attenzione a ciò che ti circonda e non e
     <string name="link_show_me_the_way_description">Guarda le modifiche OSM mentre avvengono in tempo reale</string>
     <string name="link_osrm_description">Il navigatore più veloce</string>
     <string name="link_openrouteservice_description">Navigazione per molti tipi di veicoli e pedoni, ciascuno con le proprie impostazioni. Può anche mostrare linee isocrone (aree raggiungibili in X minuti da un punto di partenza).</string>
-    <string name="link_osm_haiku_description">Usa dati OSM per creare un haiku (una forma di poesia giapponese)</string>
     <string name="link_openinframap_description">Una mappa che mostra infrastrutture elettriche, di telecomunicazioni, gas e petrolio</string>
     <string name="link_openorienteeringmap_description">Crea mappe stampabili per l'orienteering</string>
     <string name="link_openstreetbrowser_description">Una mappa per navigare le caratteristiche di OpenStreetMap per categoria</string>
@@ -712,13 +709,10 @@ riconoscimento</string>
     <string name="pref_title_sync2">Carica risposte automaticamente</string>
     <string name="open_url">Apri URL</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Storico</string>
-    <string name="quest_buildingType_historic_description">costruzione di valore storico, costruito per utilizzi sconosciuti o non chiari</string>
     <string name="quest_buildingType_abandoned">Abbandonato</string>
     <string name="quest_buildingType_abandoned_description">costruzione inutilizzata, la cui funzione o scopo originale è sconosciuto</string>
     <string name="quest_buildingType_ruins">Rovine</string>
     <string name="quest_buildingType_ruins_description">Fatiscente, edificio in rovina e non identificabile</string>
-    <string name="link_disaster_ninja_description">Mappe che mostrano disastri naturali recenti, interessanti per i mappatori umanitari. Inoltre, mostrano molte statistiche interessanti per analizzare quanto i luoghi sono ben mappati o aggiornati.</string>
     <string name="quest_lanes_title">Quante corsie per automobili ha questa strada?</string>
     <string name="quest_lanes_answer_noLanes">Nessuna corsia indicata</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Ha una corsia a doppio senso a sinistra</string>
@@ -1473,6 +1467,8 @@ Un piano del tetto va contato quando ci sono finestre nel tetto. Quindi, un tett
     <string name="quest_lanes_answer_oneLaneOnly">Solo una corsia contrassegnata</string>
     <string name="quest_shop_gone_replaced_answer_hint2">Digita quello che stai cercando</string>
     <string name="link_gomap_description">Editor OSM avanzato per iOS</string>
+    <string name="link_terraink_description">Crea meravigliosi poster personalizzati di città o isolati
+</string>
     <string name="quest_place_vacant_type_title">Questo luogo è ancora vuoto?</string>
     <string name="about_title">Riguardo a %1$s</string>
     <string name="leave_note_quest_context_hint">Non so rispondere “%1$s”:</string>

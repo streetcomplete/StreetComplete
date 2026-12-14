@@ -1392,7 +1392,7 @@
           "terms": ["vrtuljak u zabavnom parku", "ringišpil", "karusel"]
         },
         "attraction/animal": {
-          "name": "Životinjska nastamba",
+          "name": "Nastamba za životinje",
           "terms": ["životinja", "kavez", "akvarij", "terarij", "dupinarij", "safari", "lav", "majmun", "slon", "riba", "insekt", "zmija", "zoološki", "zoo"]
         },
         "attraction/big_wheel": {
@@ -4074,7 +4074,7 @@
           "terms": ["područje tunela", "zona tunela"]
         },
         "man_made/utility_pole": {
-          "name": "komunalni stup",
+          "name": "Komunalni stup",
           "terms": ["uslužni stup", "stup infrastrukturnih vodova", "bandera"]
         },
         "man_made/video_wall": {
@@ -4241,7 +4241,7 @@
         },
         "natural/saddle": {
           "name": "Prijevoj",
-          "terms": ["planinarski prijevoj", "sedlo"]
+          "terms": ["planinski prijevoj", "sedlo"]
         },
         "natural/sand": {
           "name": "Pijesak",
@@ -4256,7 +4256,7 @@
           "terms": ["šikara", "zaraslo zemljište", "gust šibljak", "guštara", "guštik", "šiprag", "šipražje", "gustiš", "šiblje", "samoniklo šiblje", "šibljar", "šibljik", "makija"]
         },
         "natural/shingle": {
-          "name": "Krupan šljunak",
+          "name": "Krupni šljunak",
           "terms": ["plaža", "šljunak", "kamenčići", "riječno korito", "zaobljeni fragmenti stijena", "kamenje"]
         },
         "natural/shrub": {
@@ -4703,7 +4703,7 @@
           "name": "Farma"
         },
         "place/hamlet": {
-          "name": "Zaseok",
+          "name": "Zaselak",
           "terms": ["zaseok", "seoce"]
         },
         "place/island": {
@@ -5108,7 +5108,7 @@
           "terms": ["laka željeznica", "terminal", "stanica", "postaja", "pruga", "tramvaj", "transport", "trolejbus"]
         },
         "public_transport/station_monorail": {
-          "name": "Stanica jednotračnog vlaka",
+          "name": "Stanica jednotračne željeznice",
           "terms": ["javni transport", "jednotračni", "javni prijevoz", "stanica", "terminal"]
         },
         "public_transport/station_subway": {
@@ -5356,7 +5356,7 @@
           "terms": ["poljoprivredni strojevi", "poljoprivredni alati", "gnojiva", "pesticidi", "sjeme", "poljoprivredna ljekarna"]
         },
         "shop/alcohol": {
-          "name": "Prodavaonica alkoholnih pića",
+          "name": "Trgovina alkoholnih pića",
           "terms": ["prodavaonica alkoholnih pića", "diskont pića", "dućan pića", "dućan s pićem"]
         },
         "shop/anime": {
@@ -5364,7 +5364,7 @@
           "terms": ["daki manikura", "figurica", "japan", "manga"]
         },
         "shop/antiques": {
-          "name": "Antikvarnica",
+          "name": "Antikvarijat",
           "terms": ["vintage", "antikvarijat", "starine", "stari namještaj", "rabljene knjige"]
         },
         "shop/appliance": {
@@ -5455,7 +5455,7 @@
           "terms": ["marihuana", "kanabis", "420"]
         },
         "shop/car": {
-          "name": "Prodavaonica automobila",
+          "name": "Trgovina automobila",
           "terms": ["autozastupnik", "auto trgovina"]
         },
         "shop/car/second_hand": {
@@ -5471,7 +5471,7 @@
           "terms": ["automehaničar", "auto-servis", "auto servis"]
         },
         "shop/caravan": {
-          "name": "Trgovina kampprikolicama",
+          "name": "Trgovina kamp prikolica",
           "terms": ["kamper", "kamp prikolice"]
         },
         "shop/carpet": {
@@ -5496,7 +5496,7 @@
         },
         "shop/chocolate": {
           "name": "Trgovina čokolade",
-          "terms": ["dućan čokolade", "čokolaterija", "bombonijera"]
+          "terms": ["trgovina čokolade", "čokolaterija", "bombonijera"]
         },
         "shop/clothes": {
           "name": "Trgovina odjećom",
@@ -5532,24 +5532,24 @@
           "terms": ["antikviteti", "stari novac", "kolekcionari", "figure", "numizmatika"]
         },
         "shop/computer": {
-          "name": "Prodavaonica računala",
-          "terms": ["trgovina računalne opreme"]
+          "name": "Trgovina računalne opreme",
+          "terms": ["desktop", "hardver", "laptop", "operativni sustav", "softver"]
         },
         "shop/confectionery": {
-          "name": "Prodavaonica slatkiša",
-          "terms": ["trgovina slatkišima", "bombonijera", "slastičarna"]
+          "name": "Trgovina slatkiša",
+          "terms": ["prodavaonica slatkiša", "bombonijera", "slastičarna"]
         },
         "shop/convenience": {
-          "name": "Trgovina mješovitom robom",
+          "name": "Trgovina mješovite robe",
           "terms": ["dućan", "trgovina", "prodavaonica", "samoposluga", "kvartovska trgovina", "trgovina mješovitom robom", "prodavaonica mješovite robe"]
         },
         "shop/copyshop": {
-          "name": "Fotokopiraona",
+          "name": "Fotokopirnica",
           "terms": ["copy dućan", "trgovina za kopiranje", "kopiraonica"]
         },
         "shop/cosmetics": {
           "name": "Prodavaonica kozmetike",
-          "terms": ["make-up", "trgovina kozmetike", "trogvina kozmetičkih proizvoda"]
+          "terms": ["make-up", "trgovina kozmetike", "trgovina kozmetičkih proizvoda"]
         },
         "shop/country_store": {
           "name": "Trgovina seoskim potrepštinama",
@@ -5561,11 +5561,11 @@
         },
         "shop/curtain": {
           "name": "Trgovina zavjesa",
-          "terms": ["trgovina zavjesama", "trgovina zastora"]
+          "terms": ["trgovina zavjesa", "trgovina zastora"]
         },
         "shop/dairy": {
           "name": "Trgovina mliječnih proizvoda",
-          "terms": ["prodavaonica mlječnih proizvoda"]
+          "terms": ["trgovina mlječnih proizvoda"]
         },
         "shop/deli": {
           "name": "Trgovina delikatesa",
@@ -5593,10 +5593,10 @@
         },
         "shop/electrical": {
           "name": "Trgovina elektroopreme",
-          "terms": ["elektrotrgovina", "trgovina električnom opremom"]
+          "terms": ["elektrotrgovina", "trgovina električne opreme"]
         },
         "shop/electronics": {
-          "name": "Prodavaonica elektronike",
+          "name": "Trgovina elektroničke opreme",
           "terms": ["trgovina elektroničke opreme", "prodavaonica elektroničke robe", "trgovina elektroničke robe", "prodavaonica elektroničke opreme", "dućan s elektroničkom opremom", "dućan elektroničke robe"]
         },
         "shop/erotic": {
@@ -5612,7 +5612,7 @@
           "terms": ["akupunktura", "alternativa", "aromaterapija", "kristali", "eletrična ulja", "meditacija", "new age", "ezoterija"]
         },
         "shop/fabric": {
-          "name": "Trgovina za tkanine",
+          "name": "Trgovina tkaninama",
           "terms": ["šivanje", "tekstil", "tkanine na metre", "metraža"]
         },
         "shop/farm": {
@@ -5631,7 +5631,7 @@
           "terms": ["trgovina kaminima i pećima", "trgovina grijaćih tijela"]
         },
         "shop/fishing": {
-          "name": "Prodavaonica ribolovne opreme",
+          "name": "Trgovina ribolovne opreme",
           "terms": ["ribarska trgovina", "trgovina ribičke opreme i pribora"]
         },
         "shop/flooring": {
@@ -5639,7 +5639,7 @@
           "terms": ["pločice", "podne obloge", "kamen", "laminat", "linoleum", "parket"]
         },
         "shop/florist": {
-          "name": "Cvjećarna",
+          "name": "Cvjećarnica",
           "terms": ["cvjećara", "cvjećarna", "cvjećarnica", "trgovina cvijećem", "prodavaonica cvijeća"]
         },
         "shop/frame": {
@@ -5775,7 +5775,7 @@
           "terms": ["kožna galanterija"]
         },
         "shop/lighting": {
-          "name": "Prodavaonica rasvjetnih tijela",
+          "name": "Trgovina rasvjetnih tijela",
           "terms": ["rasvjeta", "rasvjetna tijela", "svjetiljke", "žarulje", "fluorescentna rasvjeta"]
         },
         "shop/locksmith": {
@@ -5812,14 +5812,14 @@
         },
         "shop/model": {
           "name": "Trgovina modela",
-          "terms": ["hobby trgovina", "izrada modela", "kompleti modela", "modli željeznica", "modeli brodova", "makete"]
+          "terms": ["hobby trgovina", "izrada modela", "kompleti modela", "modeli željeznica", "modeli brodova", "makete"]
         },
         "shop/money_lender": {
           "name": "Zalagaonica",
           "terms": ["zajmodavac novca", "lihvar"]
         },
         "shop/motorcycle": {
-          "name": "Prodavaonica motocikala",
+          "name": "Trgovina motocikala",
           "terms": ["trgovina motocikala", "motocikl"]
         },
         "shop/motorcycle_repair": {
@@ -5835,7 +5835,7 @@
           "terms": ["muzička trgovina", "muzički dućan", "gitare", "bubnjevi"]
         },
         "shop/newsagent": {
-          "name": "Kiosk s novinama",
+          "name": "Prodavaonica novina",
           "terms": ["novine", "tisak"]
         },
         "shop/nutrition_supplements": {
@@ -5859,7 +5859,7 @@
           "terms": ["online trgovina", "preuzimanje"]
         },
         "shop/paint": {
-          "name": "Prodavaonica boja",
+          "name": "Trgovina boja",
           "terms": ["boje i lakovi", "skladište boje", "trgovina boje"]
         },
         "shop/party": {
@@ -5884,7 +5884,7 @@
         },
         "shop/pet": {
           "name": "Trgovina za kućne ljubimce",
-          "terms": ["dućan za kućne ljubimce", "dućan s kućnim ljubimcima", "pet store", "pet shop", "trgovina kućnim ljubimcima", "trgovina za kućne ljubimce", "prodavaonica kućnih ljubimaca", "prodavaonica ljubimaca", "prodavaonica za kućne ljubimce", "trgovina opreme za kućne ljubimce"]
+          "terms": ["trgovina za kućne ljubimce", "dućan s kućnim ljubimcima", "pet store", "pet shop", "trgovina kućnim ljubimcima", "prodavaonica kućnih ljubimaca", "prodavaonica ljubimaca", "prodavaonica za kućne ljubimce", "trgovina opreme za kućne ljubimce"]
         },
         "shop/pet_grooming": {
           "name": "Frizer za kućne ljubimce",
@@ -6021,7 +6021,7 @@
           "terms": ["alati", "najam", "najam opreme"]
         },
         "shop/toys": {
-          "name": "Prodavaonica igračaka",
+          "name": "Trgovina igračaka",
           "terms": ["trgovina igračaka", "trgovina s igračkama", "trgovina igračkama", "dućan s igračkama", "prodavaonica igračaka"]
         },
         "shop/trade": {
@@ -6057,15 +6057,15 @@
           "terms": ["videoteka", "video", "video-kaseta", "video kaseta", "video kazeta", "video-kazeta", "iznajmljivanje video kazeta", "iznajmljivanje dvda", "iznajmljivanje dvd-a", "dvd", "blue ray", "iznajmljivanje blue raya", "blue-ray", "iznajmljivanje blue-raya"]
         },
         "shop/video_games": {
-          "name": "Prodavaonica video igara",
+          "name": "Trgovina video igara",
           "terms": ["računalne igre", "igrice"]
         },
         "shop/watches": {
-          "name": "Trgovina satovima",
+          "name": "Trgovina satova",
           "terms": ["urar", "sajdžija", "časovničar"]
         },
         "shop/water": {
-          "name": "Prodavaonica pitke vode",
+          "name": "Trgovina pitke vode",
           "terms": ["voda u bocama", "pitka voda"]
         },
         "shop/water_sports": {
@@ -6089,7 +6089,7 @@
           "terms": ["prodavaonica roleta za prozore"]
         },
         "shop/wine": {
-          "name": "Prodavaonica vina",
+          "name": "Trgovina vinima",
           "terms": ["vino", "trgovina vinima"]
         },
         "shop/yes": {
@@ -6681,7 +6681,7 @@
           "terms": ["brodaska benzinska postaja", "dizel", "petrol", "čamac", "brod"]
         },
         "waterway/lock_gate": {
-          "name": "Vrata brane",
+          "name": "Vrata brodske prevodnice",
           "terms": ["kanal", "vrata ustave"]
         },
         "waterway/milestone": {
@@ -6755,6 +6755,10 @@
         "railway/station": {
           "name": "Željeznička stanica",
           "terms": ["javni transport", "željeznica", "željeznička stanica", "željeznička postaja", "tranzit"]
+        },
+        "railway/stop": {
+          "name": "Mjesto stajanja vlaka",
+          "terms": ["željeznička stanica", "javni prijevoz", "javni tranzit", "željeznica", "tračnice", "pruga", "transport"]
         },
         "office/travel_agent": {
           "name": "Putnička agencija",

@@ -158,7 +158,7 @@ Informacije, ki jih vnesete, so neposredno dodane v OpenStreetMap v vašem imenu
     <string name="quest_sport_ice_hockey">Hokej na ledu</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Izberite:</string>
+    <string name="quest_select_hint">Izberite</string>
     <string name="quest_sport_manySports_confirmation_description">Ali je to športno igrišče narejeno prav za te športe (ustrezne oznake in oprema) ali splošno za vse vrste športa?</string>
     <string name="quest_manySports_confirmation_specific">Specifično za te športe</string>
     <string name="quest_manySports_confirmation_generic">Splošen namen</string>
@@ -363,7 +363,6 @@ Delno pomeni, da voziček ima dostop, stranišče pa nima ročajev ali prilagoje
     <string name="quest_generic_item_invalid_value">Izberite bolj podrobno vrednost.</string>
     <string name="quest_buildingType_answer_multiple_types">Ima več namenov</string>
     <string name="quest_buildingType_answer_multiple_types_description">Označite glavni namen, rabo, stavbe. Npr. če je v pritličju trgovina, nad njo pa stanovanja, gre še vedno za stanovanjsko stavbo.</string>
-    <string name="quest_buildingType_answer_construction_site">Še vedno je v gradnji</string>
     <string name="quest_buildingType_residential">Stanovanjska zgradba</string>
     <string name="quest_buildingType_residential_description">Zgradba, kjer ljudje bivajo</string>
     <string name="quest_buildingType_house">Hiša</string>
@@ -588,7 +587,6 @@ In ne pozabi ostati varen! Spremljaj okolico okrog sebe in ne vstopaj na zasebna
     <string name="link_welcome_mat_description">Splošne informacije o OpenStreetMap-u in kako delati z OSM kot organizacijo</string>
     <string name="link_mapillary_description">Storitev in aplikacija, kjer lahko kdorkoli naloži fotografije iz cest in ulic. Slike lahko uporabimo za urejanje OSM zemljevida</string>
     <string name="link_openstreetcam_description">Storitev in aplikacija, kjer lahko kdorkoli naloži fotografije iz cest in ulic. Slike lahko uporabimo za urejanje OSM zemljevida</string>
-    <string name="link_openrouteservice_wheelchair_description">Navigacija "po korakih" za uporabnike invalidskega vozička.</string>
     <string name="link_nominatim_description">Geokoder za OSM podatke, ki ga uporabljajo številne druge storitve</string>
     <string name="link_city_roads_description">Ustvari umetnino iz vseh cest v mestu, za tisk na majice, skodelice,...</string>
     <string name="link_myosmatic_description">Ustvari natisljive mestne zemljevide z le nekaj preprostimi koraki, opcijsko tudi z ulično mapo</string>
@@ -596,7 +594,6 @@ In ne pozabi ostati varen! Spremljaj okolico okrog sebe in ne vstopaj na zasebna
     <string name="link_show_me_the_way_description">Opazuj OSM spremembe v realnem času</string>
     <string name="link_osrm_description">Najhitrejši navigacijski stroj naokrog</string>
     <string name="link_openrouteservice_description">Navigacija za različna vozila in pešče, vsak s svojimi možnostm. Lahko pokaže celo izohrone (območja, ki jih lahko dosežemo v X minutah od izhodišča).</string>
-    <string name="link_osm_haiku_description">Ustvari haikuje (vrsta japonske pesmi) z uporabo OSM podatkov</string>
     <string name="link_openinframap_description">Zemljevid, ki prikazuje električno in telekomunikacijsko infraktrukturo ter plinovode in naftovode</string>
     <string name="link_openorienteeringmap_description">Ustvari natisljive zemljevide za orientacijske športe</string>
     <string name="link_openstreetbrowser_description">Zemljevid za brskanje po OpenStreetMap-u po kategorijah</string>
@@ -713,13 +710,10 @@ nivoji</string>
     <string name="pref_title_sync2">Samodejno naloži odgovore</string>
     <string name="open_url">Odpri URL</string>
     <string name="quest_buildingType_silo">Silos</string>
-    <string name="quest_buildingType_historic">Zgodovinska</string>
-    <string name="quest_buildingType_historic_description">Zgradba zgodovinskega pomena zgrajena z neznanim ali nejasnim namenom</string>
     <string name="quest_buildingType_abandoned">Zapuščena</string>
     <string name="quest_buildingType_abandoned_description">neuporabljena stavba, katere prvotna funkcija ni znana</string>
     <string name="quest_buildingType_ruins">Razvaline</string>
     <string name="quest_buildingType_ruins_description">razpadajoča, uničena ali nerazpoznavna stavba</string>
-    <string name="link_disaster_ninja_description">Zemljevid, ki prikazuje nedavne naravne nesreče, zanimive za humanitarne kartografe. Prikazuje tudi zanimive statistike za analizo, kako dobro so kraji skartirani.</string>
     <string name="quest_lanes_title">Koliko pasov ima ta cesta?</string>
     <string name="quest_lanes_answer_noLanes">Ni označenih pasov</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Ima dvosmerni pas za zavijanje na levo</string>

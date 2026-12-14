@@ -4997,6 +4997,10 @@
           "name": "電力開關系統",
           "terms": ["電力開關系統"]
         },
+        "power/terminal": {
+          "name": "建築物電力線錨定點",
+          "terms": ["建築物電力線錨定點"]
+        },
         "power/tower": {
           "name": "高壓電塔",
           "terms": ["高壓電塔"]
@@ -5126,6 +5130,14 @@
         },
         "public_transport/stop_area": {
           "name": "停靠區",
+          "relation": {
+            "role_labels": {
+              "entrance": "入口",
+              "subway_entrance": "捷運站入口",
+              "stop": "公車站",
+              "platform": "月台"
+            }
+          },
           "terms": ["停靠區", "停靠區域", "停泊區", "停泊區域", "停車區", "停車區域"]
         },
         "public_transport/stop_position": {
@@ -6517,11 +6529,31 @@
         },
         "type/route": {
           "name": "路線",
-          "terms": ["路線"]
+          "terms": ["路線"],
+          "relation": {
+            "role_labels": {
+              "": "路線片段",
+              "forward": "路線片段（順向）",
+              "backward": "路線片段（逆向）"
+            }
+          }
         },
         "type/route/aerialway": {
           "name": "空中索道路線",
-          "terms": ["纜車路線"]
+          "terms": ["纜車路線"],
+          "relation": {
+            "role_labels": {
+              "": "路線片段",
+              "backward": "路線片段（逆向）",
+              "forward": "路線片段（順向）",
+              "platform": "月台",
+              "platform_entry_only": "月台（僅上車）",
+              "platform_exit_only": "月台（僅下車）",
+              "stop": "公車站",
+              "stop_entry_only": "公車站（僅上車）",
+              "stop_exit_only": "公車站（僅下車）"
+            }
+          }
         },
         "type/route/bicycle": {
           "name": "自行車路線",
@@ -6529,6 +6561,19 @@
         },
         "type/route/bus": {
           "name": "公車路線",
+          "relation": {
+            "role_labels": {
+              "": "路線片段",
+              "backward": "路線片段（逆向）",
+              "forward": "路線片段（順向）",
+              "platform": "月台",
+              "platform_entry_only": "月台（僅上車）",
+              "platform_exit_only": "月台（僅下車）",
+              "stop": "公車站",
+              "stop_entry_only": "公車站（僅上車）",
+              "stop_exit_only": "公車站（僅下車）"
+            }
+          },
           "terms": ["客運路線", "巴士路線"]
         },
         "type/route/climbing": {
@@ -6541,7 +6586,20 @@
         },
         "type/route/ferry": {
           "name": "渡輪航線",
-          "terms": ["渡輪路線"]
+          "terms": ["渡輪路線"],
+          "relation": {
+            "role_labels": {
+              "": "路線片段",
+              "backward": "路線片段（逆向）",
+              "forward": "路線片段（順向）",
+              "platform": "月台",
+              "platform_entry_only": "月台（僅上車）",
+              "platform_exit_only": "月台（僅下車）",
+              "stop": "公車站",
+              "stop_entry_only": "公車站（僅上車）",
+              "stop_exit_only": "公車站（僅下車）"
+            }
+          }
         },
         "type/route/foot": {
           "name": "步行路線",
@@ -6557,11 +6615,37 @@
         },
         "type/route/light_rail": {
           "name": "輕軌路線",
-          "terms": ["輕軌電車路線"]
+          "terms": ["輕軌電車路線"],
+          "relation": {
+            "role_labels": {
+              "": "路線片段",
+              "backward": "路線片段（逆向）",
+              "forward": "路線片段（順向）",
+              "platform": "月台",
+              "platform_entry_only": "月台（僅上車）",
+              "platform_exit_only": "月台（僅下車）",
+              "stop": "公車站",
+              "stop_entry_only": "公車站（僅上車）",
+              "stop_exit_only": "公車站（僅下車）"
+            }
+          }
         },
         "type/route/monorail": {
           "name": "單軌路線",
-          "terms": ["單軌電車路線"]
+          "terms": ["單軌電車路線"],
+          "relation": {
+            "role_labels": {
+              "": "路線片段",
+              "backward": "路線片段（逆向）",
+              "forward": "路線片段（順向）",
+              "platform": "月台",
+              "platform_entry_only": "月台（僅上車）",
+              "platform_exit_only": "月台（僅下車）",
+              "stop": "公車站",
+              "stop_entry_only": "公車站（僅上車）",
+              "stop_exit_only": "公車站（僅下車）"
+            }
+          }
         },
         "type/route/mtb": {
           "name": "登山自行車路線",
@@ -6585,19 +6669,71 @@
         },
         "type/route/subway": {
           "name": "捷運路線",
-          "terms": ["地下鐵路線"]
+          "terms": ["地下鐵路線"],
+          "relation": {
+            "role_labels": {
+              "": "路線片段",
+              "backward": "路線片段（逆向）",
+              "forward": "路線片段（順向）",
+              "platform": "月台",
+              "platform_entry_only": "月台（僅上車）",
+              "platform_exit_only": "月台（僅下車）",
+              "stop": "公車站",
+              "stop_entry_only": "公車站（僅上車）",
+              "stop_exit_only": "公車站（僅下車）"
+            }
+          }
         },
         "type/route/train": {
           "name": "列車路線",
-          "terms": ["鐵路路線"]
+          "terms": ["鐵路路線"],
+          "relation": {
+            "role_labels": {
+              "": "路線片段",
+              "backward": "路線片段（逆向）",
+              "forward": "路線片段（順向）",
+              "platform": "月台",
+              "platform_entry_only": "月台（僅上車）",
+              "platform_exit_only": "月台（僅下車）",
+              "stop": "公車站",
+              "stop_entry_only": "公車站（僅上車）",
+              "stop_exit_only": "公車站（僅下車）"
+            }
+          }
         },
         "type/route/tram": {
           "name": "電車路線",
-          "terms": ["路面電車路線"]
+          "terms": ["路面電車路線"],
+          "relation": {
+            "role_labels": {
+              "": "路線片段",
+              "backward": "路線片段（逆向）",
+              "forward": "路線片段（順向）",
+              "platform": "月台",
+              "platform_entry_only": "月台（僅上車）",
+              "platform_exit_only": "月台（僅下車）",
+              "stop": "公車站",
+              "stop_entry_only": "公車站（僅上車）",
+              "stop_exit_only": "公車站（僅下車）"
+            }
+          }
         },
         "type/route/trolleybus": {
           "name": "無軌電車路線",
-          "terms": ["無軌電車路線"]
+          "terms": ["無軌電車路線"],
+          "relation": {
+            "role_labels": {
+              "": "路線片段",
+              "backward": "路線片段（逆向）",
+              "forward": "路線片段（順向）",
+              "platform": "月台",
+              "platform_entry_only": "月台（僅上車）",
+              "platform_exit_only": "月台（僅下車）",
+              "stop": "公車站",
+              "stop_entry_only": "公車站（僅上車）",
+              "stop_exit_only": "公車站（僅下車）"
+            }
+          }
         },
         "type/route_master": {
           "name": "路線總目",
@@ -6745,6 +6881,10 @@
         "railway/station": {
           "name": "鐵路車站",
           "terms": ["鐵路車站", "火車站"]
+        },
+        "railway/stop": {
+          "name": "鐵路列車停靠位置",
+          "terms": ["鐵路列車停靠位置", "鐵路列車停車位置"]
         },
         "office/travel_agent": {
           "name": "旅行社",

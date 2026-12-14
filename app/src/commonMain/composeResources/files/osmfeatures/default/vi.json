@@ -5108,6 +5108,7 @@
           "name": "Nơi Lội qua Sông",
           "terms": ["nơi lội qua sông", "chỗ lội qua sông", "nơi lội qua suối", "chỗ lội qua suối", "nơi cạn", "chỗ cạn", "noi loi qua song", "cho loi qua song", "noi lo qua suoi", "cho loi qua suoi", "noi can", "cho can"]
         },
+        "type/route/aerialway": {},
         "traffic_sign/maxspeed-US-CA-LR": {
           "name": "Bảng Tốc độ Tối đa",
           "terms": ["bảng tốc độ tối đa", "biển tốc độ tối đa", "bảng giới hạn tốc độ", "biển giới hạn tốc độ", "bang toc do toi da", "bien toc do toi da", "bang gioi han toc do", "bien gioi han toc do"]
@@ -5131,6 +5132,10 @@
         "railway/station": {
           "name": "Nhà ga",
           "terms": ["nhà ga", "nhà ga xe lửa", "nha ga", "nha ga xe lua"]
+        },
+        "railway/stop": {
+          "name": "Nơi Đón khách Xe lửa",
+          "terms": ["nơi đón khách xe lửa", "nơi đón khách tàu hỏa", "nơi đón khách tàu hoả", "chỗ đón khách xe lửa", "chỗ đón khách tàu hỏa", "chỗ đón khách tàu hoả", "noi don khach xe lua", "noi don khach tau hoa", "cho don khach xe lua", "cho don khach tau hoa"]
         },
         "office/travel_agent": {
           "name": "Văn phòng Du lịch",

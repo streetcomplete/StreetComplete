@@ -1227,6 +1227,11 @@
           "name": "Građevina",
           "terms": ["zgrada", "građevina", "kuća"]
         },
+        "type/route/aerialway": {},
+        "type/route/light_rail": {},
+        "type/route/monorail": {},
+        "type/route/subway": {},
+        "type/route/trolleybus": {},
         "type/restriction/no_left_turn": {},
         "type/restriction/no_right_turn": {},
         "type/restriction/no_straight_on": {},

@@ -158,7 +158,7 @@ Girdiğiniz bilgiler başka bir düzenleyici kullanmak zorunda kalmaksızın ad�
     <string name="quest_sport_ice_hockey">Buz Hokeyi</string>
     <string name="quest_sport_netball">Netbol</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Seçin:</string>
+    <string name="quest_select_hint">Seçin</string>
     <string name="quest_sport_manySports_confirmation_description">Bu spor sahası tam olarak bu sporlar için özel olarak mı tasarlandı (işaretler ve donanımlar var) veya her türlü oyun için genel amaçlı bir spor alanı mı?</string>
     <string name="quest_manySports_confirmation_specific">Özellikle bunlar</string>
     <string name="quest_manySports_confirmation_generic">Genel amaçlı</string>
@@ -364,7 +364,6 @@ Kısmen tekerlekli sandalyenin tuvalete girip kullanabileceği anlamına gelir, 
     <string name="quest_generic_item_invalid_value">Lütfen daha spesifik bir değer seçin.</string>
     <string name="quest_buildingType_answer_multiple_types">Birden fazla amacı var</string>
     <string name="quest_buildingType_answer_multiple_types_description">Basitçe bu binanın ana amacını seçin.  Örneğin.  Zemin katında, üstünde daire bulunan bir dükkân varsa, hala esas olarak bir apartman binasıdır.</string>
-    <string name="quest_buildingType_answer_construction_site">Hala inşa ediliyor</string>
     <string name="quest_buildingType_residential">Meskun</string>
     <string name="quest_buildingType_residential_description">insanların yaşadığı bina</string>
     <string name="quest_buildingType_house">Ev</string>
@@ -588,7 +587,6 @@ Son olarak, güvenli olmayı unutma. Çevrenin farkında ol ve özel mülke girm
     <string name="link_welcome_mat_description">OpenStreetMap hakkında genel bilgiler ve organizasyon olarak OSM ile nasıl çalışılacağı</string>
     <string name="link_mapillary_description">İnsanlar tarafından cadde seviyesinde çekilmiş fotoğrafları özellikle OSM'e katkı sağlamak izniyle paylaşmayı sağlayan bir servis ve uygulama</string>
     <string name="link_openstreetcam_description">İnsanlar tarafından cadde seviyesinde çekilmiş fotoğrafları özellikle OSM'e katkı sağlamak izniyle paylaşmayı sağlayan bir servis ve uygulama</string>
-    <string name="link_openrouteservice_wheelchair_description">Tekerlekli sandalyeli kullanıcılar için sırasıyla dönüşleri içeren navigasyon</string>
     <string name="link_nominatim_description">OSM verisi için  jeokodlayıcı, birçok diğer servis tarafından kullanılır</string>
     <string name="link_city_roads_description">Tişört veya kahve bardağına yazdırmak için bir şehrin bütün yollarını aynı anda yükle ve göster</string>
     <string name="link_myosmatic_description">Birkaç kolay adımda yazdırılabilir şehir haritaları üret, tercihen cadde dizini ile</string>
@@ -596,7 +594,6 @@ Son olarak, güvenli olmayı unutma. Çevrenin farkında ol ve özel mülke girm
     <string name="link_show_me_the_way_description">OSM düzenlemelerini gerçek zamanda izle</string>
     <string name="link_osrm_description">En hızlı yön motoru</string>
     <string name="link_openrouteservice_description">Birçok çeşit araç için ve yürüyerek yönlendirme, hepsi özelleştirilebilir. Ayrıca izokronları gösterebilir (bir başlangıç noktasından X dakikada erişilebilir bölge).</string>
-    <string name="link_osm_haiku_description">Bir haiku yapmak için OSM verisi kullanıyoruz (haiku = bir tür japon şiiri)</string>
     <string name="link_openinframap_description">Enerji, telekom, gaz ve petrol altyapısını gösteren bir harita</string>
     <string name="link_openorienteeringmap_description">Oryantiring (yön bulma) sporu için yazdırılabilir haritalar üret </string>
     <string name="link_openstreetbrowser_description">Kategorilerle OpenStreetMap harita özelliklerini gözden geçirmek için bir harita</string>
@@ -712,13 +709,10 @@ seviyeleri</string>
     <string name="pref_title_sync2">Cevapları otomatik olarak yükle</string>
     <string name="open_url">Bağlantıyı aç</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Tarihi</string>
-    <string name="quest_buildingType_historic_description">bilinmeyen veya belirsiz bir amaç için inşa edilmiş tarihi değere sahip bina</string>
     <string name="quest_buildingType_abandoned">Terkedilmiş</string>
     <string name="quest_buildingType_abandoned_description">asıl işlevi veya amacı bilinmeyen kullanılmayan bina</string>
     <string name="quest_buildingType_ruins">Kalıntı</string>
     <string name="quest_buildingType_ruins_description">metruk, harap ve tanımlanamayan bina</string>
-    <string name="link_disaster_ninja_description">Doğal afetleri gösteren bir harita, insanlara yardım etmek isteyenler için faydalı. Ayrıca bölgelerin ne kadar iyi ve güncel olduğunu gösteren bir sürü ilginç veriyi de gösterir.</string>
     <string name="quest_lanes_title">Bu yolda arabalar için kaç şerit var?</string>
     <string name="quest_lanes_answer_noLanes">İşaretli şerit yok</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Çift yön sola dönüş şeridi var</string>

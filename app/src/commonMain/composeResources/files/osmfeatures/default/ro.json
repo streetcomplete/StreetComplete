@@ -1478,6 +1478,11 @@
         "ford_line": {
           "name": "Vad"
         },
+        "type/route/aerialway": {},
+        "type/route/light_rail": {},
+        "type/route/monorail": {},
+        "type/route/subway": {},
+        "type/route/trolleybus": {},
         "type/restriction/no_straight_on": {},
         "type/restriction/only_left_turn": {},
         "type/restriction/only_right_turn": {},

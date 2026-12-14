@@ -159,7 +159,7 @@
     <string name="quest_sport_ice_hockey">Хоккей с шайбой</string>
     <string name="quest_sport_netball">Нетбол</string>
     <string name="quest_sport_rugby">Регби</string>
-    <string name="quest_select_hint">Выберите:</string>
+    <string name="quest_select_hint">Выберите</string>
     <string name="quest_sport_manySports_confirmation_description">Это поле предназначено именно для этих видов спорта (есть соответствующая разметка и снаряды) или это поле общего назначения для любых видов спорта?</string>
     <string name="quest_manySports_confirmation_specific">Именно для этих</string>
     <string name="quest_manySports_confirmation_generic">Общего назначения</string>
@@ -364,7 +364,6 @@
     <string name="quest_generic_item_invalid_value">Пожалуйста, выберите более конкретное значение.</string>
     <string name="quest_buildingType_answer_multiple_types">Многоцелевое здание</string>
     <string name="quest_buildingType_answer_multiple_types_description">Просто выберите основное назначение здания. Например, если в доме на первом этаже есть магазин, а выше расположены жилые этажи, то всё равно это многоквартирный дом.</string>
-    <string name="quest_buildingType_answer_construction_site">Он всё ещё строится</string>
     <string name="quest_buildingType_residential">Жилой дом</string>
     <string name="quest_buildingType_residential_description">здание, где живут люди</string>
     <string name="quest_buildingType_house">Индивидуальный жилой дом</string>
@@ -589,7 +588,6 @@
     <string name="link_welcome_mat_description">Общая информация об OpenStreetMap и о том, как работать с организацией OSM</string>
     <string name="link_mapillary_description">Сервис и приложение для загрузки уличных фотографий, которые могут быть использованы в OSM</string>
     <string name="link_openstreetcam_description">Сервис и приложение для загрузки уличных фотографий, которые могут быть использованы в OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Пошаговая навигация для передвигающихся на инвалидной коляске</string>
     <string name="link_nominatim_description">Геокодер для данных OSM, используемый во многих других сервисах</string>
     <string name="link_city_roads_description">Отрисовка схемы дорог города для печати на футболках, кружках и т.п.</string>
     <string name="link_myosmatic_description">Простая генерация карты города для печати, в том числе с перечнем улиц</string>
@@ -597,7 +595,6 @@
     <string name="link_show_me_the_way_description">Наблюдайте за правками OSM в реальном времени</string>
     <string name="link_osrm_description">Самый быстрый маршрутизатор</string>
     <string name="link_openrouteservice_description">Маршрутизация с тонкими настройками для пешеходов и разных видов транспорта. Также может показывать изохроны (участки местности, до которых можно добраться за определённое время).</string>
-    <string name="link_osm_haiku_description">Создание хайку (жанр японской поэзии) на основе данных OSM</string>
     <string name="link_openinframap_description">Карта объектов электрической, коммуникационной, газовой и нефтяной инфраструктуры</string>
     <string name="link_openorienteeringmap_description">Создание бумажных карт для ориентирования на местности</string>
     <string name="link_openstreetbrowser_description">Карта для просмотра объектов по категориям</string>
@@ -714,13 +711,10 @@
     <string name="pref_title_sync2">Загружать ответы автоматически</string>
     <string name="open_url">Открыть URL</string>
     <string name="quest_buildingType_silo">Силос</string>
-    <string name="quest_buildingType_historic">Историческое</string>
-    <string name="quest_buildingType_historic_description">здание исторической ценности, построенное с неизвестной или неясной целью</string>
     <string name="quest_buildingType_abandoned">Заброшенное</string>
     <string name="quest_buildingType_abandoned_description">неиспользуемое здание, первоначальная функция или назначение которого неизвестны</string>
     <string name="quest_buildingType_ruins">Руины</string>
     <string name="quest_buildingType_ruins_description">заброшенное, разрушенное и неопознаваемое здание</string>
-    <string name="link_disaster_ninja_description">Карта показывающая недавние стихийные бедствия, полезно для гуманитарных картографов. Также отображает много интересной статистики о том насколько хорошо некоторые места картографированы.</string>
     <string name="quest_lanes_title">Сколько полос имеет эта дорога?</string>
     <string name="quest_lanes_answer_noLanes">Нет размеченных полос движения</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Двусторонняя полоса левого поворота</string>

@@ -1,8 +1,8 @@
 - name: "Tobias Zwick"
   githubUsername: "westnordost"
-  linesOfCodeChanged: 631512
-  linesOfInterfaceMarkupChanged: 177389
-  assetFilesChanged: 2818
+  linesOfCodeChanged: 634267
+  linesOfInterfaceMarkupChanged: 177430
+  assetFilesChanged: 2822
 - name: "Sargun Vohra"
   githubUsername: "sargunv"
   linesOfCodeChanged: 26966
@@ -10,12 +10,12 @@
   assetFilesChanged: 12
 - name: "Flo Edelmann"
   githubUsername: "FloEdelmann"
-  linesOfCodeChanged: 26880
+  linesOfCodeChanged: 26882
   linesOfInterfaceMarkupChanged: 3788
   assetFilesChanged: 152
 - name: "Mateusz Konieczny"
   githubUsername: "matkoniecz"
-  linesOfCodeChanged: 22353
+  linesOfCodeChanged: 22357
   linesOfInterfaceMarkupChanged: 5233
   assetFilesChanged: 636
 - name: "Helium314"
@@ -35,9 +35,9 @@
   assetFilesChanged: 4
 - name: "arthedain"
   githubUsername: "paulklie"
-  linesOfCodeChanged: 5130
-  linesOfInterfaceMarkupChanged: 681
-  assetFilesChanged: 62
+  linesOfCodeChanged: 5287
+  linesOfInterfaceMarkupChanged: 745
+  assetFilesChanged: 63
 - name: "Matija Nalis"
   githubUsername: "mnalis"
   linesOfCodeChanged: 3763
@@ -55,6 +55,11 @@
 - name: "riQQ"
   githubUsername: "riQQ"
   linesOfCodeChanged: 2366
+- name: "Amaan Qureshi"
+  githubUsername: "Amaanprobably"
+  linesOfCodeChanged: 2213
+  linesOfInterfaceMarkupChanged: 589
+  assetFilesChanged: 10
 - name: "YoshiRulz"
   githubUsername: "YoshiRulz"
   linesOfCodeChanged: 2078
@@ -154,11 +159,6 @@
 - name: "Irakliy Kukava"
   githubUsername: "irakliy01"
   linesOfCodeChanged: 302
-- name: "Amaan Qureshi"
-  githubUsername: "Amaanprobably"
-  linesOfCodeChanged: 300
-  linesOfInterfaceMarkupChanged: 516
-  assetFilesChanged: 7
 - name: "Marek Krug"
   githubUsername: "marekkrug"
   linesOfCodeChanged: 276
@@ -410,6 +410,9 @@
 - name: "Guillaume Rischard"
   githubUsername: "grischard"
   linesOfCodeChanged: 3
+- name: "danieldegroot2"
+  githubUsername: "danieldegroot2"
+  linesOfCodeChanged: 2
 - name: "dokutan"
   githubUsername: "dokutan"
   linesOfCodeChanged: 2

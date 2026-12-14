@@ -263,7 +263,11 @@
         },
         "amenity/charging_station": {
           "name": "Nabíjacia stanica pre elektrovozidlá",
-          "terms": ["nabijacia stanica", "elektromobil", "nabíjačka", "nabijacka"]
+          "terms": ["nabijacia stanica", "nabíjačka", "nabijacka", "nabíjacia lokalita", "nabijacia lokalita"]
+        },
+        "amenity/charging_station/charging_station_bicycle": {
+          "name": "Nabíjacia stanica pre elektrobicykle",
+          "terms": ["nabijacia stanica pre elektrobicyklenabíjačka pre elektrobicykle", "nabijacka pre elektrobicykle"]
         },
         "amenity/cinema": {
           "name": "Kino",
@@ -340,6 +344,10 @@
         "amenity/dentist": {
           "name": "Zubár",
           "terms": ["zubar", "stomatológia", "stomatologia"]
+        },
+        "amenity/device_charging_station": {
+          "name": "Nabíjačka mobilných zariadení",
+          "terms": ["nabijacka mobilnych zariadeni"]
         },
         "amenity/dive_centre": {
           "name": "Centrum potápania",
@@ -1025,7 +1033,7 @@
           "name": "Knižnica hier/hračiek"
         },
         "amenity/trolley_bay": {
-          "name": "Stanoviště s nákupnými vozíkmi",
+          "name": "Stanoviště s vozíkmi na nákup / batožinu",
           "terms": ["nákupné vozíky", "nakupne voziky", "stanoviste", "vozíky", "voziky"]
         },
         "amenity/vacuum_cleaner": {
@@ -2319,7 +2327,8 @@
           "terms": ["dialnicny privadzac", "privadzac", "privádzač", "zjazd", "vyjazd", "výjazd", "nájazd", "najazd", "pripojovací pruh", "pripojovaci pruh"]
         },
         "highway/passing_place": {
-          "name": "Miesto k vyhnutiu sa"
+          "name": "Miesto na vyhýbanie",
+          "terms": ["vyhýbanie", "vyhybanie", "vyhnutie"]
         },
         "highway/path": {
           "name": "Chodníček",
@@ -3290,7 +3299,7 @@
         },
         "man_made/charge_point": {
           "name": "Nabíjací bod pre elektrovozidlá",
-          "terms": ["nabíjaci bod", "elektromobil", "nabíjačka", "nabijacka"]
+          "terms": ["nabíjaci bod", "nabíjačka", "nabijacka"]
         },
         "man_made/chimney": {
           "name": "Komín"
@@ -3611,8 +3620,16 @@
         "man_made/yes": {
           "name": "Objekt vytvorený človekom (nešpecifikovaný typ)"
         },
+        "marker": {
+          "name": "Značka infraštruktúry",
+          "terms": ["znacka infrastruktury", "infraštruktúra", "infrastruktura", "označník", "oznacnik"]
+        },
         "marker/utility": {
-          "name": "Značka technickej infraštruktúry"
+          "name": "Značka technickej infraštruktúry",
+          "terms": ["znacka technickej infrastruktury", "technická infraštruktúra", "technicka infrastruktura"]
+        },
+        "marker/utility/power": {
+          "name": "Značka elektrickej infraštruktúry"
         },
         "military/bunker": {
           "name": "Vojenský bunker"
@@ -3831,7 +3848,8 @@
           "name": "Marš"
         },
         "natural/wetland/reedbed": {
-          "name": "Trstina"
+          "name": "Trstina",
+          "terms": ["tŕstie", "trstie"]
         },
         "natural/wetland/saltmarsh": {
           "name": "Slanisko"
@@ -5426,7 +5444,8 @@
           "name": "Mapa"
         },
         "tourism/information/route_marker": {
-          "name": "Malý turistický smerovník"
+          "name": "Malý turistický smerovník",
+          "terms": ["maly turisticky smerovnik", "smerovník", "smerovnik", "malý smerovnik", "maly smerovnik"]
         },
         "tourism/information/terminal": {
           "name": "Informačný terminál"
@@ -5776,6 +5795,9 @@
           "name": "Železničná stanica",
           "terms": ["zeleznicna stanica", "vlaková stanica", "vlakova stanica", "železnica", "zeleznica"]
         },
+        "railway/stop": {
+          "name": "Miesto zastavenia vlaku"
+        },
         "office/travel_agent": {
           "name": "Cestovná agentúra",
           "terms": ["cestovna agentura", "cestovná kancelária", "cestovna kancelaria", "cestovanie", "cestovka", "dovolenka"]
@@ -5962,6 +5984,10 @@
         "amenity/doctors/podiatry": {
           "name": "Podiater",
           "terms": ["noha", "nohy", "nechty", "kotník", "kotnik"]
+        },
+        "amenity/charging_station/charging_station_bicycle_designated": {
+          "name": "Nabíjacia stanica pre elektrobicykle",
+          "terms": ["nabijacia stanica pre elektrobicyklenabíjačka pre elektrobicykle", "nabijacka pre elektrobicykle"]
         },
         "aerialway/station": {
           "name": "Stanica lanovky",

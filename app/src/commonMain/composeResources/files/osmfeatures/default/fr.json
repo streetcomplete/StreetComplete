@@ -1167,8 +1167,8 @@
           "terms": ["chasse d'eau", "entraînement par liquide"]
         },
         "amenity/toilets/disposal/pitlatrine": {
-          "name": "Toilette sèche",
-          "terms": ["toilette sèche"]
+          "name": "Latrine à fosse",
+          "terms": ["latrine à fosse"]
         },
         "amenity/toilets/portable": {
           "name": "Toilettes mobiles",
@@ -6671,6 +6671,10 @@
         "railway/station": {
           "name": "Gare ferroviaire (zone d'ensemble ou point central)",
           "terms": ["gare ferroviaire", "station ferroviaire", "gare", "stop", "arrêt", "station", "train"]
+        },
+        "railway/stop": {
+          "name": "Emplacement où s'arrête le train",
+          "terms": ["emplacement où s'arrête le train", "arrêt de train", "stop de train", "train"]
         },
         "office/travel_agent": {
           "name": "Agence de voyages",

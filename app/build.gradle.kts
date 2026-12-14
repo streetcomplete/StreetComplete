@@ -7,7 +7,7 @@ import java.io.FileWriter
 
 
 /** App version name */
-val appVersionName = "64.1"
+val appVersionName = "65.0"
 
 /** Localizations the app should be available in */
 val bcp47ExportLanguages = setOf(

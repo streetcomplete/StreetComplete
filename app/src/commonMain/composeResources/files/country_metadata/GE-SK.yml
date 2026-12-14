@@ -1,3 +1,4 @@
 # Do not edit. Data is from res/country/metadata and https://github.com/streetcomplete/countrymetadata
-atmOperators: [საქართველოს ბანკი, თიბისი ბანკი, ლიბერთი ბანკი, Национальный банк РЮО, ბაზისბანკი]
+atmOperators: [საქართველოს ბანკი, თიბისი ბანკი, Национальный банк РЮО, ლიბერთი ბანკი, ბაზისბანკი]
+chargingStationOperators: [Charger Plus, E-Space, მარტივი, mart EV]
 officialLanguages: [ka, os, ru]

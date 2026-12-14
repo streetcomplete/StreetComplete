@@ -338,6 +338,14 @@
           "name": "集会所",
           "terms": ["集会所"]
         },
+        "amenity/community_centre/cultural_centre": {
+          "name": "文化活動施設",
+          "terms": ["文化活動施設", "公民館"]
+        },
+        "amenity/community_centre/family_centre": {
+          "name": "親子活動施設",
+          "terms": ["親子活動施設"]
+        },
         "amenity/community_centre/lgbtq": {
           "name": "LGBTQ+なコミュニティセンター",
           "terms": ["lgbtq+なコミュニティセンター", "コミュニティセンター", "lgbt", "ゲイ", "レズビアン", "トランスジェンダー", "レインボー"]
@@ -819,6 +827,10 @@
           "name": "ユダヤ教のシナゴーグ",
           "terms": ["ユダヤ教のシナゴーグ", "ユダヤ教", "シナゴーグ", "ユダヤ教徒", "宗教", "宗教施設", "礼拝所", "教会"]
         },
+        "amenity/place_of_worship/multifaith": {
+          "name": "多宗教礼拝所",
+          "terms": ["多宗教礼拝所", "教会", "寺院", "神社"]
+        },
         "amenity/place_of_worship/muslim": {
           "name": "イスラム教のモスク",
           "terms": ["イスラム教のモスク", "イスラム教", "モスク", "イスラム教徒", "宗教", "宗教施設", "礼拝所", "教会"]
@@ -1050,6 +1062,10 @@
           "name": "待合室",
           "terms": ["待合室", "休憩所", "シェルター", "交通", "バス", "鉄道", "公共交通"]
         },
+        "amenity/shelter/sun_shelter": {
+          "name": "日除け",
+          "terms": ["日除け", "日よけ", "屋根", "シェルター"]
+        },
         "amenity/shower": {
           "name": "シャワー室",
           "terms": ["シャワールーム", "シャワー", "海水浴", "プール"]
@@ -1187,7 +1203,8 @@
           "terms": ["おもちゃ資料館", "おもちゃの博物館", "玩具", "おもちゃ", "ゲーム", "博物館", "資料館"]
         },
         "amenity/traffic_park": {
-          "name": "交通公園"
+          "name": "交通公園",
+          "terms": ["交通公園", "交通広場", "交通遊園"]
         },
         "amenity/trolley_bay": {
           "name": "カート置き場",
@@ -1346,6 +1363,12 @@
         },
         "area": {
           "name": "エリア",
+          "relation": {
+            "role_labels": {
+              "inner": "内縁",
+              "outer": "外縁"
+            }
+          },
           "terms": ["エリア", "領域", "範囲", "面"]
         },
         "area/footway": {
@@ -1552,6 +1575,10 @@
         "barrier/kissing_gate": {
           "name": "キッシングゲート",
           "terms": ["キッシングゲート", "v字形自在門", "u字形自在門", "障害物", "バリア"]
+        },
+        "barrier/lift_gate": {
+          "name": "遮断機",
+          "terms": ["遮断機", "門", "障害物", "バリア"]
         },
         "barrier/log": {
           "name": "倒木",
@@ -2394,7 +2421,12 @@
           "terms": ["バースセンター", "医療"]
         },
         "healthcare/blood_donation": {
-          "name": "献血ルーム"
+          "name": "献血ルーム",
+          "terms": ["血液センター", "健康", "医療", "輸血"]
+        },
+        "healthcare/counselling": {
+          "name": "カウンセリングセンター",
+          "terms": ["カウンセリングセンター", "カウンセリング", "メンタルケア", "医療", "健康"]
         },
         "healthcare/dentist/orthodontics": {
           "name": "矯正歯科",
@@ -2419,6 +2451,10 @@
         "healthcare/optometrist": {
           "name": "検眼医",
           "terms": ["検眼医", "視力測定医", "医療", "眼科"]
+        },
+        "healthcare/physiotherapist": {
+          "name": "理学療法士",
+          "terms": ["理学療法士", "医療", "福祉"]
         },
         "healthcare/podiatrist": {
           "name": "足病医",
@@ -2472,6 +2508,10 @@
         },
         "highway/crossing/informal": {
           "name": "横断多し"
+        },
+        "highway/crossing/traffic_signals": {
+          "name": "横断歩道(信号あり)",
+          "terms": ["横断歩道(信号あり)", "横断歩道", "信号機", "信号", "歩行者信号機", "歩行者用信号機"]
         },
         "highway/crossing/uncontrolled": {
           "name": "横断歩道(信号なし)",
@@ -3913,6 +3953,10 @@
         "man_made/silo": {
           "name": "サイロ",
           "terms": ["サイロ", "貯蔵タンク"]
+        },
+        "man_made/silo/crop": {
+          "name": "作物サイロ",
+          "terms": ["作物サイロ", "穀物サイロ", "サイロ", "カントリーエレベーター"]
         },
         "man_made/ski_jump": {
           "name": "スタートタワー",
@@ -6258,12 +6302,29 @@
           "name": "道路情報板",
           "terms": ["道路情報板", "情報板", "道路情報掲示板", "道路情報表示装置", "電光掲示板", "掲示板", "案内板"]
         },
+        "type/associatedStreet": {
+          "name": "関連する通り"
+        },
         "type/boundary": {
           "name": "境界",
-          "terms": ["境界", "境界線"]
+          "terms": ["境界", "境界線"],
+          "relation": {
+            "role_labels": {
+              "inner": "内縁",
+              "outer": "外縁"
+            }
+          }
         },
         "type/boundary/administrative": {
           "name": "行政境界",
+          "relation": {
+            "role_labels": {
+              "admin_centre": "首都 / 政庁所在地",
+              "label": "ラベル",
+              "inner": "内縁",
+              "outer": "外縁"
+            }
+          },
           "terms": ["行政境界", "都道府県境", "都境", "道境", "府境", "県境", "市区町村境", "市境", "区境", "町境", "村境"]
         },
         "type/boundary/protected_area": {
@@ -6276,6 +6337,14 @@
         },
         "type/destination_sign": {
           "name": "行き先",
+          "relation": {
+            "role_labels": {
+              "intersection": "交差点",
+              "sign": "物理的な看板",
+              "from": "起点",
+              "to": "終点"
+            }
+          },
           "terms": ["行き先", "出口サイン"]
         },
         "type/enforcement": {
@@ -6288,7 +6357,13 @@
         },
         "type/multipolygon": {
           "name": "マルチポリゴン",
-          "terms": ["マルチポリゴン"]
+          "terms": ["マルチポリゴン"],
+          "relation": {
+            "role_labels": {
+              "inner": "内縁",
+              "outer": "外縁"
+            }
+          }
         },
         "type/public_transport/stop_area_group": {
           "name": "公共交通の停車エリアグループ",
@@ -6296,39 +6371,122 @@
         },
         "type/restriction": {
           "name": "進行方向制限",
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          },
           "terms": ["進行方向制限"]
+        },
+        "type/restriction/no_entry": {
+          "name": "進入禁止",
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          }
+        },
+        "type/restriction/no_exit": {
+          "name": "行き止まり",
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          }
         },
         "type/restriction/no_left_turn": {
           "name": "左折禁止",
-          "terms": ["左折禁止"]
+          "terms": ["左折禁止"],
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          }
         },
         "type/restriction/no_right_turn": {
           "name": "右折禁止",
-          "terms": ["右折禁止"]
+          "terms": ["右折禁止"],
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          }
         },
         "type/restriction/no_straight_on": {
           "name": "直進禁止",
-          "terms": ["直進禁止"]
+          "terms": ["直進禁止"],
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          }
         },
         "type/restriction/no_u_turn": {
           "name": "Uターン禁止",
-          "terms": ["uターン禁止"]
+          "terms": ["uターン禁止"],
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          }
         },
         "type/restriction/only_left_turn": {
           "name": "左折専用",
-          "terms": ["左折専用"]
+          "terms": ["左折専用"],
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          }
         },
         "type/restriction/only_right_turn": {
           "name": "右折専用",
-          "terms": ["右折専用"]
+          "terms": ["右折専用"],
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          }
         },
         "type/restriction/only_straight_on": {
           "name": "直進専用",
-          "terms": ["直進専用"]
+          "terms": ["直進専用"],
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          }
         },
         "type/restriction/only_u_turn": {
           "name": "Uターン専用",
-          "terms": ["uターン専用"]
+          "terms": ["uターン専用"],
+          "relation": {
+            "role_labels": {
+              "from": "起点",
+              "to": "終点",
+              "via": "経由地"
+            }
+          }
         },
         "type/route": {
           "name": "ルート",
@@ -6432,6 +6590,14 @@
         },
         "type/waterway": {
           "name": "水路",
+          "relation": {
+            "role_labels": {
+              "main_stream": "本流",
+              "mouth": "河口",
+              "side_stream": "支流",
+              "spring": "源泉"
+            }
+          },
           "terms": ["水路"]
         },
         "waterway": {
@@ -6552,6 +6718,10 @@
         "railway/station": {
           "name": "鉄道の停車場/駅",
           "terms": ["鉄道駅", "鉄道", "駅", "電車", "列車"]
+        },
+        "railway/stop": {
+          "name": "鉄道（停止位置）",
+          "terms": ["鉄道停止位置", "電車", "列車", "鉄道"]
         },
         "office/travel_agent": {
           "name": "旅行代理店",

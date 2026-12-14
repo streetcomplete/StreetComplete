@@ -619,6 +619,9 @@
           "name": "Ecoparc/Deixalleria",
           "terms": ["centre de reciclatge", "punt verd", "punt net"]
         },
+        "amenity/recycling_container": {
+          "name": "Contenidor de reciclatge"
+        },
         "amenity/refugee_site": {
           "name": "Camp de refugiats"
         },
@@ -635,12 +638,18 @@
         "amenity/restaurant/asian": {
           "name": "Restaurant asiàtic"
         },
+        "amenity/restaurant/barbecue": {
+          "name": "Restaurant de barbacoa"
+        },
         "amenity/restaurant/chinese": {
           "name": "Restaurant xinès"
         },
         "amenity/restaurant/french": {
           "name": "Restaurant francès",
           "terms": ["cuina francesa"]
+        },
+        "amenity/restaurant/georgian": {
+          "name": "Restaurant georgià"
         },
         "amenity/restaurant/german": {
           "name": "Restaurant alemany",
@@ -662,16 +671,28 @@
           "name": "Restaurant japonès",
           "terms": ["cuina japonesa"]
         },
+        "amenity/restaurant/korean": {
+          "name": "Restaurant coreà"
+        },
         "amenity/restaurant/mexican": {
           "name": "Restaurant mexicà",
           "terms": ["cuina mexicana"]
+        },
+        "amenity/restaurant/noodle": {
+          "name": "Restaurant de fideus orientals"
         },
         "amenity/restaurant/pizza": {
           "name": "Pizzeria",
           "terms": ["pizzes"]
         },
+        "amenity/restaurant/ramen": {
+          "name": "Restaurant de ramen"
+        },
         "amenity/restaurant/seafood": {
           "name": "Restaurant de Mariscos"
+        },
+        "amenity/restaurant/spanish": {
+          "name": "Restaurant espanyol"
         },
         "amenity/restaurant/sushi": {
           "name": "Restaurant de sushi"
@@ -683,6 +704,9 @@
         "amenity/restaurant/turkish": {
           "name": "Restaurant turc",
           "terms": ["cuina turca"]
+        },
+        "amenity/restaurant/ukrainian": {
+          "name": "Restaurant ucraïnés"
         },
         "amenity/restaurant/vietnamese": {
           "name": "Restaurant vietnamita"
@@ -768,8 +792,12 @@
           "name": "Teatre",
           "terms": ["cinema", "sala de cine", "complex de cines", "edifici de cines"]
         },
+        "amenity/theatre/type/amphi": {
+          "name": "Amfiteatre"
+        },
         "amenity/ticket_validator": {
-          "name": "Validador de bitllets"
+          "name": "Validador de bitllets",
+          "terms": ["validadora de bitllets", "màquina validadora", "torns de validació"]
         },
         "amenity/toilets": {
           "name": "lavabo",
@@ -831,12 +859,18 @@
           "name": "Màquina expenedora de dipositius electrònics",
           "terms": ["cable", "carregador", "auricular", "cascos", "telèfon", "tablet", "tauleta", "tableta", "mòbil"]
         },
+        "amenity/vending_machine/elongated_coin": {
+          "name": "Màquina expenedora de monedes planes"
+        },
         "amenity/vending_machine/excrement_bags": {
           "name": "Dispensador de bosses per a excrements"
         },
         "amenity/vending_machine/feminine_hygiene": {
           "name": "Expenedora d'articles d'higiene femenina",
           "aliases": ["Màquina de venda d'articles d'higiene femenina"]
+        },
+        "amenity/vending_machine/flowers": {
+          "name": "Màquina expenedora de flors"
         },
         "amenity/vending_machine/food": {
           "name": "Màquina expenedora de menjar"
@@ -868,9 +902,18 @@
           "name": "Màquina expenedora de segells",
           "terms": ["segell", "correu", "postal", "correu postal"]
         },
+        "amenity/vending_machine/sweets": {
+          "name": "Màquina expenedora de llaminadures"
+        },
+        "amenity/vending_machine/water": {
+          "name": "Màquina expenedora d'aigua potable"
+        },
         "amenity/veterinary": {
           "name": "Veterinari",
           "terms": ["clínica per a animals", "veterinari", "hospital veterinari", "cura d'animals"]
+        },
+        "amenity/veterinary_pharmacy": {
+          "name": "Farmàcia veterinària"
         },
         "amenity/waste/dog_excrement": {
           "name": "Paperera per a excrements de gos"
@@ -900,6 +943,9 @@
         },
         "area/highway": {
           "name": "Àrea de la carretera"
+        },
+        "area/highway/traffic_island": {
+          "name": "Àrea de refugi viari"
         },
         "attraction": {
           "name": "Atracció"
@@ -984,6 +1030,9 @@
         "barrier/border_control": {
           "name": "Control de fronteres",
           "terms": ["control de frontereres", "control fronterer"]
+        },
+        "barrier/bus_trap": {
+          "name": "Trampa d'autobús"
         },
         "barrier/cattle_grid": {
           "name": "Reixat",
@@ -1254,6 +1303,10 @@
           "name": "Edifici comercial",
           "terms": ["tenda", "botiga", "comerç", "edifici comercial", "detall"]
         },
+        "building/riding_hall": {
+          "name": "Pista eqüestre d'interior",
+          "terms": ["pista eqüestre coberta", "pista hípica d'interior", "pista hípica coberta", "arena eqüestre d'interior"]
+        },
         "building/roof": {
           "name": "Teulada",
           "terms": ["terrat", "teulada"]
@@ -1315,7 +1368,8 @@
           "name": "Tomba"
         },
         "cemetery/sector": {
-          "name": "Secció de cementiri"
+          "name": "Secció de cementiri",
+          "terms": ["secció de cementeri"]
         },
         "climbing/route_bottom": {
           "name": "Inici de ruta d'escalada"
@@ -1731,6 +1785,10 @@
         "highway/crossing/informal": {
           "name": "Camí informal"
         },
+        "highway/crossing/traffic_signals": {
+          "name": "Encreuament amb semàfors",
+          "terms": ["pas de vianants amb semàfors"]
+        },
         "highway/crossing/uncontrolled": {
           "name": "Pas de vianants senyalitzat"
         },
@@ -1918,6 +1976,9 @@
           "name": "Carrer d'aparcament",
           "terms": ["passadís de pàrquing", "pàrquing", "parking", "aparcament", "carrer interior d'aparcament", "carrer per aparcar", "carrer de pàrquing", "carrer de parking"]
         },
+        "highway/service_area": {
+          "name": "Àrea de servei pavimentada"
+        },
         "highway/services": {
           "name": "Àrea de servei",
           "terms": ["motel", "estació de servei", "àrea de servei", "parada de camioners", "parada de camions", "estació de servici", "àrea de servici"]
@@ -1973,6 +2034,9 @@
         "highway/turning_circle": {
           "name": "Cul de sac",
           "terms": ["girar 180 graus", "canviar de sentit"]
+        },
+        "highway/unclassified": {
+          "name": "Carretera menor / sense classificació"
         },
         "historic": {
           "name": "Lloc històric",
@@ -2053,11 +2117,23 @@
         "indoor": {
           "name": "Element d'interior"
         },
+        "indoor/area": {
+          "name": "Àrea d'interior"
+        },
         "indoor/corridor": {
           "name": "Corredor interior"
         },
+        "indoor/door": {
+          "name": "Porta d'interior"
+        },
+        "indoor/elevator": {
+          "name": "Buit de l'ascensor d'interior"
+        },
         "indoor/room": {
           "name": "Habitació"
+        },
+        "indoor/wall": {
+          "name": "Mur d'interior"
         },
         "internet_access/wlan": {
           "name": "Punt d'accés Wi-Fi"
@@ -2082,7 +2158,7 @@
         },
         "landuse/cemetery": {
           "name": "Cementiri",
-          "terms": ["cementiri", "camp sant"]
+          "terms": ["cementiri", "camp sant", "cementeri"]
         },
         "landuse/churchyard": {
           "name": "Terrenys d'església"
@@ -2266,7 +2342,8 @@
           "terms": ["ioga", "meditació", "asana"]
         },
         "leisure/fitness_station": {
-          "name": "Instal·lació exterior de Fitness"
+          "name": "Instal·lació exterior d'exercici",
+          "terms": ["instal·lació exterior de fitness", "parc de cal·listènia", "instal·lacions esportives elementals", "gimnàs a l'aire lliure"]
         },
         "leisure/fitness_station/balance_beam": {
           "name": "Tauló d'exercicis d'equilibri"
@@ -2336,6 +2413,9 @@
         },
         "leisure/nature_reserve": {
           "name": "Reserva Natural"
+        },
+        "leisure/outdoor_seating": {
+          "name": "Àrea de seients a l'aire lliure"
         },
         "leisure/park": {
           "name": "Parc",
@@ -2658,6 +2738,9 @@
         "man_made/survey_point": {
           "name": "Punt referencial",
           "terms": ["punt de salvació", "punt de salvament", "punt d'evacuació"]
+        },
+        "man_made/telescope": {
+          "name": "Telescopi"
         },
         "man_made/telescope/optical": {
           "name": "Telescopi òptic"
@@ -3599,8 +3682,17 @@
         "seamark/beacon_lateral": {
           "name": "Far de canal"
         },
+        "seamark/buoy_lateral/green": {
+          "name": "Boia verda"
+        },
+        "seamark/buoy_lateral/red": {
+          "name": "Boia roja"
+        },
         "seamark/mooring": {
           "name": "Amarrament"
+        },
+        "seamark/offshore_platform": {
+          "name": "Plataforma d'alta mar"
         },
         "shop": {
           "name": "Botiga",
@@ -3634,6 +3726,9 @@
         "shop/baby_goods": {
           "name": "Botiga per a nadons",
           "terms": ["botiga per a bebès", "tenda per a bebès", "tenda per a nadons", "bebè", "nadó", "bebé", "puericultura"]
+        },
+        "shop/bag": {
+          "name": "Botiga de bosses i maletes"
         },
         "shop/bakery": {
           "name": "Fleca",
@@ -4334,10 +4429,22 @@
         },
         "type/boundary/administrative": {
           "name": "Límit administratiu",
+          "relation": {
+            "role_labels": {
+              "admin_centre": "Capital"
+            }
+          },
           "terms": ["límit administratiu", "frontera"]
         },
         "type/destination_sign": {
-          "name": "Senyal de destinació"
+          "name": "Senyal de destinació",
+          "relation": {
+            "role_labels": {
+              "intersection": "Intersecció",
+              "from": "Des de",
+              "to": "A"
+            }
+          }
         },
         "type/enforcement": {
           "name": "Control de compliment"
@@ -4351,35 +4458,118 @@
         },
         "type/restriction": {
           "name": "Restricció",
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          },
           "terms": ["restricció"]
+        },
+        "type/restriction/no_entry": {
+          "name": "Sense entrada",
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          }
+        },
+        "type/restriction/no_exit": {
+          "name": "Sense sortida",
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/no_left_turn": {
           "name": "Prohibició del gir a l'esquerra",
-          "terms": ["prohibit girar a l'esquerra"]
+          "terms": ["prohibit girar a l'esquerra"],
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/no_right_turn": {
           "name": "Prohibició del gir a la dreta",
-          "terms": ["prohibit girar a la dreta"]
+          "terms": ["prohibit girar a la dreta"],
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/no_straight_on": {
-          "name": "No continuar recte"
+          "name": "No continuar recte",
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/no_u_turn": {
           "name": "Prohibit fer un canvi de sentit",
-          "terms": ["gir en u", "canvi de sentit"]
+          "terms": ["gir en u", "canvi de sentit"],
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/only_left_turn": {
           "name": "Només Gir a l'Esquerra",
-          "terms": ["gri a l'esquerra obligatori", "només es pot girar a l'esquerra", "sols a l'esquerra"]
+          "terms": ["gri a l'esquerra obligatori", "només es pot girar a l'esquerra", "sols a l'esquerra"],
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/only_right_turn": {
-          "name": "Obligació de girar a la dreta"
+          "name": "Obligació de girar a la dreta",
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/only_straight_on": {
-          "name": "Obligació de continuar recte"
+          "name": "Obligació de continuar recte",
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/only_u_turn": {
-          "name": "Només Gir en U"
+          "name": "Només Gir en U",
+          "relation": {
+            "role_labels": {
+              "from": "Des de",
+              "to": "A",
+              "via": "Via"
+            }
+          }
         },
         "type/route": {
           "name": "Ruta",
@@ -4426,6 +4616,9 @@
         },
         "type/route/pipeline": {
           "name": "Traçat d'una canonada"
+        },
+        "type/route/piste": {
+          "name": "Pista/ruta d'esquí"
         },
         "type/route/railway": {
           "name": "Ruta de ferrocarril",
@@ -4577,6 +4770,9 @@
         },
         "railway/station": {
           "name": "Estació de ferrocarril"
+        },
+        "railway/stop": {
+          "name": "Lloc de parada de tren"
         },
         "office/travel_agent": {
           "name": "Agència de viatges",

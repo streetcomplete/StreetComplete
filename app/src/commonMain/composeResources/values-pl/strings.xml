@@ -159,7 +159,7 @@ Udzielone odpowiedzi zostają potem umieszczone na OpenStreetMap w Twoim imieniu
     <string name="quest_sport_ice_hockey">Hokej na lodzie</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Wybierz:</string>
+    <string name="quest_select_hint">Wybierz</string>
     <string name="quest_sport_manySports_confirmation_description">Czy to boisko jest przeznaczone konkretnie do tych sportów (są tu obecne linie i wyposażenie), czy raczej jest ono ogólnego przeznaczenia dla wszystkich rodzajów dyscyplin sportowych?</string>
     <string name="quest_manySports_confirmation_specific">Konkretnie tych</string>
     <string name="quest_manySports_confirmation_generic">Ogólnego przeznaczenia</string>
@@ -364,7 +364,6 @@ Oznacza to, że osoba na wózku jest w stanie z niej skorzystać, ale nie ma por
     <string name="quest_generic_item_invalid_value">Wybierz bardziej konkretną wartość.</string>
     <string name="quest_buildingType_answer_multiple_types">Ma różne zastosowania</string>
     <string name="quest_buildingType_answer_multiple_types_description">Wybierz po prostu główne przeznaczenie tego budynku. Np. jeśli na parterze jest sklep, a nad nim mieszkania, to nadal jest to głównie budynek mieszkalny.</string>
-    <string name="quest_buildingType_answer_construction_site">Nadal jest w budowie</string>
     <string name="quest_buildingType_residential">Mieszkalny</string>
     <string name="quest_buildingType_residential_description">budynek, w którym mieszkają ludzie</string>
     <string name="quest_buildingType_house">Dom</string>
@@ -589,7 +588,6 @@ Zawsze pamiętaj, aby zachować bezpieczeństwo! Uważaj na swoje otoczenie i ni
     <string name="link_welcome_mat_description">Ogólne informacje o OpenStreetMap i jak pracować z OSM jako organizacją</string>
     <string name="link_mapillary_description">Usługa i aplikacja do dzielenia się zdjęciami z poziomu ulicy z możliwością użycia ich do edycji OSM</string>
     <string name="link_openstreetcam_description">Usługa i aplikacja do dzielenia się zdjęciami z poziomu ulicy z możliwością użycia ich do edycji OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Nawigacja dla użytkowników wózków dla niepełnosprawnych</string>
     <string name="link_nominatim_description">Wyszukiwarka adresów w danych OSM wykorzystywana przez wiele serwisów</string>
     <string name="link_city_roads_description">Rysowanie wszystkich dróg miasta do wydruku na koszulkach, kubkach, …</string>
     <string name="link_myosmatic_description">Tworzenie w kilku prostych krokach map miejskich do drukowania z opcją katalogu ulic</string>
@@ -597,7 +595,6 @@ Zawsze pamiętaj, aby zachować bezpieczeństwo! Uważaj na swoje otoczenie i ni
     <string name="link_show_me_the_way_description">Obserwacja edycji OSM w czasie rzeczywistym</string>
     <string name="link_osrm_description">Najszybszy mechanizm wytyczający drogę</string>
     <string name="link_openrouteservice_description">Wytyczanie drogi dla ruchu pojazdami i pieszego. Pokazuje także izochrony (punkty na mapie osiągalne w zadanym czasie).</string>
-    <string name="link_osm_haiku_description">Tworzenie haiku (rodzaj japońskiej poezji) z danych OSM</string>
     <string name="link_openinframap_description">Mapa pokazująca infrastrukturę sieci energetycznej, gazowej itp.</string>
     <string name="link_openorienteeringmap_description">Tworzy drukowane mapy do biegów na orientację itp.</string>
     <string name="link_openstreetbrowser_description">Mapa do przeglądania danych według kategorii</string>
@@ -712,13 +709,10 @@ osiągnięć</string>
     <string name="pref_title_sync2">Automatycznie wysyłaj zmiany</string>
     <string name="open_url">Otwórz link</string>
     <string name="quest_buildingType_silo">Silos</string>
-    <string name="quest_buildingType_historic">Historyczny</string>
-    <string name="quest_buildingType_historic_description">budynek historyczny zbudowany z nieznanego lub niepewnego powodu</string>
     <string name="quest_buildingType_abandoned">Opuszczony</string>
     <string name="quest_buildingType_abandoned_description">Opuszczony budynek, niejasne jest w jakim celu powstał</string>
     <string name="quest_buildingType_ruins">Ruiny</string>
     <string name="quest_buildingType_ruins_description">Ruiny budynku którego stan nie pozwala na ustalenie jego przeznaczenia</string>
-    <string name="link_disaster_ninja_description">Mapa pokazująca niedawne klęski żywiołowe, interesujące dla osób wspomagających pomoc humanitarną przez tworzenie map. Pokazuje też statystyki jak wiele jest zmapowane w danym miejscu i jak bardzo aktualne są dane OSM. </string>
     <string name="quest_lanes_title">Ile pasów drogowych ma ta droga?</string>
     <string name="quest_lanes_answer_noLanes">Brak wyznaczonych pasów</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Ma pas dwukierunkowy do skrętu w lewo</string>

@@ -1,6 +1,6 @@
 # Do not edit. Data is from res/country/metadata and https://github.com/streetcomplete/countrymetadata
 atmOperators: [Isle of Man Bank, Barclays, RBS, HSBC UK]
-chargingStationOperators: [Pod Point]
+chargingStationOperators: [Pod Point, eVolt Network]
 chargingStationSocketTypes: [type2_cable, type2, type2_combo, chademo]
 defaultSpeedLimitHasUrbanOrRural: true
 domesticSocketTypes: [typeg]

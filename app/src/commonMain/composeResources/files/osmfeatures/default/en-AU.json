@@ -1197,7 +1197,7 @@
         },
         "shop/shoes": {
           "name": "Shoe Shop",
-          "terms": ["boots", "cleats", "clogs", "footwear", "heels", "loafers", "oxfords", "sandals", "slippers", "sneakers", "shoe store"]
+          "terms": ["boots", "cleats", "clogs", "footwear", "heels", "loafers", "oxfords", "sandals", "shoes", "slippers", "sneakers", "shoe store"]
         },
         "shop/sports": {
           "name": "Sporting Goods Shop",

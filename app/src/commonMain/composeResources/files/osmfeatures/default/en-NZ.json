@@ -130,6 +130,10 @@
           "name": "Carpark Building Entrance / Exit",
           "terms": ["parking garage entrace/exit", "parking garage entrace", "parking garage exit", "carpark entrance", "car park entrance", "parking garage entrance / exit"]
         },
+        "amenity/parking_surface": {
+          "name": "Surface Car Park",
+          "terms": ["surface carpark", "carpark", "at-grade parking", "automobile parking", "car lot", "car park", "car parking", "ground level parking", "open air parking", "parking lot", "rv parking", "surface lot", "surface parking", "truck parking", "vehicle parking", "surface parking lot"]
+        },
         "amenity/payment_centre": {
           "name": "Payment Centre",
           "terms": ["bill pay", "cash", "check", "currency", "finance", "money", "tax pay", "payment center"]

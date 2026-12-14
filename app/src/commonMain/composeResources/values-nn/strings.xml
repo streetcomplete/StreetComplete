@@ -156,7 +156,7 @@ Informasjonen frå svara dine vert send direkte til OpenStreetMap i ditt namn, u
     <string name="quest_sport_ice_hockey">Ishockey</string>
     <string name="quest_sport_netball">Nettball</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Vel:</string>
+    <string name="quest_select_hint">Vel</string>
     <string name="quest_sport_manySports_confirmation_description">Er denne bana laga for nett desse typane idrett (og har tilhøyrande oppmerking og utstyr) eller som ei generell idretts­bane for mange typar idrett?</string>
     <string name="quest_manySports_confirmation_specific">Nett desse typane</string>
     <string name="quest_manySports_confirmation_generic">Generell idrettsbane</string>
@@ -360,7 +360,6 @@ Viss det ikkje finst noko fartsskilt for heile gata (som òg gjeld for den avmer
     <string name="quest_generic_item_invalid_value">Vel ein meir spesifikk verdi.</string>
     <string name="quest_buildingType_answer_multiple_types">Han har fleire bruksområde</string>
     <string name="quest_buildingType_answer_multiple_types_description">Vel det bygningen hovudsakleg vert brukt til. Viss han for eksempel har ein butikk på gateplan og leilegheiter i etasjane over, er han hovudsakleg ei bustadblokk.</string>
-    <string name="quest_buildingType_answer_construction_site">Han er framleis under oppføring</string>
     <string name="quest_buildingType_residential">Bustadar</string>
     <string name="quest_buildingType_residential_description">bygning der det bur folk</string>
     <string name="quest_buildingType_house">Hus</string>
@@ -579,7 +578,6 @@ Viss det ikkje finst noko fartsskilt for heile gata (som òg gjeld for den avmer
     <string name="link_welcome_mat_description">Generell informasjon om OpenStreetMap og korleis ein kan arbeida med OSM som organisasjon.</string>
     <string name="link_mapillary_description">Ei teneste og ein app for deling av gatebilete samla inn på dugnad og som lovleg kan brukast til OSM-arbeid.</string>
     <string name="link_openstreetcam_description">Ei teneste og ein app for deling av gatebilete samla inn på dugnad og som lovleg kan brukast til OSM-arbeid.</string>
-    <string name="link_openrouteservice_wheelchair_description">Detaljert ruteskildring for rullestolbrukarar.</string>
     <string name="link_nominatim_description">Geokodar for OSM-data, brukt av mange tenester.</string>
     <string name="link_city_roads_description">Teikn opp alle vegane i ein by, for trykk på T-skjorter, krus osv.</string>
     <string name="link_myosmatic_description">Lag bykart for utskrift på 1-2-3, eventuelt med gateindeks.</string>
@@ -587,7 +585,6 @@ Viss det ikkje finst noko fartsskilt for heile gata (som òg gjeld for den avmer
     <string name="link_show_me_the_way_description">Sjå endringar i OSM i sanntid.</string>
     <string name="link_osrm_description">Den raskaste rute­planleggjaren i verda.</string>
     <string name="link_openrouteservice_description">Ruteplanleggjar for fotgjengarar og mange ulike køyretøy, med støtte for tilpassingar. Kan òg visa kva område du kan komma til innan X minutt frå utgangspunktet.</string>
-    <string name="link_osm_haiku_description">Bruk OSM-data til å generera haikudikt (ein type japanske dikt).</string>
     <string name="link_openinframap_description">Eit kart som viser straum-, tele- og oljeinfrastruktur.</string>
     <string name="link_openorienteeringmap_description">Lag orienteringskart for utskrift.</string>
     <string name="link_openstreetbrowser_description">Eit kart for å finna OpenStreetMap-oppføringar basert på kategoriar.</string>
@@ -698,13 +695,10 @@ Viss det ikkje finst noko fartsskilt for heile gata (som òg gjeld for den avmer
     <string name="pref_title_sync2">Last automatisk opp svar</string>
     <string name="open_url">Opna nettadressa</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Historisk</string>
-    <string name="quest_buildingType_historic_description">bygning av historisk verdi, bygd av ukjend eller uklår grunn</string>
     <string name="quest_buildingType_abandoned">Forlaten</string>
     <string name="quest_buildingType_abandoned_description">ubrukt bygning der det ikkje er kjent kva han opphavleg skulle brukast til</string>
     <string name="quest_buildingType_ruins">Ruinar</string>
     <string name="quest_buildingType_ruins_description">øydelagd, falleferdig eller uidentifiserbar bygning</string>
-    <string name="link_disaster_ninja_description">Kart som viser nyleg hende natur­katastrofar, som er nyttig for kartlegging for humanitære formål. Viser òg mykje interessant statistikk om kor godt kartlagd stadar er og kort oppdaterte karta er.</string>
     <string name="quest_lanes_title">Kor mange køyrefelt har denne vegen?</string>
     <string name="quest_lanes_answer_noLanes">Ingen oppmerkte køyrefelt</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Han har eit venstresvinge­felt med tovegskøyring</string>

@@ -533,7 +533,8 @@
           "name": "Jäätisekohvik"
         },
         "amenity/fast_food/indian": {
-          "name": "India kiirtoit"
+          "name": "India kiirtoit",
+          "terms": ["karri", "lassi", "paneer", "tikka", "puri", "samosa"]
         },
         "amenity/fast_food/juice": {
           "name": "Mahlabaar"
@@ -1490,7 +1491,7 @@
         },
         "boundary/hazard": {
           "name": "Ohtlik ala",
-          "terms": ["ohtlik piirkond"]
+          "terms": ["ohtlik piirkond", "keeluala", "ohuala"]
         },
         "bridge/support": {
           "name": "Silla toestuse tüüp",
@@ -3102,7 +3103,8 @@
           "name": "Aed"
         },
         "leisure/garden/botanical": {
-          "name": "Botaanikaaed"
+          "name": "Botaanikaaed",
+          "terms": ["palmimaja", "rosaarium", "oranžerii", "triiphoone", "kasvuhoone"]
         },
         "leisure/garden/community": {
           "name": "Kogukonnaaed",
@@ -4871,7 +4873,8 @@
           "terms": ["raudteeplatvormi äär"]
         },
         "railway/preserved": {
-          "name": "Ajalooline sälinud raudtee"
+          "name": "Ajalooline sälinud raudtee",
+          "terms": ["turistirong", "rong turistidele", "vanaaegne raudtee", "pärandrong"]
         },
         "railway/rail": {
           "name": "Raudtee",
@@ -6346,6 +6349,10 @@
         "railway/station": {
           "name": "Raudteejaam",
           "terms": ["rongijaam", "vaksal", "raudteevaksal", "rdtj"]
+        },
+        "railway/stop": {
+          "name": "Veduri peatuspunkt",
+          "terms": ["rongiveduri peatuskoht"]
         },
         "office/travel_agent": {
           "name": "Reisibüroo",

@@ -1931,6 +1931,9 @@
         "building_point": {
           "name": "Сграда"
         },
+        "type/route/aerialway": {},
+        "type/route/monorail": {},
+        "type/route/subway": {},
         "type/restriction/no_straight_on": {},
         "type/restriction/only_straight_on": {},
         "traffic_sign/maxspeed-US-CA-LR": {

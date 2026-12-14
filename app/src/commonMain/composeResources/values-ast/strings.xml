@@ -158,7 +158,7 @@ La información añadida inclúise directo n'OpenStreetMap col to nome ensin pre
     <string name="quest_sport_ice_hockey">Ḥoquei sobre xelu</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rugbi</string>
-    <string name="quest_select_hint">Seleccionar:</string>
+    <string name="quest_select_hint">Seleccionar</string>
     <string name="quest_sport_manySports_confirmation_description">¿Diseñóse la instalación namás pa esos deportes (con marques y equipamientu) o ye un polideportivu pa deporte en xeneral?</string>
     <string name="quest_manySports_confirmation_specific">Namás pa esos deportes</string>
     <string name="quest_manySports_confirmation_generic">Ye un polideportivu</string>
@@ -362,7 +362,6 @@ Si nun hai señales na parte seleccionada va aplicase la velocidá máxima prede
     <string name="quest_generic_item_invalid_value">Por favor, selecciona un valor más específicu.</string>
     <string name="quest_buildingType_answer_multiple_types">Tien munchos usos</string>
     <string name="quest_buildingType_answer_multiple_types_description">Selecciona namás l'usu principal d'esti edificiu. Por casu: si hai una tienda nos baxos con pisos enriba, sigue siendo un edificiu d'apartamentos.</string>
-    <string name="quest_buildingType_answer_construction_site">Tovía ta en construcción</string>
     <string name="quest_buildingType_residential">Viviendes</string>
     <string name="quest_buildingType_residential_description">edificiu habitáu</string>
     <string name="quest_buildingType_house">Casa</string>
@@ -585,7 +584,6 @@ Y yá p'acabar, repara: Nun te despistes y mira alredor. Nun entres en finques p
     <string name="link_welcome_mat_description">Información xeneral sobre OpenStreetMap y cómo aportar a OSM como organización</string>
     <string name="link_mapillary_description">Un serviciu y una aplicación ente usuarios «crowdsourcing» pa compartir fotos de la cai, con permisu esplícitu pa usales p'ameyorar OSM</string>
     <string name="link_openstreetcam_description">Un serviciu y una aplicación ente usuarios «crowdsourcing» pa compartir fotos de la cai, con permisu esplícitu pa usales p'ameyorar OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Navegación puntu por puntu pa persones usuaries en siella de ruedes</string>
     <string name="link_nominatim_description">El xeocodificador pa datos OSM, usáu por munchos otros servicios</string>
     <string name="link_city_roads_description">Xenera dibuxos coles víes d'una ciudá, pa imprentar en camisetes, taces…</string>
     <string name="link_myosmatic_description">Xenera mapes de ciudaes imprentables en pocos pasos, con un llistáu opcional de cais</string>
@@ -593,7 +591,6 @@ Y yá p'acabar, repara: Nun te despistes y mira alredor. Nun entres en finques p
     <string name="link_show_me_the_way_description">Mira los cambeos fechos n'OSM al momentu</string>
     <string name="link_osrm_description">El motor d'enrutamientu más rápidu</string>
     <string name="link_openrouteservice_description">Enrutamientu pa una variedá de vehículos y a pie, caún con preferencies. Tamién puede mostrar rutes isócrones (árees accesibles d'equí a X minutos dende un mesmu puntu de partida).</string>
-    <string name="link_osm_haiku_description">Usa datos OSM pa xenerar un haiku (un tipu de poesía xaponesa)</string>
     <string name="link_openinframap_description">Un mapa que muestra infraestructures d'enerxía, telecomunicaciones, gas y petroleu.</string>
     <string name="link_openorienteeringmap_description">Crea mapes imprentables pal deporte d'orientación</string>
     <string name="link_openstreetbrowser_description">Un mapa pa esplorar les distintes característiques d'OpenStreetMap dividiéndoles por tipu y categoría</string>
@@ -707,13 +704,10 @@ Repara en qu'esta aplicación solo pide'l númberu de portal d'un edificiu en sa
     <string name="pref_title_sync2">Xubir respuestes de manera automática</string>
     <string name="open_url">Abrir URL</string>
     <string name="quest_buildingType_silo">Silu</string>
-    <string name="quest_buildingType_historic">Históricu</string>
-    <string name="quest_buildingType_historic_description">edificiu con valor históricu y función poco clara o desconocida</string>
     <string name="quest_buildingType_abandoned">Abandonáu</string>
     <string name="quest_buildingType_abandoned_description">edificiu en desusu y función o propósitu orixinal desconocíu</string>
     <string name="quest_buildingType_ruins">Ruines</string>
     <string name="quest_buildingType_ruins_description">edificiu abandonáu, inidentificable y en ruines</string>
-    <string name="link_disaster_ninja_description">Mapa que muestra desastres naturales de recién, interesante pa quien fai cartografía humanitaria. Amás, muestra munches estadístiques interesantes p'analizar la calidá y el nivel d'actualización de los datos.</string>
     <string name="quest_lanes_title">¿Cuántos carriles de tráficu rodáu tien esta vía?</string>
     <string name="quest_lanes_answer_noLanes">Los carriles tán ensin marcar</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Tien un carril central d'espera en dambes direcciones</string>

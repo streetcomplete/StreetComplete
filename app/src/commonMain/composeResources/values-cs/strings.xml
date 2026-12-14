@@ -159,7 +159,7 @@ Vámi vložené informace jsou potom vaším jménem přímo přidány do OpenSt
     <string name="quest_sport_ice_hockey">Lední hokej</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Vyberte:</string>
+    <string name="quest_select_hint">Vyberte</string>
     <string name="quest_sport_manySports_confirmation_description">Je toto hřiště určeno výhradně pro tyto sporty (je tu označení a vybavení), nebo je to univerzální hřiště pro různé druhy her?</string>
     <string name="quest_manySports_confirmation_specific">Výhradně tyto sporty</string>
     <string name="quest_manySports_confirmation_generic">Různé hry</string>
@@ -270,8 +270,8 @@ Pokud nejsou podél celé cesty žádné značky, které by omezovaly rychlost v
     <string name="quest_powerPolesMaterial_concrete">Betonový</string>
     <string name="quest_maxspeed_answer_advisory_speed_limit">Je tu jen doporučená rychlost…</string>
     <string name="quest_address_house_name_label">Název budovy:</string>
-    <string name="quest_buildingLevels_roofLevelsLabel2">patra ve střeše</string>
-    <string name="quest_buildingLevels_levelsLabel2">normální patra (bez střechy)</string>
+    <string name="quest_buildingLevels_roofLevelsLabel2">podlaží ve střeše</string>
+    <string name="quest_buildingLevels_levelsLabel2">normální podlaží (bez střechy)</string>
     <string name="quest_buildingLevels_answer_multipleLevels">Liší se podle částí budovy</string>
     <string name="quest_buildingLevels_answer_description">V tom případě vložte hodnoty pro nejvyšší část budovy.</string>
     <string name="about_category_feedback">Zpětná vazba</string>
@@ -365,7 +365,6 @@ Pokud nejsou podél celé cesty žádné značky, které by omezovaly rychlost v
     <string name="quest_generic_item_invalid_value">Vyberte prosím konkrétnější hodnotu.</string>
     <string name="quest_buildingType_answer_multiple_types">Slouží k několika účelům</string>
     <string name="quest_buildingType_answer_multiple_types_description">Vyberte hlavní účel této budovy. Např. pokud je v přízemí obchod s byty nad ním, bude se jednat o bytový dům.</string>
-    <string name="quest_buildingType_answer_construction_site">Je stále ve výstavbě</string>
     <string name="quest_buildingType_residential">Obytná budova</string>
     <string name="quest_buildingType_residential_description">budova, kde žijí lidé</string>
     <string name="quest_buildingType_house">Rodinný dům</string>
@@ -591,7 +590,6 @@ A nakonec, nezapomeňte na bezpečnost – všímejte si vašeho okolí a nevstu
     <string name="link_welcome_mat_description">Obecné informace o OpenStreetMap a jak pracovat s OSM jako organizace</string>
     <string name="link_mapillary_description">Služba a aplikace pro sdílení crowdsourcovaných fotek ulic s výslovným oprávněním pro jejich použití pro přispívání do OSM</string>
     <string name="link_openstreetcam_description">Služba a aplikace pro sdílení crowdsourcovaných fotek ulic s výslovným oprávněním pro jejich použití pro přispívání do OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Postupná navigace pro vozíčkáře</string>
     <string name="link_nominatim_description">Geokóder pro OSM data používaný spoustou dalších služeb</string>
     <string name="link_city_roads_description">Vyrendrujte si všechny cesty ve městě pro tisk na trička, hrnky atd.</string>
     <string name="link_myosmatic_description">Jednoduše si vygenerujte vytisknutelné mapy měst, volitelně i se seznamem ulic</string>
@@ -599,7 +597,6 @@ A nakonec, nezapomeňte na bezpečnost – všímejte si vašeho okolí a nevstu
     <string name="link_show_me_the_way_description">Podívejte se, jak se dějí úpravy OSM v reálném čase</string>
     <string name="link_osrm_description">Nejrychlejší navigační engine</string>
     <string name="link_openrouteservice_description">Navigace pro různá vozidla a pro pěší s možností nastavení preferencí. Můžete zobrazit také isochrony (oblast dosažitelnou za X minut z výchozího místa).</string>
-    <string name="link_osm_haiku_description">Použít OSM data k vygenerování haiku (forma japonské poezie)</string>
     <string name="link_openinframap_description">Mapa zobrazující energetickou, telekomunikační, plynovou a ropnou infrastrukturu</string>
     <string name="link_openorienteeringmap_description">Vytvořte si vytisknutelnou mapu pro orientační sport</string>
     <string name="link_openstreetbrowser_description">Mapa umožňující procházení OpenStreetMap mapy podle kategorií</string>
@@ -715,13 +712,10 @@ Pamatujte, že tato aplikace se zeptá na číslo budovy až po určení jejího
     <string name="pref_title_sync2">Nahrát odpověď automaticky</string>
     <string name="open_url">Otevřít URL adresu</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Historická</string>
-    <string name="quest_buildingType_historic_description">budova historického významu, která neslouží žádným občanským, náboženským, nebo komerčním účelům</string>
     <string name="quest_buildingType_abandoned">Opuštěná</string>
     <string name="quest_buildingType_abandoned_description">nevyužívaná budova, jejíž původní funkce nebo účel není znám</string>
     <string name="quest_buildingType_ruins">Ruina</string>
     <string name="quest_buildingType_ruins_description">opuštěná, zničená a neidentifikovatelná budova</string>
-    <string name="link_disaster_ninja_description">Mapa, která zobrazuje aktuální přírodní katastrofy, zajímavá pro humanitární mapéry. Dále jsou tu zajímavé statistiky, podle kterých lze analyzovat, jak jsou místa dobře zmapovaná a aktuální.</string>
     <string name="quest_lanes_title">Kolik jízdních pruhů pro auta má tato cesta?</string>
     <string name="quest_lanes_answer_noLanes">Bez vyznačených pruhů</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Má obousměrný pruh pro odbočení vlevo (v ČR není)</string>
@@ -825,8 +819,8 @@ Data jsou obnovena po %1$s dnech a nepoužitá data jsou smazána automaticky po
     <string name="quest_camera_type_fixed">Pevná</string>
     <string name="quest_camera_type_panning">Otočná</string>
     <string name="about_title_faq">FAQ</string>
-    <string name="quest_buildingLevels_title2">Kolik pater nad suterénem má tato budova?</string>
-    <string name="quest_buildingLevels_title_buildingPart2">Kolik pater nad suterénem má tato část budovy?</string>
+    <string name="quest_buildingLevels_title2">Kolik podlaží nad suterénem má tato budova?</string>
+    <string name="quest_buildingLevels_title_buildingPart2">Kolik podlaží nad suterénem má tato část budovy?</string>
     <string name="pref_subtitle_quests_preset_name">předvolba: %1$s</string>
     <string name="default_disabled_msg_roofShape">Tento typ úkolů je ve výchozím nastavení zakázán, protože tvar střechy často není snadno viditelný z ulice. Tento typ úkolů je také poněkud časově náročný; ve většině případů je snazší a efektivnější toto mapovat doma podle leteckých snímků.</string>
     <string name="quest_religion_animist">Animismus</string>
@@ -1534,4 +1528,24 @@ Jinak si můžete v obchodě s aplikacemi stáhnout jinou klávesnici. Na Androi
     <string name="quest_charging_station_other_socket">Jiná zásuvka…</string>
     <string name="quest_charging_station_add_socket">Přidat zásuvku</string>
     <string name="quest_parking_charge_answer_no_fee">Není tu vůbec žádný poplatek</string>
+    <string name="quest_lockable_title">Lze to zamknout během nabíjení?</string>
+    <string name="quest_leave_new_note_description_disable">Alternativně můžete zakázat všechny úkoly tohoto typu. Lze to později změnit v nastavení.</string>
+    <string name="quest_leave_new_note_disable_quest">Zakázat všechny</string>
+    <string name="quest_disable_confirmation_title">Opravdu chcete zakázat všechny úkoly tohoto typu?</string>
+    <string name="zoom_buttons_show_default">Na velkých displejích</string>
+    <string name="zoom_buttons_show_always">Vždy</string>
+    <string name="zoom_buttons_show_never">Nikdy</string>
+    <string name="quest_cycleway_direction_title">Povoluje tu značka obousměrnou jízdu na kole? Pokud ne, kterým směrem cyklisté jedou?</string>
+    <string name="default_disabled_msg_sign_at_next_intersection">Tento typ úkolů je ve výchozím stavu zakázán, protože uživatel musí potenciálně jít k příští křižovatce, aby viděl tuto značku, a to může být trochu daleko.</string>
+    <string name="quest_level_hint">Místa na stejném podlaží jsou zvýrazněna, porovnejte to se svým okolím k nalezení správného podlaží. Přepínejte se přes podlaží a najdete to.</string>
+    <string name="quest_buildingType_status">Stav</string>
+    <string name="quest_buildingType_status_description">budova se nyní nepoužívá</string>
+    <string name="quest_buildingType_disused">Nepoužívaná</string>
+    <string name="quest_buildingType_disused_description">prázdná budova</string>
+    <string name="unit_months">měsíce</string>
+    <string name="unit_month">měsíc</string>
+    <string name="quest_surface_value_metal_grid">Kovový rošt</string>
+    <string name="overlay_buildings_different_current_use2">Současné použití se liší od původního</string>
+    <string name="overlay_buildings_original_use">Postavena jako…</string>
+    <string name="overlay_buildings_current_use">Nyní…</string>
 </resources>

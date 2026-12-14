@@ -633,7 +633,8 @@
           "terms": ["boek", "brievenbus", "terugbrengen", "boekenbrievenbus"]
         },
         "amenity/loading_dock": {
-          "name": "Laadkaai"
+          "name": "Laad- en-losdok",
+          "terms": ["losdok", "laaddok", "laadkaai", "laadperron", "losperron", "laden", "lossen", "dok"]
         },
         "amenity/lounger": {
           "name": "Ligstoel",
@@ -729,7 +730,7 @@
           "terms": ["apotheek", "balie", "toonbank"]
         },
         "amenity/photo_booth": {
-          "name": "Pasfotohokje",
+          "name": "Fotohokje",
           "terms": ["foto", "hokje", "kotje"]
         },
         "amenity/place_of_worship": {
@@ -1511,7 +1512,7 @@
           "terms": ["draaipoort", "hek", "draaihek", "poort"]
         },
         "barrier/toll_booth": {
-          "name": "Tolhuisje",
+          "name": "Tolpoortje",
           "terms": ["tol", "betalen", "heffing", "tolkantoor"]
         },
         "barrier/turnstile": {
@@ -2314,6 +2315,12 @@
         "highway/crossing": {
           "name": "Oversteekplaats",
           "terms": ["kruispunt", "oversteken"]
+        },
+        "highway/crossing/informal": {
+          "name": "Informele oversteekplaats"
+        },
+        "highway/crossing/traffic_signals": {
+          "name": "Oversteekplaats met verkeerslichten"
         },
         "highway/crossing/uncontrolled": {
           "name": "Gemarkeerde oversteekplaats",
@@ -6049,6 +6056,10 @@
           "name": "Treinstation",
           "terms": ["spoorwegstation"]
         },
+        "railway/stop": {
+          "name": "Treinstopplaats",
+          "terms": ["treinstop"]
+        },
         "office/travel_agent": {
           "name": "Reisbureau",
           "terms": ["reisbureau"]
@@ -6116,12 +6127,18 @@
         "highway/path/traffic_island_shared": {
           "name": "Vluchtheuvel voor voetgangers en fietsers"
         },
+        "highway/path/crossing/informal": {
+          "name": "Informele oversteekplaats"
+        },
         "highway/path/crossing/marked": {
           "name": "Gemarkeerde oversteekpaats voor fietsers en voetgangers"
         },
         "highway/path/crossing/bicycle_foot": {
           "name": "Fiets- en voetgangersoversteekplaats",
           "terms": ["oversteekplaats", "gecombineerd", "fietser", "voetganger", "zebrapad"]
+        },
+        "highway/footway/crossing/informal": {
+          "name": "Informele oversteekplaats"
         },
         "highway/footway/crossing/marked": {
           "name": "Gemarkeerde oversteekplaats",

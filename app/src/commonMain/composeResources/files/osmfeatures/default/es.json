@@ -1650,7 +1650,7 @@
           "terms": ["pilar", "puente"]
         },
         "building": {
-          "name": "Edificio",
+          "name": "Edificación",
           "terms": ["edificio", "inmueble", "casa", "vivienda", "bloque", "finca", "edificación", "fábrica", "chalet"]
         },
         "building/allotment_house": {
@@ -1689,11 +1689,11 @@
           "terms": ["estacionamiento cubierto", "garaje", "coche", "auto", "vehículo", "porche", "cochera abierta", "garaje abierto", "aparcamiento techado"]
         },
         "building/cathedral": {
-          "name": "Edificio catedral",
+          "name": "Edificación de catedral",
           "terms": ["catedral", "iglesia"]
         },
         "building/chapel": {
-          "name": "Edificio capilla",
+          "name": "Edificación de capilla",
           "terms": ["capilla", "iglesia"]
         },
         "building/church": {
@@ -1713,7 +1713,7 @@
           "terms": ["centro comercial", "edificio comercial", "tiendas"]
         },
         "building/construction": {
-          "name": "Edificio en construcción",
+          "name": "Edificación en construcción",
           "terms": ["edificio en construcción", "edificio en obras", "construcción", "obra"]
         },
         "building/cowshed": {
@@ -1761,16 +1761,16 @@
           "terms": ["invernadero", "invernáculo"]
         },
         "building/hangar": {
-          "name": "Edificio hangar",
+          "name": "Edificación de hangar",
           "terms": ["hangar"]
         },
         "building/hospital": {
-          "name": "Edificio hospitalario",
+          "name": "Edificación hospitalaria",
           "terms": ["hospital", "sanatorio", "centro de primeros auxilios", "clínica", "psiquiátrico"]
         },
         "building/hotel": {
-          "name": "Edificio hotelero",
-          "terms": ["edificio hotelero", "hotel"]
+          "name": "Edificación hotelera",
+          "terms": ["edificación hotelera", "hotel"]
         },
         "building/house": {
           "name": "Casa",
@@ -1789,7 +1789,7 @@
           "terms": ["refugio", "abrigo", "vivac", "choza", "cabaña", "barraca"]
         },
         "building/industrial": {
-          "name": "Edificio industrial",
+          "name": "Edificación industrial",
           "terms": ["fábrica", "factoría", "industria", "edificio industrial", "nave industrial"]
         },
         "building/kindergarten": {
@@ -1797,10 +1797,10 @@
           "terms": ["preescolar", "pre primaria", "jardín de infancia", "jardín de niños", "kinder", "parvulario", "párvulos", "educación inicial", "jardín de infantes", "jardín maternal"]
         },
         "building/manufacture": {
-          "name": "Edificio de producción industrial"
+          "name": "Edificación de producción industrial"
         },
         "building/mosque": {
-          "name": "Edificio de la mezquita",
+          "name": "Edificación de la mezquita",
           "terms": ["edificio de la mezquita", "mezquita"]
         },
         "building/office": {
@@ -1818,11 +1818,11 @@
           "terms": ["edificio público", "construcción", "centro cultural", "centro social", "delegación"]
         },
         "building/residential": {
-          "name": "Edificio residencial",
+          "name": "Edificación residencial",
           "terms": ["residencias", "doméstico", "domiciliario", "bloque", "monoblock", "monoblocks"]
         },
         "building/retail": {
-          "name": "Edificio de tiendas comerciales",
+          "name": "Edificación de tiendas comerciales",
           "terms": ["venta al por menor", "venta al detalle", "edificio de tiendas comerciales", "tiendas comerciales"]
         },
         "building/riding_hall": {
@@ -1834,11 +1834,11 @@
           "terms": ["tejado", "techumbre", "cubierta", "techo"]
         },
         "building/ruins": {
-          "name": "Edificio en ruinas",
+          "name": "Edificación en ruinas",
           "terms": ["ruina", "ruinas", "restos"]
         },
         "building/school": {
-          "name": "Edificio escolar",
+          "name": "Edificación escolar",
           "terms": ["edificio colegio", "escuela", "colegio", "edificio escolar", "escolar"]
         },
         "building/semidetached_house": {
@@ -1858,7 +1858,7 @@
           "terms": ["cuadra", "caballeriza", "establo", "caballo", "yegua"]
         },
         "building/stadium": {
-          "name": "Edificio del estadio",
+          "name": "Edificación del estadio",
           "terms": ["edificio del estadio", "estadio"]
         },
         "building/static_caravan": {
@@ -1870,11 +1870,11 @@
           "terms": ["sala de cerdos", "corral de cerdos", "arca de cerdos", "establo de cerdos", "corrales de cerdos", "cobertizos de cerdos", "refugios de cerdos", "cerdos", "corrales de cerdo", "pocilga"]
         },
         "building/synagogue": {
-          "name": "Edificio de la sinagoga",
+          "name": "Edificación de la sinagoga",
           "terms": ["sinagoga"]
         },
         "building/temple": {
-          "name": "Edificio del templo",
+          "name": "Edificación del templo",
           "terms": ["edificio del templo", "templo"]
         },
         "building/tent": {
@@ -1886,15 +1886,15 @@
           "terms": ["hilera de casas adosadas", "fila de casas de pueblo", "fila de casas unifamiliares"]
         },
         "building/train_station": {
-          "name": "Edificio de la estación de tren",
+          "name": "Edificación de la estación de tren",
           "terms": ["edificio de estación de tren", "edificio de la estación ferroviaria", "estructura de estación de tren", "edificio principal de la estación"]
         },
         "building/transportation": {
-          "name": "Edificio de transporte público",
+          "name": "Edificación de transporte público",
           "terms": ["edificio de transporte público", "transporte público", "transporte publico", "terminal"]
         },
         "building/university": {
-          "name": "Edificio universitario",
+          "name": "Edificación universitaria",
           "terms": ["universidad", "facultad", "escuela universitaria", "colegio mayor"]
         },
         "building/warehouse": {
@@ -1902,7 +1902,7 @@
           "terms": ["almacén", "almacen", "depósito", "bodega", "lonja", "nave", "galpón"]
         },
         "building_part": {
-          "name": "Parte de edificio",
+          "name": "Parte de edificación",
           "terms": ["techo", "edificios simples en 3d"]
         },
         "cemetery/grave": {
@@ -2138,7 +2138,7 @@
           "terms": ["caja de parada avanzada", "asl", "caja de bicicleta", "caja de ciclo", "marca de parada de ciclo"]
         },
         "demolished/building": {
-          "name": "Edificio recientemente demolido"
+          "name": "Edificación demolida recientemente"
         },
         "disc_golf/basket": {
           "name": "Cesta de golf de disco",
@@ -2481,7 +2481,7 @@
           "name": "Centro de salud (tipo no especificado)"
         },
         "highway": {
-          "name": "Vía"
+          "name": "Elemento de vía"
         },
         "highway/bridleway": {
           "name": "Camino de herradura",
@@ -2860,7 +2860,7 @@
           "terms": ["mojón", "piedra fronteriza"]
         },
         "historic/building": {
-          "name": "Edificio histórico",
+          "name": "Edificación histórica",
           "terms": ["edificio", "histórico"]
         },
         "historic/cannon": {
@@ -4998,6 +4998,10 @@
           "name": "Aparellaje eléctrico",
           "terms": ["switchgear", "aparellaje eléctrico", "equipo de conmutación", "aparato de maniobra", "interruptor"]
         },
+        "power/terminal": {
+          "name": "Anclaje de energía del edificio",
+          "terms": ["anclaje de energía del edificio", "punto de conexión eléctrica del edificio", "anclaje de alimentación eléctrica"]
+        },
         "power/tower": {
           "name": "Torre de alta tensión",
           "terms": ["torre de alto voltaje", "torres de alta tensión", "torre de electricidad"]
@@ -5127,6 +5131,14 @@
         },
         "public_transport/stop_area": {
           "name": "Área de parada de transporte",
+          "relation": {
+            "role_labels": {
+              "entrance": "Entrada",
+              "subway_entrance": "Entrada del metro",
+              "stop": "Parada",
+              "platform": "Andén"
+            }
+          },
           "terms": ["transporte público", "parada", "punto de detención"]
         },
         "public_transport/stop_position": {
@@ -6365,13 +6377,15 @@
         },
         "type/destination_sign": {
           "name": "Señal de destino",
-          "terms": ["señal de salida", "salida", "destino"],
           "relation": {
             "role_labels": {
+              "intersection": "Intersección",
+              "sign": "Señal física",
               "from": "Desde",
               "to": "Hasta"
             }
-          }
+          },
+          "terms": ["señal de salida", "salida", "destino"]
         },
         "type/enforcement": {
           "name": "Control de cumplimiento",
@@ -6516,11 +6530,31 @@
         },
         "type/route": {
           "name": "Ruta",
-          "terms": ["ruta", "recorrido", "línea"]
+          "terms": ["ruta", "recorrido", "línea"],
+          "relation": {
+            "role_labels": {
+              "": "Segmento de ruta",
+              "forward": "Segmento de ruta (sentido de avance)",
+              "backward": "Segmento de ruta (sentido inverso)"
+            }
+          }
         },
         "type/route/aerialway": {
           "name": "Ruta aérea",
-          "terms": ["ruta aérea", "ruta", "recorrido", "itinerario", "aérea", "aéreo"]
+          "terms": ["ruta aérea", "ruta", "recorrido", "itinerario", "aérea", "aéreo"],
+          "relation": {
+            "role_labels": {
+              "": "Segmento de ruta",
+              "backward": "Segmento de ruta (sentido inverso)",
+              "forward": "Segmento de ruta (sentido de avance)",
+              "platform": "Andén",
+              "platform_entry_only": "Andén (solo recogida de pasajeros)",
+              "platform_exit_only": "Andén (solo descenso de pasajeros)",
+              "stop": "Parada",
+              "stop_entry_only": "Parada (solo recogida de pasajeros)",
+              "stop_exit_only": "Parada (solo descenso de pasajeros)"
+            }
+          }
         },
         "type/route/bicycle": {
           "name": "Ruta de ciclismo",
@@ -6528,6 +6562,19 @@
         },
         "type/route/bus": {
           "name": "Ruta de bus",
+          "relation": {
+            "role_labels": {
+              "": "Segmento de ruta",
+              "backward": "Segmento de ruta (sentido inverso)",
+              "forward": "Segmento de ruta (sentido de avance)",
+              "platform": "Andén",
+              "platform_entry_only": "Andén (solo recogida de pasajeros)",
+              "platform_exit_only": "Andén (solo descenso de pasajeros)",
+              "stop": "Parada",
+              "stop_entry_only": "Parada (solo recogida de pasajeros)",
+              "stop_exit_only": "Parada (solo descenso de pasajeros)"
+            }
+          },
           "terms": ["ruta de autobús", "ruta de bus", "línea de autobús", "recorrido", "trayecto", "itinerario", "autobus", "autobús", "bus", "buses", "colectivo", "micro", "guagua", "recorrido de bus"]
         },
         "type/route/climbing": {
@@ -6540,7 +6587,20 @@
         },
         "type/route/ferry": {
           "name": "Ruta de ferry",
-          "terms": ["ruta", "itinerario", "rumbo", "dirección", "trayecto", "ferry", "transbordador", "buque"]
+          "terms": ["ruta", "itinerario", "rumbo", "dirección", "trayecto", "ferry", "transbordador", "buque"],
+          "relation": {
+            "role_labels": {
+              "": "Segmento de ruta",
+              "backward": "Segmento de ruta (sentido inverso)",
+              "forward": "Segmento de ruta (sentido de avance)",
+              "platform": "Andén",
+              "platform_entry_only": "Andén (solo recogida de pasajeros)",
+              "platform_exit_only": "Andén (solo descenso de pasajeros)",
+              "stop": "Parada",
+              "stop_entry_only": "Parada (solo recogida de pasajeros)",
+              "stop_exit_only": "Parada (solo descenso de pasajeros)"
+            }
+          }
         },
         "type/route/foot": {
           "name": "Ruta a pie",
@@ -6556,11 +6616,37 @@
         },
         "type/route/light_rail": {
           "name": "Ruta de tren ligero",
-          "terms": ["lrt", "tren", "tranvía", "tren urbano", "tranvía urbano", "tren eléctrico", "tren rápido", "tren ligero", "tren tranvía", "metro ligero"]
+          "terms": ["lrt", "tren", "tranvía", "tren urbano", "tranvía urbano", "tren eléctrico", "tren rápido", "tren ligero", "tren tranvía", "metro ligero"],
+          "relation": {
+            "role_labels": {
+              "": "Segmento de ruta",
+              "backward": "Segmento de ruta (sentido inverso)",
+              "forward": "Segmento de ruta (sentido de avance)",
+              "platform": "Andén",
+              "platform_entry_only": "Andén (solo recogida de pasajeros)",
+              "platform_exit_only": "Andén (solo descenso de pasajeros)",
+              "stop": "Parada",
+              "stop_entry_only": "Parada (solo recogida de pasajeros)",
+              "stop_exit_only": "Parada (solo descenso de pasajeros)"
+            }
+          }
         },
         "type/route/monorail": {
           "name": "Ruta del monorriel",
-          "terms": ["ruta", "monorraíl", "monorriel", "monocarril"]
+          "terms": ["ruta", "monorraíl", "monorriel", "monocarril"],
+          "relation": {
+            "role_labels": {
+              "": "Segmento de ruta",
+              "backward": "Segmento de ruta (sentido inverso)",
+              "forward": "Segmento de ruta (sentido de avance)",
+              "platform": "Andén",
+              "platform_entry_only": "Andén (solo recogida de pasajeros)",
+              "platform_exit_only": "Andén (solo descenso de pasajeros)",
+              "stop": "Parada",
+              "stop_entry_only": "Parada (solo recogida de pasajeros)",
+              "stop_exit_only": "Parada (solo descenso de pasajeros)"
+            }
+          }
         },
         "type/route/mtb": {
           "name": "Ruta en ciclismo de montaña",
@@ -6584,19 +6670,71 @@
         },
         "type/route/subway": {
           "name": "Ruta de metro",
-          "terms": ["ruta", "línea", "linea", "recorrido", "metro", "subte", "subterráneo", "subterraneo"]
+          "terms": ["ruta", "línea", "linea", "recorrido", "metro", "subte", "subterráneo", "subterraneo"],
+          "relation": {
+            "role_labels": {
+              "": "Segmento de ruta",
+              "backward": "Segmento de ruta (sentido inverso)",
+              "forward": "Segmento de ruta (sentido de avance)",
+              "platform": "Andén",
+              "platform_entry_only": "Andén (solo recogida de pasajeros)",
+              "platform_exit_only": "Andén (solo descenso de pasajeros)",
+              "stop": "Parada",
+              "stop_entry_only": "Parada (solo recogida de pasajeros)",
+              "stop_exit_only": "Parada (solo descenso de pasajeros)"
+            }
+          }
         },
         "type/route/train": {
           "name": "Ruta del tren",
-          "terms": ["ruta de tren", "línea de tren", "tren", "ferrocarril", "vía"]
+          "terms": ["ruta de tren", "línea de tren", "tren", "ferrocarril", "vía"],
+          "relation": {
+            "role_labels": {
+              "": "Segmento de ruta",
+              "backward": "Segmento de ruta (sentido inverso)",
+              "forward": "Segmento de ruta (sentido de avance)",
+              "platform": "Andén",
+              "platform_entry_only": "Andén (solo recogida de pasajeros)",
+              "platform_exit_only": "Andén (solo descenso de pasajeros)",
+              "stop": "Parada",
+              "stop_entry_only": "Parada (solo recogida de pasajeros)",
+              "stop_exit_only": "Parada (solo descenso de pasajeros)"
+            }
+          }
         },
         "type/route/tram": {
           "name": "Ruta del tranvía",
-          "terms": ["ruta de tranvía", "línea de tranvía", "tranvía", "tranvia"]
+          "terms": ["ruta de tranvía", "línea de tranvía", "tranvía", "tranvia"],
+          "relation": {
+            "role_labels": {
+              "": "Segmento de ruta",
+              "backward": "Segmento de ruta (sentido inverso)",
+              "forward": "Segmento de ruta (sentido de avance)",
+              "platform": "Andén",
+              "platform_entry_only": "Andén (solo recogida de pasajeros)",
+              "platform_exit_only": "Andén (solo descenso de pasajeros)",
+              "stop": "Parada",
+              "stop_entry_only": "Parada (solo recogida de pasajeros)",
+              "stop_exit_only": "Parada (solo descenso de pasajeros)"
+            }
+          }
         },
         "type/route/trolleybus": {
           "name": "Ruta del trolebús",
-          "terms": ["ruta", "trole*"]
+          "terms": ["ruta", "trole*"],
+          "relation": {
+            "role_labels": {
+              "": "Segmento de ruta",
+              "backward": "Segmento de ruta (sentido inverso)",
+              "forward": "Segmento de ruta (sentido de avance)",
+              "platform": "Andén",
+              "platform_entry_only": "Andén (solo recogida de pasajeros)",
+              "platform_exit_only": "Andén (solo descenso de pasajeros)",
+              "stop": "Parada",
+              "stop_entry_only": "Parada (solo recogida de pasajeros)",
+              "stop_exit_only": "Parada (solo descenso de pasajeros)"
+            }
+          }
         },
         "type/route_master": {
           "name": "Ruta maestra",
@@ -6616,6 +6754,14 @@
         },
         "type/waterway": {
           "name": "Vía fluvial",
+          "relation": {
+            "role_labels": {
+              "main_stream": "Corriente principal",
+              "mouth": "Desembocadura",
+              "side_stream": "Corriente secundaria",
+              "spring": "Manantial"
+            }
+          },
           "terms": ["vía fluvial", "fluvial", "acuático", "acuatico", "acuática", "acuatica", "cauce", "marítima", "maritima", "navegable"]
         },
         "waterway": {
@@ -6706,7 +6852,7 @@
           "terms": ["frontera", "límite", "confín", "linde", "divisoria", "borde"]
         },
         "building_point": {
-          "name": "Edificio",
+          "name": "Edificación",
           "terms": ["edificio", "inmueble", "casa", "vivienda", "bloque", "finca", "edificación", "fábrica", "chalet"]
         },
         "ford_line": {
@@ -6736,6 +6882,10 @@
         "railway/station": {
           "name": "Estación de tren",
           "terms": ["transporte público", "transporte publico", "ferrocarril", "vía", "tren", "tránsito", "transporte"]
+        },
+        "railway/stop": {
+          "name": "Ubicación de parada del tren",
+          "terms": ["punto detención", "transporte público", "tránsito", "transporte", "tren", "ferrocarril"]
         },
         "office/travel_agent": {
           "name": "Agencia de viajes",

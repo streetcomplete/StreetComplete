@@ -138,7 +138,7 @@
     <string name="quest_sport_ice_hockey">Հոկեյ</string>
     <string name="quest_sport_netball">Նեթբոլ</string>
     <string name="quest_sport_rugby">Ռեգբի</string>
-    <string name="quest_select_hint">Ընտրեք.</string>
+    <string name="quest_select_hint">Ընտրեք</string>
     <string name="quest_sport_manySports_confirmation_description">Արդյոք այս մարզական դաշտը նախատեսված է հենց այս մարզաձեւերի համար հատուկ (գծանշաններ եւ սարքավորումներ ներկա են) կամ որպես ընդհանուր նպատակային մարզադաշտ բոլոր տեսակի խաղերի համար:</string>
     <string name="quest_manySports_confirmation_specific">Մասնավորապես դրանք</string>
     <string name="quest_manySports_confirmation_generic">Հիմնական նպատակ, գլխավոր նպատակ</string>
@@ -340,7 +340,6 @@
     <string name="pref_quests_reset">Վերագործարկեք ինչպես որոնման հնարավորությունը եւ կարգը լռելյայն:</string>
     <string name="quest_generic_item_invalid_value">Խնդրում ենք ընտրել ավելի կոնկրետ արժեք:</string>
     <string name="quest_buildingType_answer_multiple_types">Այն ունի բազմաթիվ նպատակներ</string>
-    <string name="quest_buildingType_answer_construction_site">Այն դեռ կառուցվում է</string>
     <string name="quest_buildingType_residential">Բնակելի</string>
     <string name="quest_buildingType_residential_description">շենք, որտեղ մարդիկ ապրում են</string>
     <string name="quest_buildingType_house">Տուն</string>
@@ -561,7 +560,6 @@
     <string name="link_welcome_mat_description">Ընդհանուր տեղեկություններ OpenstreetMap- ի մասին եւ ինչպես աշխատել OSM- ի հետ `որպես կազմակերպություն</string>
     <string name="link_mapillary_description">Ծառայություն եւ ծրագիր `բազմաշերտ փողոցային մակարդակի լուսանկարների փոխանակման համար, օգտագործելով դրանք` օգտագործելու համար OSM- ին ներդրման համար</string>
     <string name="link_openstreetcam_description">Ծառայություն եւ ծրագիր `բազմաշերտ փողոցային մակարդակի լուսանկարների փոխանակման համար, օգտագործելով դրանք` օգտագործելու համար OSM- ին ներդրման համար</string>
-    <string name="link_openrouteservice_wheelchair_description">Հերթը շրջադարձային նավարկություն անվասայլակների օգտագործողների համար</string>
     <string name="link_nominatim_description">OSM- ի տվյալների գեոկոդերը, որն օգտագործվում է շատ այլ ծառայությունների կողմից</string>
     <string name="link_city_roads_description">Տեղադրեք քաղաքի բոլոր ճանապարհները, շապիկների, գորգերի վրա տպելու համար…</string>
     <string name="link_myosmatic_description">Ստեղծեք տպագրական քաղաքի քարտեզներ մի քանի հեշտ քայլերով, ըստ ցանկության փողոցային գրացուցակի հետ</string>
@@ -569,7 +567,6 @@
     <string name="link_show_me_the_way_description">Դիտեք OSM- ի խմբագրումները իրական ժամանակում տեղի են ունենում</string>
     <string name="link_osrm_description">Ամենաարագ երթուղղման շարժիչը շուրջը</string>
     <string name="link_openrouteservice_description">Երթուղղում մի շարք տրանսպորտային միջոցների եւ ոտքով, յուրաքանչյուրը նախապատվություններով: Կարող է նաեւ isochrones (մեկնարկային կետից X րոպեի ընթացքում հասանելի տարածք X րոպեի ընթացքում):</string>
-    <string name="link_osm_haiku_description">Օգտագործելով OSM տվյալներ, Haiku (ճապոնական պոեզիայի ձեւ)</string>
     <string name="link_openinframap_description">Քարտեզ, որը ցույց է տալիս ուժ, հեռահաղորդակցություններ, գազ եւ նավթի ենթակառուցվածք</string>
     <string name="link_openorienteeringmap_description">Ստեղծեք տպագրական քարտեզներ կողմնորոշվող սպորտի համար</string>
     <string name="link_openstreetbrowser_description">Map, OpenstreetMap Map- ի նկարագրումը ըստ կատեգորիայի</string>
@@ -686,13 +683,10 @@
     <string name="pref_title_sync2">Վերբեռնեք պատասխանները ինքնաբերաբար</string>
     <string name="open_url">Բաց URL</string>
     <string name="quest_buildingType_silo">Սիլոս</string>
-    <string name="quest_buildingType_historic">Պատմական</string>
-    <string name="quest_buildingType_historic_description">Պատմական արժեքի կառուցում, որը կառուցված է անհայտ կամ անհասկանալի նպատակով</string>
     <string name="quest_buildingType_abandoned">Լքված</string>
     <string name="quest_buildingType_abandoned_description">չօգտագործված շենք, որի բնօրինակ գործառույթը կամ նպատակը անհայտ է</string>
     <string name="quest_buildingType_ruins">Ավերակներ</string>
     <string name="quest_buildingType_ruins_description">Անվերազերծված, ավերված եւ չճանաչելի շենք</string>
-    <string name="link_disaster_ninja_description">Քարտեզ, որը ցույց է տալիս վերջին բնական աղետները, հետաքրքիր է հումանիտար mappers: Նաեւ ցույց է տալիս շատ հետաքրքիր վիճակագրություն, վերլուծելու, թե որքանով են լավ քարտեզավորված եւ արդի տեղերը:</string>
     <string name="quest_lanes_title">Քանի երթեւեկություն է մեքենաների համար այս ճանապարհը:</string>
     <string name="quest_lanes_answer_noLanes">Նշված գծեր չկա</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Այն ունի երկկողմանի ձախ շրջադարձուղի</string>

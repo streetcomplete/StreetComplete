@@ -70,13 +70,19 @@
     "tags": {
       "aerialway": "*"
     },
-    "searchable": false
+    "searchable": false,
+    "related": {
+      "expectedVertices": ["aerialway/pylon", "public_transport/station_aerialway", "public_transport/stop_position_aerialway"]
+    }
   },
   "aerialway/cable_car": {
     "icon": "fas-tram",
     "geometry": ["line"],
     "tags": {
       "aerialway": "cable_car"
+    },
+    "related": {
+      "expectedVertices": ["aerialway/pylon", "public_transport/station_aerialway", "public_transport/stop_position_aerialway"]
     }
   },
   "aerialway/chair_lift": {
@@ -84,6 +90,9 @@
     "geometry": ["line"],
     "tags": {
       "aerialway": "chair_lift"
+    },
+    "related": {
+      "expectedVertices": ["aerialway/pylon", "public_transport/station_aerialway", "public_transport/stop_position_aerialway"]
     }
   },
   "aerialway/drag_lift": {
@@ -91,6 +100,9 @@
     "geometry": ["line"],
     "tags": {
       "aerialway": "drag_lift"
+    },
+    "related": {
+      "expectedVertices": ["aerialway/pylon", "public_transport/station_aerialway", "public_transport/stop_position_aerialway"]
     }
   },
   "aerialway/gondola": {
@@ -98,6 +110,9 @@
     "geometry": ["line"],
     "tags": {
       "aerialway": "gondola"
+    },
+    "related": {
+      "expectedVertices": ["aerialway/pylon", "public_transport/station_aerialway", "public_transport/stop_position_aerialway"]
     }
   },
   "aerialway/goods": {
@@ -105,6 +120,9 @@
     "geometry": ["line"],
     "tags": {
       "aerialway": "goods"
+    },
+    "related": {
+      "expectedVertices": ["aerialway/pylon"]
     }
   },
   "aerialway/j-bar": {
@@ -112,6 +130,9 @@
     "geometry": ["line"],
     "tags": {
       "aerialway": "j-bar"
+    },
+    "related": {
+      "expectedVertices": ["aerialway/pylon", "public_transport/station_aerialway", "public_transport/stop_position_aerialway"]
     }
   },
   "aerialway/magic_carpet": {
@@ -125,6 +146,9 @@
     "geometry": ["line"],
     "tags": {
       "aerialway": "mixed_lift"
+    },
+    "related": {
+      "expectedVertices": ["aerialway/pylon", "public_transport/station_aerialway", "public_transport/stop_position_aerialway"]
     }
   },
   "aerialway/platter": {
@@ -132,6 +156,9 @@
     "geometry": ["line"],
     "tags": {
       "aerialway": "platter"
+    },
+    "related": {
+      "expectedVertices": ["aerialway/pylon", "public_transport/station_aerialway", "public_transport/stop_position_aerialway"]
     }
   },
   "aerialway/pylon": {
@@ -161,6 +188,9 @@
     "geometry": ["line"],
     "tags": {
       "aerialway": "t-bar"
+    },
+    "related": {
+      "expectedVertices": ["aerialway/pylon", "public_transport/station_aerialway", "public_transport/stop_position_aerialway"]
     }
   },
   "aerialway/zip_line": {
@@ -248,6 +278,9 @@
     "geometry": ["line"],
     "tags": {
       "aeroway": "runway"
+    },
+    "related": {
+      "expectedVertices": ["aeroway/holding_position"]
     }
   },
   "aeroway/spaceport": {
@@ -262,6 +295,9 @@
     "geometry": ["line"],
     "tags": {
       "aeroway": "taxiway"
+    },
+    "related": {
+      "expectedVertices": ["aeroway/holding_position", "aeroway/parking_position"]
     }
   },
   "aeroway/terminal": {
@@ -451,7 +487,7 @@
     }
   },
   "amenity/bureau_de_change": {
-    "icon": "temaki-money_hand",
+    "icon": "pinhead-dollar_swap_to_euro",
     "geometry": ["point", "area"],
     "tags": {
       "amenity": "bureau_de_change"
@@ -870,7 +906,7 @@
     }
   },
   "amenity/doctors/gynaecology": {
-    "icon": "fas-venus",
+    "icon": "pinhead-venus",
     "geometry": ["point", "area"],
     "tags": {
       "amenity": "doctors",
@@ -1164,14 +1200,14 @@
     }
   },
   "amenity/dojo": {
-    "icon": "pinhead-person_wearing_martial_arts_belt_front_kicking",
+    "icon": "pinhead-person_front_kicking_wearing_martial_arts_belt",
     "geometry": ["point", "area"],
     "tags": {
       "amenity": "dojo"
     }
   },
   "amenity/dressing_room": {
-    "icon": "maki-clothing-store",
+    "icon": "fas-tshirt",
     "geometry": ["point", "area"],
     "tags": {
       "amenity": "dressing_room"
@@ -1229,7 +1265,7 @@
     }
   },
   "amenity/fast_food/bagel": {
-    "icon": "pinhead-bagel_seeded",
+    "icon": "pinhead-bagel_with_seeds",
     "geometry": ["point", "area"],
     "tags": {
       "amenity": "fast_food",
@@ -1277,7 +1313,7 @@
     }
   },
   "amenity/fast_food/fish_and_chips": {
-    "icon": "fas-fish",
+    "icon": "pinhead-fork_beside_fish",
     "geometry": ["point", "area"],
     "tags": {
       "amenity": "fast_food",
@@ -1285,7 +1321,7 @@
     }
   },
   "amenity/fast_food/hot_dog": {
-    "icon": "fas-hotdog",
+    "icon": "pinhead-hot_dog_with_mustard",
     "geometry": ["point", "area"],
     "tags": {
       "amenity": "fast_food",
@@ -1877,7 +1913,7 @@
     }
   },
   "amenity/planetarium": {
-    "icon": "maki-globe",
+    "icon": "pinhead-dome_with_crescent_moon_and_star_and_planet",
     "geometry": ["point", "area"],
     "tags": {
       "amenity": "planetarium"
@@ -2376,7 +2412,7 @@
     }
   },
   "amenity/social_facility/food_bank": {
-    "icon": "temaki-social_facility",
+    "icon": "pinhead-loaf_of_bread_above_outstretched_hand",
     "geometry": ["point", "area"],
     "tags": {
       "amenity": "social_facility",
@@ -2606,7 +2642,7 @@
     }
   },
   "amenity/vehicle_inspection": {
-    "icon": "maki-car",
+    "icon": "pinhead-car_under_list_beside_checkmark",
     "geometry": ["point", "area"],
     "tags": {
       "amenity": "vehicle_inspection"
@@ -2838,7 +2874,7 @@
     }
   },
   "amenity/waste/dog_excrement": {
-    "icon": "maki-waste-basket",
+    "icon": "temaki-vending_pet_waste",
     "geometry": ["point", "vertex", "area"],
     "tags": {
       "amenity": "waste_basket",
@@ -2904,12 +2940,12 @@
       "reference": "multipolygon",
       "allowDuplicateMembers": false,
       "members": [{
-        "role": "inner",
-        "geometry": ["line", "area"]
-      }, {
         "role": "outer",
         "geometry": ["line", "area"],
         "min": 1
+      }, {
+        "role": "inner",
+        "geometry": ["line", "area"]
       }]
     }
   },
@@ -3071,6 +3107,9 @@
     "tags": {
       "barrier": "*"
     },
+    "related": {
+      "expectedVertices": ["barrier"]
+    },
     "matchScore": 0.4
   },
   "barrier/block": {
@@ -3092,6 +3131,9 @@
     "geometry": ["line"],
     "tags": {
       "barrier": "bollard"
+    },
+    "related": {
+      "expectedVertices": ["barrier/bollard", "barrier"]
     }
   },
   "barrier/border_control": {
@@ -3120,6 +3162,9 @@
     "geometry": ["line"],
     "tags": {
       "barrier": "cable_barrier"
+    },
+    "related": {
+      "expectedVertices": ["barrier"]
     }
   },
   "barrier/cattle_grid": {
@@ -3134,13 +3179,19 @@
     "geometry": ["vertex", "line"],
     "tags": {
       "barrier": "chain"
+    },
+    "related": {
+      "expectedVertices": ["barrier/bollard", "barrier/block", "barrier"]
     }
   },
   "barrier/city_wall": {
-    "icon": "temaki-wall",
+    "icon": "pinhead-stone_wall_with_battlement",
     "geometry": ["line", "area"],
     "tags": {
       "barrier": "city_wall"
+    },
+    "related": {
+      "expectedVertices": ["barrier/gate", "barrier/sally_port", "barrier/wicket_gate", "historic/city_gate", "barrier"]
     }
   },
   "barrier/cycle_barrier": {
@@ -3172,7 +3223,10 @@
     "tags": {
       "barrier": "fence"
     },
-    "matchScore": 0.25
+    "matchScore": 0.25,
+    "related": {
+      "expectedVertices": ["barrier/gate", "barrier/wicket_gate", "barrier/swing_gate", "barrier/kissing_gate", "barrier/bump_gate", "barrier/hampshire_gate", "barrier/lift_gate", "barrier/stile", "barrier/cycle_barrier", "barrier/turnstile", "barrier/full-height_turnstile", "barrier/chain", "barrier/bollard", "barrier/cattle_grid", "barrier"]
+    }
   },
   "barrier/fence/railing": {
     "icon": "temaki-railing",
@@ -3181,7 +3235,10 @@
       "barrier": "fence",
       "fence_type": "railing"
     },
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "related": {
+      "expectedVertices": ["barrier/gate", "barrier/wicket_gate", "barrier/swing_gate", "barrier/kissing_gate", "barrier/bump_gate", "barrier/hampshire_gate", "barrier/lift_gate", "barrier/stile", "barrier/cycle_barrier", "barrier/turnstile", "barrier/full-height_turnstile", "barrier/chain", "barrier/bollard", "barrier/cattle_grid", "barrier"]
+    }
   },
   "barrier/full-height_turnstile": {
     "icon": "roentgen-full_height_turnstile",
@@ -3203,7 +3260,10 @@
     "tags": {
       "barrier": "guard_rail"
     },
-    "matchScore": 0.75
+    "matchScore": 0.75,
+    "related": {
+      "expectedVertices": ["barrier/gate", "barrier"]
+    }
   },
   "barrier/hampshire_gate": {
     "icon": "temaki-gate",
@@ -3226,7 +3286,10 @@
     "tags": {
       "barrier": "hedge"
     },
-    "matchScore": 0.25
+    "matchScore": 0.25,
+    "related": {
+      "expectedVertices": ["barrier/gate", "barrier/wicket_gate", "barrier/swing_gate", "barrier/kissing_gate", "barrier/hampshire_gate", "barrier/stile", "barrier/bollard", "barrier"]
+    }
   },
   "barrier/height_restrictor": {
     "icon": "temaki-height_restrictor",
@@ -3248,7 +3311,10 @@
     "tags": {
       "barrier": "kerb"
     },
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "related": {
+      "expectedVertices": ["barrier/kerb/lowered", "barrier/kerb/flush", "barrier/kerb/rolled", "barrier/kerb/raised", "barrier/kerb", "barrier"]
+    }
   },
   "barrier/kerb/flush": {
     "icon": "temaki-kerb-flush",
@@ -3257,7 +3323,10 @@
       "barrier": "kerb",
       "kerb": "flush"
     },
-    "matchScore": 0.55
+    "matchScore": 0.55,
+    "related": {
+      "expectedVertices": ["barrier/kerb/lowered", "barrier/kerb/flush", "barrier/kerb/rolled", "barrier/kerb/raised", "barrier/kerb", "barrier"]
+    }
   },
   "barrier/kerb/lowered": {
     "icon": "temaki-kerb-lowered",
@@ -3266,7 +3335,10 @@
       "barrier": "kerb",
       "kerb": "lowered"
     },
-    "matchScore": 0.55
+    "matchScore": 0.55,
+    "related": {
+      "expectedVertices": ["barrier/kerb/lowered", "barrier/kerb/flush", "barrier/kerb/rolled", "barrier/kerb/raised", "barrier/kerb", "barrier"]
+    }
   },
   "barrier/kerb/raised": {
     "icon": "temaki-kerb-raised",
@@ -3275,7 +3347,10 @@
       "barrier": "kerb",
       "kerb": "raised"
     },
-    "matchScore": 0.55
+    "matchScore": 0.55,
+    "related": {
+      "expectedVertices": ["barrier/kerb/lowered", "barrier/kerb/flush", "barrier/kerb/rolled", "barrier/kerb/raised", "barrier/kerb", "barrier"]
+    }
   },
   "barrier/kerb/rolled": {
     "icon": "temaki-kerb-rolled",
@@ -3284,7 +3359,10 @@
       "barrier": "kerb",
       "kerb": "rolled"
     },
-    "matchScore": 0.55
+    "matchScore": 0.55,
+    "related": {
+      "expectedVertices": ["barrier/kerb/lowered", "barrier/kerb/flush", "barrier/kerb/rolled", "barrier/kerb/raised", "barrier/kerb", "barrier"]
+    }
   },
   "barrier/kissing_gate": {
     "icon": "temaki-gate",
@@ -3328,6 +3406,9 @@
     "geometry": ["line", "area"],
     "tags": {
       "barrier": "retaining_wall"
+    },
+    "related": {
+      "expectedVertices": ["barrier/gate", "barrier/wicket_gate", "barrier"]
     }
   },
   "barrier/rope": {
@@ -3335,6 +3416,9 @@
     "geometry": ["vertex", "line"],
     "tags": {
       "barrier": "rope"
+    },
+    "related": {
+      "expectedVertices": ["barrier/bollard", "barrier"]
     }
   },
   "barrier/sally_port": {
@@ -3390,7 +3474,10 @@
     "tags": {
       "barrier": "wall"
     },
-    "matchScore": 0.25
+    "matchScore": 0.25,
+    "related": {
+      "expectedVertices": ["barrier/gate", "barrier/wicket_gate", "barrier/swing_gate", "barrier/kissing_gate", "barrier/bump_gate", "barrier/hampshire_gate", "barrier/lift_gate", "barrier/stile", "barrier/cycle_barrier", "barrier/turnstile", "barrier/full-height_turnstile", "barrier/chain", "barrier/bollard", "barrier/cattle_grid", "barrier"]
+    }
   },
   "barrier/wall/noise_barrier": {
     "icon": "temaki-wall",
@@ -3399,7 +3486,10 @@
       "barrier": "wall",
       "wall": "noise_barrier"
     },
-    "matchScore": 0.27
+    "matchScore": 0.27,
+    "related": {
+      "expectedVertices": ["barrier/gate", "barrier/wicket_gate", "barrier/swing_gate", "barrier/kissing_gate", "barrier/bump_gate", "barrier/hampshire_gate", "barrier/lift_gate", "barrier/stile", "barrier/cycle_barrier", "barrier/turnstile", "barrier/full-height_turnstile", "barrier/chain", "barrier/bollard", "barrier/cattle_grid", "barrier"]
+    }
   },
   "barrier/wicket_gate": {
     "icon": "temaki-gate",
@@ -3415,7 +3505,10 @@
       "barrier": "yes"
     },
     "searchable": false,
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "related": {
+      "expectedVertices": ["barrier"]
+    }
   },
   "boundary": {
     "geometry": ["line"],
@@ -4337,7 +4430,7 @@
     }
   },
   "craft/painter": {
-    "icon": "fas-paint-roller",
+    "icon": "pinhead-paint_roller",
     "geometry": ["point", "area"],
     "tags": {
       "craft": "painter"
@@ -4532,6 +4625,9 @@
     "geometry": ["line"],
     "tags": {
       "disc_golf": "hole"
+    },
+    "related": {
+      "expectedVertices": ["disc_golf/tee", "disc_golf/basket"]
     }
   },
   "disc_golf/tee": {
@@ -4673,7 +4769,7 @@
     "searchable": false
   },
   "emergency/ambulance_station": {
-    "icon": "fas-ambulance",
+    "icon": "pinhead-compact_box_truck_with_heavy_six_point_asterisk",
     "geometry": ["point", "area"],
     "tags": {
       "emergency": "ambulance_station"
@@ -4955,6 +5051,9 @@
     "geometry": ["line"],
     "tags": {
       "golf": "hole"
+    },
+    "related": {
+      "expectedVertices": ["golf/tee"]
     }
   },
   "golf/lateral_water_hazard": {
@@ -5173,7 +5272,7 @@
     }
   },
   "healthcare/rehabilitation": {
-    "icon": "pinhead-person_squatting_and_person_reaching_up",
+    "icon": "pinhead-person_squatting_beside_person_standing_reaching_up",
     "geometry": ["point", "area"],
     "tags": {
       "healthcare": "rehabilitation"
@@ -5226,6 +5325,9 @@
       "highway": "bus_guideway",
       "access": "no",
       "bus": "designated"
+    },
+    "related": {
+      "expectedVertices": ["public_transport/stop_position_bus", "barrier/bus_trap"]
     }
   },
   "highway/bus_stop": {
@@ -6162,7 +6264,7 @@
     }
   },
   "historic/castle/palace": {
-    "icon": "fas-crown",
+    "icon": "pinhead-palace",
     "geometry": ["point", "area"],
     "tags": {
       "historic": "castle",
@@ -6170,7 +6272,7 @@
     }
   },
   "historic/castle/stately": {
-    "icon": "fas-crown",
+    "icon": "pinhead-palace",
     "geometry": ["point", "area"],
     "tags": {
       "historic": "castle",
@@ -6178,8 +6280,8 @@
     }
   },
   "historic/city_gate": {
-    "icon": "maki-castle",
-    "geometry": ["point", "area"],
+    "icon": "pinhead-wall_with_battlement_and_sallyport",
+    "geometry": ["point", "vertex", "area"],
     "tags": {
       "historic": "city_gate"
     }
@@ -6263,7 +6365,7 @@
     }
   },
   "historic/wreck": {
-    "icon": "roentgen-sinking_ship",
+    "icon": "pinhead-shipwreck_in_water",
     "geometry": ["point", "area"],
     "tags": {
       "historic": "wreck"
@@ -6538,6 +6640,7 @@
       "industrial": "brewery"
     },
     "addTags": {
+      "industrial": "brewery",
       "landuse": "industrial"
     },
     "searchable": false,
@@ -7378,7 +7481,7 @@
     }
   },
   "leisure/pitch/badminton": {
-    "icon": "maki-tennis",
+    "icon": "pinhead-badminton_racket_and_shuttlecock",
     "geometry": ["area", "point"],
     "tags": {
       "leisure": "pitch",
@@ -7386,7 +7489,7 @@
     }
   },
   "leisure/pitch/baseball": {
-    "icon": "maki-baseball",
+    "icon": "pinhead-baseball_bat_and_baseball",
     "geometry": ["area", "point"],
     "tags": {
       "leisure": "pitch",
@@ -7599,7 +7702,7 @@
     }
   },
   "leisure/pitch/softball": {
-    "icon": "maki-baseball",
+    "icon": "pinhead-baseball_bat_and_baseball",
     "geometry": ["area", "point"],
     "tags": {
       "leisure": "pitch",
@@ -7676,7 +7779,7 @@
     }
   },
   "leisure/schoolyard": {
-    "icon": "pinhead-person_running_after_person",
+    "icon": "pinhead-people_running",
     "geometry": ["area"],
     "tags": {
       "leisure": "schoolyard"
@@ -7735,7 +7838,7 @@
     }
   },
   "leisure/sports_centre/karting": {
-    "icon": "fas-flag-checkered",
+    "icon": "pinhead-person_wearing_racing_helmet_driving_go_kart",
     "geometry": ["area", "point"],
     "tags": {
       "leisure": "sports_centre",
@@ -8060,7 +8163,7 @@
     }
   },
   "man_made/compass_rose": {
-    "icon": "temaki-compass",
+    "icon": "pinhead-compass_rose_in_circle_outline",
     "geometry": ["point", "area"],
     "tags": {
       "man_made": "compass_rose"
@@ -8112,7 +8215,7 @@
     }
   },
   "man_made/dovecote": {
-    "icon": "fas-dove",
+    "icon": "pinhead-dove",
     "geometry": ["area", "point"],
     "tags": {
       "man_made": "dovecote"
@@ -8156,6 +8259,9 @@
     "geometry": ["line"],
     "tags": {
       "man_made": "gantry"
+    },
+    "related": {
+      "expectedVertices": ["man_made/surveillance", "traffic_sign/variable_message", "man_made/surveillance/camera", "highway/speed_camera"]
     }
   },
   "man_made/gasometer": {
@@ -8462,6 +8568,9 @@
     "geometry": ["point", "area"],
     "tags": {
       "man_made": "ski_jump"
+    },
+    "related": {
+      "expectedVertices": ["piste/take_off"]
     }
   },
   "man_made/storage_tank": {
@@ -8819,7 +8928,7 @@
   },
   "natural/arch": {
     "icon": "temaki-natural_arch",
-    "geometry": ["point", "area"],
+    "geometry": ["point", "line", "area"],
     "tags": {
       "natural": "arch"
     }
@@ -8871,6 +8980,9 @@
     "geometry": ["point", "vertex", "line"],
     "tags": {
       "natural": "cliff"
+    },
+    "related": {
+      "expectedVertices": ["natural/cave_entrance"]
     }
   },
   "natural/coastline": {
@@ -9350,7 +9462,7 @@
     }
   },
   "office/advertising_agency": {
-    "icon": "maki-suitcase",
+    "icon": "pinhead-briefcase_with_megaphone",
     "geometry": ["point", "area"],
     "tags": {
       "office": "advertising_agency"
@@ -9667,7 +9779,7 @@
     }
   },
   "office/telecommunication": {
-    "icon": "maki-suitcase",
+    "icon": "pinhead-briefcase_with_phone_top_right",
     "geometry": ["point", "area"],
     "tags": {
       "office": "telecommunication"
@@ -9790,6 +9902,9 @@
     "geometry": ["line", "area"],
     "tags": {
       "piste:type": "ski_jump"
+    },
+    "related": {
+      "expectedVertices": ["piste/take_off"]
     }
   },
   "piste/skitour": {
@@ -9954,6 +10069,13 @@
       "playground": "aerialrotator"
     }
   },
+  "playground/baby_swing": {
+    "tags": {
+      "playground": "baby_swing"
+    },
+    "geometry": ["point", "vertex", "line", "area"],
+    "icon": "temaki-swing"
+  },
   "playground/balancebeam": {
     "icon": "temaki-balance_beam",
     "geometry": ["point", "line"],
@@ -10024,12 +10146,26 @@
       "playground": "horizontal_bar"
     }
   },
+  "playground/ladder": {
+    "tags": {
+      "playground": "ladder"
+    },
+    "geometry": ["vertex"],
+    "icon": "temaki-crossing_markings-ladder"
+  },
   "playground/map": {
     "icon": "pinhead-africa",
     "geometry": ["point", "area"],
     "tags": {
       "playground": "map"
     }
+  },
+  "playground/platform": {
+    "tags": {
+      "playground": "platform"
+    },
+    "geometry": ["point", "vertex", "line", "area"],
+    "icon": "fas-square"
   },
   "playground/playhouse": {
     "icon": "temaki-playhouse",
@@ -10044,6 +10180,13 @@
     "tags": {
       "playground": "pump"
     }
+  },
+  "playground/rope_traverse": {
+    "tags": {
+      "playground": "rope_traverse"
+    },
+    "geometry": ["point", "line"],
+    "icon": "maki-playground"
   },
   "playground/roundabout": {
     "icon": "maki-stadium",
@@ -10103,7 +10246,7 @@
   },
   "playground/swing": {
     "icon": "temaki-swing",
-    "geometry": ["point", "line", "area"],
+    "geometry": ["point", "vertex", "line", "area"],
     "tags": {
       "playground": "swing"
     }
@@ -10142,6 +10285,13 @@
     "tags": {
       "playground": "water"
     }
+  },
+  "playground/wobble_bridge": {
+    "tags": {
+      "playground": "wobble_bridge"
+    },
+    "geometry": ["point", "line", "area"],
+    "icon": "maki-playground"
   },
   "playground/zipwire": {
     "icon": "temaki-zip_wire",
@@ -10534,6 +10684,16 @@
       "power": "switchgear"
     }
   },
+  "power/terminal": {
+    "icon": "temaki-power_device",
+    "geometry": ["point", "vertex"],
+    "tags": {
+      "power": "terminal"
+    },
+    "addTags": {
+      "power": "terminal"
+    }
+  },
   "power/tower": {
     "icon": "temaki-power_tower",
     "geometry": ["point", "vertex"],
@@ -10866,7 +11026,7 @@
   },
   "public_transport/station_train_halt": {
     "icon": "temaki-rail_flag",
-    "geometry": ["point", "area"],
+    "geometry": ["point", "vertex"],
     "tags": {
       "public_transport": "station",
       "train": "yes",
@@ -10900,6 +11060,41 @@
     "tags": {
       "type": "public_transport",
       "public_transport": "stop_area"
+    },
+    "relation": {
+      "reference": "public_transport",
+      "allowDuplicateMembers": false,
+      "members": [{
+        "role": "stop",
+        "geometry": ["point", "vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "platform",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }]
+      }, {
+        "role": "entrance",
+        "matchTags": [{
+          "railway": "subway_entrance"
+        }, {
+          "railway": "train_station_entrance"
+        }, {
+          "entrance": "*"
+        }],
+        "geometry": ["vertex"]
+      }, {
+        "role": "",
+        "matchTags": [{
+          "public_transport": "station"
+        }, {
+          "building": "station"
+        }],
+        "geometry": ["point", "vertex", "area"]
+      }]
     }
   },
   "public_transport/stop_position": {
@@ -11037,7 +11232,10 @@
     "tags": {
       "railway": "construction"
     },
-    "matchScore": 0.95
+    "matchScore": 0.95,
+    "related": {
+      "expectedVertices": ["railway/crossing", "railway/level_crossing", "railway/buffer_stop", "railway/switch", "railway/railway_crossing", "railway/signal", "railway/milestone"]
+    }
   },
   "railway/crossing": {
     "icon": "temaki-crossing_rail_striped",
@@ -11088,6 +11286,9 @@
     "geometry": ["line"],
     "tags": {
       "railway": "light_rail"
+    },
+    "related": {
+      "expectedVertices": ["railway/crossing", "railway/level_crossing", "railway/buffer_stop", "railway/switch", "railway/railway_crossing", "railway/signal", "railway/milestone"]
     }
   },
   "railway/milestone": {
@@ -11102,6 +11303,9 @@
     "geometry": ["line"],
     "tags": {
       "railway": "miniature"
+    },
+    "related": {
+      "expectedVertices": ["railway/crossing", "railway/level_crossing", "railway/buffer_stop", "railway/switch", "railway/railway_crossing", "railway/signal", "railway/milestone"]
     }
   },
   "railway/monorail": {
@@ -11124,6 +11328,9 @@
     "geometry": ["line"],
     "tags": {
       "railway": "narrow_gauge"
+    },
+    "related": {
+      "expectedVertices": ["railway/crossing", "railway/level_crossing", "railway/buffer_stop", "railway/switch", "railway/railway_crossing", "railway/signal", "railway/milestone"]
     }
   },
   "railway/platform": {
@@ -11151,6 +11358,9 @@
     "addTags": {
       "railway": "rail",
       "railway:preserved": "yes"
+    },
+    "related": {
+      "expectedVertices": ["railway/crossing", "railway/level_crossing", "railway/buffer_stop", "railway/switch", "railway/railway_crossing", "railway/signal", "railway/milestone"]
     }
   },
   "railway/rail": {
@@ -11158,6 +11368,9 @@
     "geometry": ["line"],
     "tags": {
       "railway": "rail"
+    },
+    "related": {
+      "expectedVertices": ["railway/crossing", "railway/level_crossing", "railway/buffer_stop", "railway/switch", "railway/railway_crossing", "railway/signal", "railway/milestone"]
     }
   },
   "railway/rail/highspeed": {
@@ -11198,11 +11411,22 @@
     "matchScore": 0.95,
     "searchable": false
   },
+  "railway/stop": {
+    "icon": "temaki-train",
+    "geometry": ["vertex"],
+    "tags": {
+      "railway": "stop"
+    },
+    "searchable": false
+  },
   "railway/subway": {
     "icon": "temaki-subway",
     "geometry": ["line"],
     "tags": {
       "railway": "subway"
+    },
+    "related": {
+      "expectedVertices": ["railway/switch", "railway/railway_crossing", "railway/signal", "railway/milestone", "railway/buffer_stop", "railway/crossing", "railway/level_crossing"]
     }
   },
   "railway/subway_entrance": {
@@ -11301,6 +11525,9 @@
     "geometry": ["line"],
     "tags": {
       "route": "ferry"
+    },
+    "related": {
+      "expectedVertices": ["public_transport/stop_position_ferry", "public_transport/station_ferry"]
     }
   },
   "seamark": {
@@ -11640,7 +11867,7 @@
     }
   },
   "shop/clothes": {
-    "icon": "maki-clothing-store",
+    "icon": "fas-tshirt",
     "geometry": ["point", "area"],
     "tags": {
       "shop": "clothes"
@@ -11764,7 +11991,7 @@
     }
   },
   "shop/deli": {
-    "icon": "fas-jar",
+    "icon": "pinhead-jar",
     "geometry": ["point", "area"],
     "tags": {
       "shop": "deli"
@@ -12093,7 +12320,7 @@
     "searchable": false
   },
   "shop/interior_decoration": {
-    "icon": "maki-shop",
+    "icon": "pinhead-floor_lamp_beside_potted_flower",
     "geometry": ["point", "area"],
     "tags": {
       "shop": "interior_decoration"
@@ -12157,7 +12384,7 @@
     }
   },
   "shop/lottery": {
-    "icon": "fas-ticket-alt",
+    "icon": "fas-ticket",
     "geometry": ["point", "area"],
     "tags": {
       "shop": "lottery"
@@ -12290,7 +12517,7 @@
     }
   },
   "shop/paint": {
-    "icon": "fas-paint-roller",
+    "icon": "pinhead-paint_roller",
     "geometry": ["point", "area"],
     "tags": {
       "shop": "paint"
@@ -12311,7 +12538,7 @@
     }
   },
   "shop/pastry": {
-    "icon": "maki-bakery",
+    "icon": "pinhead-cupcake_with_cherry",
     "geometry": ["point", "area"],
     "tags": {
       "shop": "pastry"
@@ -12479,7 +12706,7 @@
     }
   },
   "shop/stationery": {
-    "icon": "fas-paperclip",
+    "icon": "pinhead-paperclip",
     "geometry": ["point", "area"],
     "tags": {
       "shop": "stationery"
@@ -12543,7 +12770,7 @@
     }
   },
   "shop/ticket": {
-    "icon": "fas-ticket-alt",
+    "icon": "fas-ticket",
     "geometry": ["point", "area"],
     "tags": {
       "shop": "ticket"
@@ -13186,12 +13413,12 @@
       "reference": "boundary",
       "allowDuplicateMembers": false,
       "members": [{
-        "role": "inner",
-        "geometry": ["line", "area"]
-      }, {
         "role": "outer",
         "geometry": ["line", "area"],
         "min": 1
+      }, {
+        "role": "inner",
+        "geometry": ["line", "area"]
       }]
     }
   },
@@ -13206,12 +13433,12 @@
       "reference": "boundary",
       "allowDuplicateMembers": false,
       "members": [{
-        "role": "inner",
-        "geometry": ["line", "area"]
-      }, {
         "role": "outer",
         "geometry": ["line", "area"],
         "min": 1
+      }, {
+        "role": "inner",
+        "geometry": ["line", "area"]
       }, {
         "role": "label",
         "geometry": ["point", "vertex"],
@@ -13301,12 +13528,12 @@
       "reference": "multipolygon",
       "allowDuplicateMembers": false,
       "members": [{
-        "role": "inner",
-        "geometry": ["line", "area"]
-      }, {
         "role": "outer",
         "geometry": ["line", "area"],
         "min": 1
+      }, {
+        "role": "inner",
+        "geometry": ["line", "area"]
       }]
     }
   },
@@ -13316,6 +13543,18 @@
     "tags": {
       "type": "public_transport",
       "public_transport": "stop_area_group"
+    },
+    "relation": {
+      "reference": "public_transport",
+      "allowDuplicateMembers": false,
+      "members": [{
+        "role": "",
+        "matchTags": [{
+          "type": "public_transport",
+          "public_transport": "stop_area"
+        }],
+        "geometry": ["relation"]
+      }]
     }
   },
   "type/restriction": {
@@ -13687,6 +13926,20 @@
     "geometry": ["relation"],
     "tags": {
       "type": "route"
+    },
+    "relation": {
+      "reference": "route",
+      "allowDuplicateMembers": true,
+      "members": [{
+        "role": "",
+        "geometry": ["line"]
+      }, {
+        "role": "forward",
+        "geometry": ["line"]
+      }, {
+        "role": "backward",
+        "geometry": ["line"]
+      }]
     }
   },
   "type/route/aerialway": {
@@ -13695,6 +13948,62 @@
     "tags": {
       "type": "route",
       "route": "aerialway"
+    },
+    "relation": {
+      "reference": "route",
+      "allowDuplicateMembers": true,
+      "members": [{
+        "role": "",
+        "geometry": ["line"]
+      }, {
+        "role": "forward",
+        "geometry": ["line"]
+      }, {
+        "role": "backward",
+        "geometry": ["line"]
+      }, {
+        "role": "stop",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_exit_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_entry_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "platform",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_exit_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_entry_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }]
     }
   },
   "type/route/bicycle": {
@@ -13711,6 +14020,62 @@
     "tags": {
       "type": "route",
       "route": "bus"
+    },
+    "relation": {
+      "reference": "route",
+      "allowDuplicateMembers": true,
+      "members": [{
+        "role": "",
+        "geometry": ["line"]
+      }, {
+        "role": "forward",
+        "geometry": ["line"]
+      }, {
+        "role": "backward",
+        "geometry": ["line"]
+      }, {
+        "role": "stop",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_exit_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_entry_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "platform",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_exit_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_entry_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }]
     }
   },
   "type/route/climbing": {
@@ -13741,6 +14106,62 @@
     "tags": {
       "type": "route",
       "route": "ferry"
+    },
+    "relation": {
+      "reference": "route",
+      "allowDuplicateMembers": true,
+      "members": [{
+        "role": "",
+        "geometry": ["line"]
+      }, {
+        "role": "forward",
+        "geometry": ["line"]
+      }, {
+        "role": "backward",
+        "geometry": ["line"]
+      }, {
+        "role": "stop",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_exit_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_entry_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "platform",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_exit_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_entry_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }]
     }
   },
   "type/route/foot": {
@@ -13773,6 +14194,62 @@
     "tags": {
       "type": "route",
       "route": "light_rail"
+    },
+    "relation": {
+      "reference": "route",
+      "allowDuplicateMembers": true,
+      "members": [{
+        "role": "",
+        "geometry": ["line"]
+      }, {
+        "role": "forward",
+        "geometry": ["line"]
+      }, {
+        "role": "backward",
+        "geometry": ["line"]
+      }, {
+        "role": "stop",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_exit_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_entry_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "platform",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_exit_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_entry_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }]
     }
   },
   "type/route/monorail": {
@@ -13781,6 +14258,62 @@
     "tags": {
       "type": "route",
       "route": "monorail"
+    },
+    "relation": {
+      "reference": "route",
+      "allowDuplicateMembers": true,
+      "members": [{
+        "role": "",
+        "geometry": ["line"]
+      }, {
+        "role": "forward",
+        "geometry": ["line"]
+      }, {
+        "role": "backward",
+        "geometry": ["line"]
+      }, {
+        "role": "stop",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_exit_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_entry_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "platform",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_exit_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_entry_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }]
     }
   },
   "type/route/mtb": {
@@ -13829,6 +14362,62 @@
     "tags": {
       "type": "route",
       "route": "subway"
+    },
+    "relation": {
+      "reference": "route",
+      "allowDuplicateMembers": true,
+      "members": [{
+        "role": "",
+        "geometry": ["line"]
+      }, {
+        "role": "forward",
+        "geometry": ["line"]
+      }, {
+        "role": "backward",
+        "geometry": ["line"]
+      }, {
+        "role": "stop",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_exit_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_entry_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "platform",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_exit_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_entry_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }]
     }
   },
   "type/route/train": {
@@ -13837,6 +14426,62 @@
     "tags": {
       "type": "route",
       "route": "train"
+    },
+    "relation": {
+      "reference": "route",
+      "allowDuplicateMembers": true,
+      "members": [{
+        "role": "",
+        "geometry": ["line"]
+      }, {
+        "role": "forward",
+        "geometry": ["line"]
+      }, {
+        "role": "backward",
+        "geometry": ["line"]
+      }, {
+        "role": "stop",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_exit_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_entry_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "platform",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_exit_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_entry_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }]
     }
   },
   "type/route/tram": {
@@ -13845,6 +14490,62 @@
     "tags": {
       "type": "route",
       "route": "tram"
+    },
+    "relation": {
+      "reference": "route",
+      "allowDuplicateMembers": true,
+      "members": [{
+        "role": "",
+        "geometry": ["line"]
+      }, {
+        "role": "forward",
+        "geometry": ["line"]
+      }, {
+        "role": "backward",
+        "geometry": ["line"]
+      }, {
+        "role": "stop",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_exit_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_entry_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "platform",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_exit_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_entry_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }]
     }
   },
   "type/route/trolleybus": {
@@ -13853,6 +14554,62 @@
     "tags": {
       "type": "route",
       "route": "trolleybus"
+    },
+    "relation": {
+      "reference": "route",
+      "allowDuplicateMembers": true,
+      "members": [{
+        "role": "",
+        "geometry": ["line"]
+      }, {
+        "role": "forward",
+        "geometry": ["line"]
+      }, {
+        "role": "backward",
+        "geometry": ["line"]
+      }, {
+        "role": "stop",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_exit_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "stop_entry_only",
+        "geometry": ["vertex"],
+        "matchTags": [{
+          "public_transport": "stop_position"
+        }]
+      }, {
+        "role": "platform",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_exit_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }, {
+        "role": "platform_entry_only",
+        "geometry": ["point", "vertex", "line", "area"],
+        "matchTags": [{
+          "public_transport": "platform"
+        }, {
+          "highway": "bus_stop"
+        }]
+      }]
     }
   },
   "type/route_master": {
@@ -13860,6 +14617,17 @@
     "geometry": ["relation"],
     "tags": {
       "type": "route_master"
+    },
+    "relation": {
+      "reference": "route_master",
+      "allowDuplicateMembers": false,
+      "members": [{
+        "role": "",
+        "geometry": ["relation"],
+        "matchTags": [{
+          "type": "route"
+        }]
+      }]
     }
   },
   "type/site": {
@@ -13986,6 +14754,9 @@
     "geometry": ["line"],
     "tags": {
       "waterway": "canal"
+    },
+    "related": {
+      "expectedVertices": ["waterway/lock_gate", "waterway/weir"]
     }
   },
   "waterway/canal/lock": {
@@ -13994,6 +14765,9 @@
     "tags": {
       "waterway": "canal",
       "lock": "yes"
+    },
+    "related": {
+      "expectedVertices": ["waterway/lock_gate"]
     }
   },
   "waterway/dam": {
@@ -14008,6 +14782,9 @@
     "geometry": ["line"],
     "tags": {
       "waterway": "ditch"
+    },
+    "related": {
+      "expectedVertices": ["ford", "waterway/weir"]
     }
   },
   "waterway/dock": {
@@ -14022,6 +14799,9 @@
     "geometry": ["line"],
     "tags": {
       "waterway": "drain"
+    },
+    "related": {
+      "expectedVertices": ["ford", "waterway/weir"]
     }
   },
   "waterway/fish_pass": {
@@ -14066,6 +14846,9 @@
     "geometry": ["line"],
     "tags": {
       "waterway": "river"
+    },
+    "related": {
+      "expectedVertices": ["natural/spring", "waterway/weir", "waterway/waterfall", "ford", "waterway/dam", "emergency/water_reservoir", "power/generator/source/hydro", "waterway/lock_gate"]
     }
   },
   "waterway/sanitary_dump_station": {
@@ -14085,6 +14868,9 @@
     "geometry": ["line"],
     "tags": {
       "waterway": "stream"
+    },
+    "related": {
+      "expectedVertices": ["natural/spring", "waterway/weir", "waterway/waterfall", "ford", "waterway/dam", "emergency/water_reservoir", "power/generator/source/hydro"]
     }
   },
   "waterway/stream_intermittent": {
@@ -14093,6 +14879,9 @@
     "tags": {
       "waterway": "stream",
       "intermittent": "yes"
+    },
+    "related": {
+      "expectedVertices": ["natural/spring", "waterway/weir", "waterway/waterfall", "ford", "waterway/dam", "emergency/water_reservoir", "power/generator/source/hydro"]
     }
   },
   "waterway/tidal_channel": {

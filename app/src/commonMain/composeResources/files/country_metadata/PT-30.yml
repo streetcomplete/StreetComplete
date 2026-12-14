@@ -1,4 +1,4 @@
 # Do not edit. Data is from res/country/metadata and https://github.com/streetcomplete/countrymetadata
-atmOperators: [Santander Totta, Euronet, Multibanco, Novo Banco, Millennium bcp, Santander, Caixa Geral de Depósitos, Banco Santander, Montepio, ATMExpress, Novobanco, MB Multibanco, Banco Montepio, ATM]
-chargingStationOperators: [Factor Energia, Emacom, EcoInside, Powerdot, Repsol, Charging Together, Mobiletric, EDP, Município de Santa Cruz, Galp Power, Galp Geste]
+atmOperators: [Euronet, Santander Totta, Multibanco, Novo Banco, Santander, Millennium bcp, Caixa Geral de Depósitos, Novobanco, Montepio, MB Multibanco, Banco Santander, ATMExpress, ATM, Banco Montepio]
+chargingStationOperators: [Factor Energia, Emacom, EcoInside, Powerdot, Repsol, Continente, Charging Together, Mobiletric, EDP, Município de Santa Cruz, Galp Power, Galp Geste]
 parcelLockerBrand: [Locky.pt]

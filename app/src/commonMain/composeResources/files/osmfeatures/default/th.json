@@ -825,6 +825,10 @@
           "name": "สุเหร่ายิว",
           "terms": ["สุเหร่ายิว"]
         },
+        "amenity/place_of_worship/multifaith": {
+          "name": "พหุศาสนสถาน",
+          "terms": ["ศาสนสถานสำหรับหลายศาสนา"]
+        },
         "amenity/place_of_worship/muslim": {
           "name": "มัสยิด",
           "terms": ["สุเหร่า"]
@@ -1057,6 +1061,10 @@
         "amenity/shelter/public_transport": {
           "name": "ศาลาพักคอยผู้โดยสาร",
           "terms": ["ศาลาพักคอยผู้โดยสาร"]
+        },
+        "amenity/shelter/sun_shelter": {
+          "name": "ที่หลบแดด",
+          "terms": ["ศาลาหลบแดด"]
         },
         "amenity/shower": {
           "name": "ที่อาบน้ำฝักบัว",
@@ -1356,6 +1364,12 @@
         },
         "area": {
           "name": "พื้นที่",
+          "relation": {
+            "role_labels": {
+              "inner": "ขอบภายใน",
+              "outer": "ขอบภายนอก"
+            }
+          },
           "terms": ["พื้นที่"]
         },
         "area/footway": {
@@ -2499,6 +2513,10 @@
         "highway/crossing/informal": {
           "name": "ทางตัดแบบไม่เป็นทางการ"
         },
+        "highway/crossing/traffic_signals": {
+          "name": "ทางข้ามพร้อมสัญญาณไฟ",
+          "terms": ["ทางข้ามที่มีสัญญาณไฟ"]
+        },
         "highway/crossing/uncontrolled": {
           "name": "ทางข้ามมีเครื่องหมายจราจร",
           "terms": ["ทางข้ามมีเครื่องหมายจราจร"]
@@ -2826,7 +2844,7 @@
         },
         "highway/unclassified": {
           "name": "ถนนพื้นฐาน",
-          "terms": ["ถนนพื้นฐาน"]
+          "terms": ["ถนนพื้นฐาน", "ถนนเชื่อมหมู่บ้าน"]
         },
         "historic": {
           "name": "พื้นที่ประวัติศาสตร์",
@@ -3301,8 +3319,8 @@
           "terms": ["สวนครัว"]
         },
         "leisure/garden/residential": {
-          "name": "สวนพื้นที่อยู่อาศัย",
-          "terms": ["สวนของพื้นที่อยู่อาศัย"]
+          "name": "สวนพื้นที่อยู่อาศัย/สวนหมู่บ้าน",
+          "terms": ["สวนบ้าน", "สวนสาธารณะหมู่บ้าน", "สวนของพื้นที่อยู่อาศัย"]
         },
         "leisure/golf_course": {
           "name": "สนามกอล์ฟ",
@@ -3350,7 +3368,7 @@
         },
         "leisure/park": {
           "name": "สวนสาธารณะ",
-          "terms": ["สวนสาธารณะ", "อุทยาน", "พลับพลา"]
+          "terms": ["สวน", "สวนสาธารณะ", "อุทยาน", "พลับพลา"]
         },
         "leisure/picnic_table": {
           "name": "โต๊ะปิกนิก",
@@ -4984,6 +5002,10 @@
           "name": "สวิตช์เกียร์",
           "terms": ["สวิตช์เกียร์"]
         },
+        "power/terminal": {
+          "name": "จุดยึดสายไฟฟ้าบนอาคาร",
+          "terms": ["จุดยึดสายไฟฟ้าบนอาคาร", "จุดปลายสายไฟฟ้าบนอาคาร", "จุดรับแรงดึงสายไฟฟ้า", "จุดยึดสายส่งไฟฟ้า"]
+        },
         "power/tower": {
           "name": "เสาไฟฟ้าแรงสูง",
           "terms": ["เสาไฟฟ้าแรงสูง"]
@@ -5113,6 +5135,14 @@
         },
         "public_transport/stop_area": {
           "name": "พื้นที่หยุดขนส่ง",
+          "relation": {
+            "role_labels": {
+              "entrance": "ทางเข้า",
+              "subway_entrance": "ทางเข้ารถไฟฟ้า",
+              "stop": "ที่หยุด",
+              "platform": "ชานชาลา"
+            }
+          },
           "terms": ["พื้นที่หยุดขนส่ง"]
         },
         "public_transport/stop_position": {
@@ -6321,13 +6351,22 @@
         },
         "type/boundary": {
           "name": "แนวเขต",
-          "terms": ["แนวเขต"]
+          "terms": ["แนวเขต"],
+          "relation": {
+            "role_labels": {
+              "inner": "ขอบภายใน",
+              "outer": "ขอบภายนอก"
+            }
+          }
         },
         "type/boundary/administrative": {
           "name": "แนวเขตการปกครอง",
           "relation": {
             "role_labels": {
-              "label": "ป้ายชื่อ"
+              "admin_centre": "เมืองหลวง / ที่ตั้งศูนย์กลางการปกครอง",
+              "label": "ป้ายชื่อ",
+              "inner": "ขอบภายใน",
+              "outer": "ขอบภายนอก"
             }
           },
           "terms": ["แนวเขตการปกครอง"]
@@ -6342,6 +6381,14 @@
         },
         "type/destination_sign": {
           "name": "ป้ายปลายทาง",
+          "relation": {
+            "role_labels": {
+              "intersection": "ทางแยก",
+              "sign": "ป้ายบอกทางจริงที่ติดตั้งอยู่ ณ สถานที่",
+              "from": "จาก",
+              "to": "ถึง"
+            }
+          },
           "terms": ["ป้ายปลายทาง"]
         },
         "type/enforcement": {
@@ -6354,7 +6401,13 @@
         },
         "type/multipolygon": {
           "name": "รูปหลายเหลี่ยม",
-          "terms": ["รูปหลายเหลี่ยม"]
+          "terms": ["รูปหลายเหลี่ยม"],
+          "relation": {
+            "role_labels": {
+              "inner": "ขอบภายใน",
+              "outer": "ขอบภายนอก"
+            }
+          }
         },
         "type/public_transport/stop_area_group": {
           "name": "กลุ่มพื้นที่หยุดการขนส่ง",
@@ -6362,47 +6415,150 @@
         },
         "type/restriction": {
           "name": "การปิดกั้น",
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          },
           "terms": ["การปิดกั้น"]
+        },
+        "type/restriction/no_entry": {
+          "name": "ห้ามเข้า",
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          }
+        },
+        "type/restriction/no_exit": {
+          "name": "ห้ามออก",
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          }
         },
         "type/restriction/no_left_turn": {
           "name": "ห้ามเลี้ยวซ้าย",
-          "terms": ["ห้ามเลี้ยวซ้าย"]
+          "terms": ["ห้ามเลี้ยวซ้าย"],
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          }
         },
         "type/restriction/no_right_turn": {
           "name": "ห้ามเลี้ยวขวา",
-          "terms": ["ห้ามเลี้ยวขวา"]
+          "terms": ["ห้ามเลี้ยวขวา"],
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          }
         },
         "type/restriction/no_straight_on": {
           "name": "ห้ามตรงไป",
-          "terms": ["ห้ามตรงไป"]
+          "terms": ["ห้ามตรงไป"],
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          }
         },
         "type/restriction/no_u_turn": {
           "name": "ห้ามกลับรถ",
-          "terms": ["ห้ามกลับรถ"]
+          "terms": ["ห้ามกลับรถ"],
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          }
         },
         "type/restriction/only_left_turn": {
           "name": "เลี้ยวซ้ายเท่านั้น",
-          "terms": ["เลี้ยวซ้ายเท่านั้น"]
+          "terms": ["เลี้ยวซ้ายเท่านั้น"],
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          }
         },
         "type/restriction/only_right_turn": {
           "name": "เลี้ยวขวาเท่านั้น",
-          "terms": ["เลี้ยวขวาเท่านั้น"]
+          "terms": ["เลี้ยวขวาเท่านั้น"],
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          }
         },
         "type/restriction/only_straight_on": {
           "name": "ตรงไปเท่านั้น",
-          "terms": ["ตรงไปเท่านั้น"]
+          "terms": ["ตรงไปเท่านั้น"],
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          }
         },
         "type/restriction/only_u_turn": {
           "name": "กลับรถเท่านั้น",
-          "terms": ["กลับรถเท่านั้น"]
+          "terms": ["กลับรถเท่านั้น"],
+          "relation": {
+            "role_labels": {
+              "from": "จาก",
+              "to": "ถึง",
+              "via": "ผ่าน"
+            }
+          }
         },
         "type/route": {
           "name": "เส้นทาง",
-          "terms": ["เส้นทาง"]
+          "terms": ["เส้นทาง"],
+          "relation": {
+            "role_labels": {
+              "": "ส่วนของเส้นทาง",
+              "forward": "ส่วนของเส้นทาง (ไปข้างหน้า)",
+              "backward": "ส่วนของเส้นทาง (ย้อนกลับ)"
+            }
+          }
         },
         "type/route/aerialway": {
           "name": "เส้นทางอากาศ",
-          "terms": ["เส้นทางอากาศ"]
+          "terms": ["เส้นทางอากาศ"],
+          "relation": {
+            "role_labels": {
+              "": "ส่วนของเส้นทาง",
+              "backward": "ส่วนของเส้นทาง (ย้อนกลับ)",
+              "forward": "ส่วนของเส้นทาง (ไปข้างหน้า)",
+              "platform": "ชานชาลา",
+              "platform_entry_only": "ชานชาลา (ขึ้นรถเท่านั้น)",
+              "platform_exit_only": "ชานชาลา (ลงรถเท่านั้น)",
+              "stop": "ที่หยุด",
+              "stop_entry_only": "ที่หยุด (ขึ้นรถเท่านั้น)",
+              "stop_exit_only": "ที่หยุด (ลงรถเท่านั้น)"
+            }
+          }
         },
         "type/route/bicycle": {
           "name": "เส้นทางปั่นจักรยาน",
@@ -6410,6 +6566,19 @@
         },
         "type/route/bus": {
           "name": "เส้นทางรถประจำทาง",
+          "relation": {
+            "role_labels": {
+              "": "ส่วนของเส้นทาง",
+              "backward": "ส่วนของเส้นทาง (ย้อนกลับ)",
+              "forward": "ส่วนของเส้นทาง (ไปข้างหน้า)",
+              "platform": "ชานชาลา",
+              "platform_entry_only": "ชานชาลา (ขึ้นรถเท่านั้น)",
+              "platform_exit_only": "ชานชาลา (ลงรถเท่านั้น)",
+              "stop": "ที่หยุด",
+              "stop_entry_only": "ที่หยุด (ขึ้นรถเท่านั้น)",
+              "stop_exit_only": "ที่หยุด (ลงรถเท่านั้น)"
+            }
+          },
           "terms": ["เส้นทางรถประจำทาง"]
         },
         "type/route/climbing": {
@@ -6422,7 +6591,20 @@
         },
         "type/route/ferry": {
           "name": "เส้นทางเรือโดยสาร",
-          "terms": ["เส้นทางเรือโดยสาร"]
+          "terms": ["เส้นทางเรือโดยสาร"],
+          "relation": {
+            "role_labels": {
+              "": "ส่วนของเส้นทาง",
+              "backward": "ส่วนของเส้นทาง (ย้อนกลับ)",
+              "forward": "ส่วนของเส้นทาง (ไปข้างหน้า)",
+              "platform": "ชานชาลา",
+              "platform_entry_only": "ชานชาลา (ขึ้นรถเท่านั้น)",
+              "platform_exit_only": "ชานชาลา (ลงรถเท่านั้น)",
+              "stop": "ที่หยุด",
+              "stop_entry_only": "ที่หยุด (ขึ้นรถเท่านั้น)",
+              "stop_exit_only": "ที่หยุด (ลงรถเท่านั้น)"
+            }
+          }
         },
         "type/route/foot": {
           "name": "เส้นทางเดิน",
@@ -6438,11 +6620,37 @@
         },
         "type/route/light_rail": {
           "name": "เส้นทางรถไฟรางเบา",
-          "terms": ["เส้นทางรถไฟรางเบา"]
+          "terms": ["เส้นทางรถไฟรางเบา"],
+          "relation": {
+            "role_labels": {
+              "": "ส่วนของเส้นทาง",
+              "backward": "ส่วนของเส้นทาง (ย้อนกลับ)",
+              "forward": "ส่วนของเส้นทาง (ไปข้างหน้า)",
+              "platform": "ชานชาลา",
+              "platform_entry_only": "ชานชาลา (ขึ้นรถเท่านั้น)",
+              "platform_exit_only": "ชานชาลา (ลงรถเท่านั้น)",
+              "stop": "ที่หยุด",
+              "stop_entry_only": "ที่หยุด (ขึ้นรถเท่านั้น)",
+              "stop_exit_only": "ที่หยุด (ลงรถเท่านั้น)"
+            }
+          }
         },
         "type/route/monorail": {
           "name": "เส้นทางรางรถไฟรางเดี่ยว",
-          "terms": ["เส้นทางรางรถไฟรางเดี่ยว"]
+          "terms": ["เส้นทางรางรถไฟรางเดี่ยว"],
+          "relation": {
+            "role_labels": {
+              "": "ส่วนของเส้นทาง",
+              "backward": "ส่วนของเส้นทาง (ย้อนกลับ)",
+              "forward": "ส่วนของเส้นทาง (ไปข้างหน้า)",
+              "platform": "ชานชาลา",
+              "platform_entry_only": "ชานชาลา (ขึ้นรถเท่านั้น)",
+              "platform_exit_only": "ชานชาลา (ลงรถเท่านั้น)",
+              "stop": "ที่หยุด",
+              "stop_entry_only": "ที่หยุด (ขึ้นรถเท่านั้น)",
+              "stop_exit_only": "ที่หยุด (ลงรถเท่านั้น)"
+            }
+          }
         },
         "type/route/mtb": {
           "name": "ทางปั่นจักรยานเสือภูเขา",
@@ -6466,19 +6674,71 @@
         },
         "type/route/subway": {
           "name": "เส้นทางรถไฟฟ้า",
-          "terms": ["เส้นทางรถไฟฟ้า"]
+          "terms": ["เส้นทางรถไฟฟ้า"],
+          "relation": {
+            "role_labels": {
+              "": "ส่วนของเส้นทาง",
+              "backward": "ส่วนของเส้นทาง (ย้อนกลับ)",
+              "forward": "ส่วนของเส้นทาง (ไปข้างหน้า)",
+              "platform": "ชานชาลา",
+              "platform_entry_only": "ชานชาลา (ขึ้นรถเท่านั้น)",
+              "platform_exit_only": "ชานชาลา (ลงรถเท่านั้น)",
+              "stop": "ที่หยุด",
+              "stop_entry_only": "ที่หยุด (ขึ้นรถเท่านั้น)",
+              "stop_exit_only": "ที่หยุด (ลงรถเท่านั้น)"
+            }
+          }
         },
         "type/route/train": {
           "name": "เส้นทางรถไฟ",
-          "terms": ["เส้นทางรถไฟ"]
+          "terms": ["เส้นทางรถไฟ"],
+          "relation": {
+            "role_labels": {
+              "": "ส่วนของเส้นทาง",
+              "backward": "ส่วนของเส้นทาง (ย้อนกลับ)",
+              "forward": "ส่วนของเส้นทาง (ไปข้างหน้า)",
+              "platform": "ชานชาลา",
+              "platform_entry_only": "ชานชาลา (ขึ้นรถเท่านั้น)",
+              "platform_exit_only": "ชานชาลา (ลงรถเท่านั้น)",
+              "stop": "ที่หยุด",
+              "stop_entry_only": "ที่หยุด (ขึ้นรถเท่านั้น)",
+              "stop_exit_only": "ที่หยุด (ลงรถเท่านั้น)"
+            }
+          }
         },
         "type/route/tram": {
           "name": "เส้นทางรถราง",
-          "terms": ["เส้นทางรถราง"]
+          "terms": ["เส้นทางรถราง"],
+          "relation": {
+            "role_labels": {
+              "": "ส่วนของเส้นทาง",
+              "backward": "ส่วนของเส้นทาง (ย้อนกลับ)",
+              "forward": "ส่วนของเส้นทาง (ไปข้างหน้า)",
+              "platform": "ชานชาลา",
+              "platform_entry_only": "ชานชาลา (ขึ้นรถเท่านั้น)",
+              "platform_exit_only": "ชานชาลา (ลงรถเท่านั้น)",
+              "stop": "ที่หยุด",
+              "stop_entry_only": "ที่หยุด (ขึ้นรถเท่านั้น)",
+              "stop_exit_only": "ที่หยุด (ลงรถเท่านั้น)"
+            }
+          }
         },
         "type/route/trolleybus": {
           "name": "เส้นทางรถประจำทางพ่วงไฟฟ้า",
-          "terms": ["เส้นทางรถประจำทางพ่วงไฟฟ้า"]
+          "terms": ["เส้นทางรถประจำทางพ่วงไฟฟ้า"],
+          "relation": {
+            "role_labels": {
+              "": "ส่วนของเส้นทาง",
+              "backward": "ส่วนของเส้นทาง (ย้อนกลับ)",
+              "forward": "ส่วนของเส้นทาง (ไปข้างหน้า)",
+              "platform": "ชานชาลา",
+              "platform_entry_only": "ชานชาลา (ขึ้นรถเท่านั้น)",
+              "platform_exit_only": "ชานชาลา (ลงรถเท่านั้น)",
+              "stop": "ที่หยุด",
+              "stop_entry_only": "ที่หยุด (ขึ้นรถเท่านั้น)",
+              "stop_exit_only": "ที่หยุด (ลงรถเท่านั้น)"
+            }
+          }
         },
         "type/route_master": {
           "name": "ตัวควบคุมหลักเส้นทาง",
@@ -6498,6 +6758,14 @@
         },
         "type/waterway": {
           "name": "ทางน้ำ",
+          "relation": {
+            "role_labels": {
+              "main_stream": "สายทางหลัก",
+              "mouth": "ปากน้ำ",
+              "side_stream": "ลำสาขา ",
+              "spring": "ตาน้ำ"
+            }
+          },
           "terms": ["ทางน้ำ"]
         },
         "waterway": {
@@ -6512,7 +6780,7 @@
           "terms": ["อู่เรือ"]
         },
         "waterway/canal": {
-          "name": "คลอง",
+          "name": "คลองขุด",
           "terms": ["คลอง"]
         },
         "waterway/canal/lock": {
@@ -6552,7 +6820,7 @@
           "terms": ["หลักหินบอกระยะทางน้ำ"]
         },
         "waterway/river": {
-          "name": "แม่น้ำ",
+          "name": "แม่น้ำ/คลองธรรมชาติ",
           "terms": ["แม่น้ำ"]
         },
         "waterway/sanitary_dump_station": {
@@ -6618,6 +6886,10 @@
         "railway/station": {
           "name": "สถานีรถไฟ",
           "terms": ["สถานีรถไฟ"]
+        },
+        "railway/stop": {
+          "name": "ตำแหน่งหยุดรถไฟ",
+          "terms": ["ตำแหน่งหยุดรถไฟ"]
         },
         "office/travel_agent": {
           "name": "ตัวแทนท่องเที่ยว",

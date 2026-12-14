@@ -4635,6 +4635,9 @@
         "railway/station": {
           "name": "Железничка станица"
         },
+        "railway/stop": {
+          "name": "Место стајања воза"
+        },
         "office/travel_agent": {
           "name": "Туристичка агенција"
         },

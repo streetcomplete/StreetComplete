@@ -360,7 +360,6 @@
     <string name="quest_generic_item_invalid_value">ദയവായി കൂടുതൽ വ്യക്തമായ മൂല്യം തിരെഞ്ഞെടുക്കുക</string>
     <string name="quest_buildingType_answer_multiple_types">ഇതിൽ പല ഉപയോങ്ങൾ ഉണ്ട്</string>
     <string name="quest_buildingType_answer_multiple_types_description">കെട്ടിടത്തിന്റെ മുഖ്യ ഉപയോഗം തിരഞ്ഞെടുക്കുക. ഉദാ. താഴത്തെ നിലയിൽ ഒരു അപ്പാ‍ർട്ട്മെന്റ് കടയുണ്ടെങ്കിൽ, ഇത് അപ്പാർട്ട്മെന്റ് കെട്ടിടമാണ്</string>
-    <string name="quest_buildingType_answer_construction_site">ഇത് ഇപ്പോഴും നിർമ്മിച്ച് കൊണ്ടിരിക്കുകയാണോ</string>
     <string name="quest_buildingType_residential">പാര്‍പ്പിടങ്ങള്‍</string>
     <string name="quest_buildingType_residential_description">ആളുകൾ താമസിക്കുന്ന കെട്ടിടം</string>
     <string name="quest_buildingType_house">വീട്</string>
@@ -584,7 +583,6 @@
     <string name="link_welcome_mat_description">ഓപൺ സ്ട്രീറ്റ് മാപ്പുകളെക്കുറിച്ചുള്ള പൊതുവായ വിവരങ്ങളും സ്ഥാപനം എന്ന നിലയിൽ ഒഎസ്എം എങ്ങനെ പ്രവർത്തിക്കുമെന്നും</string>
     <string name="link_mapillary_description">ഒഎസ്എമ്മിലേക്ക് സംഭാവന ചെയ്യാനുപയോഗിക്കുന്ന വ്യക്തമായ അനുമതിയോടെ ക്രൗഡ്‍സോഴ്സ് ചെയ്ത സ്ട്രീറ്റ്-ലെവൽ ഫോട്ടോകൾ പങ്ക് വെക്കാനുള്ള സേവന ആപ്പ്</string>
     <string name="link_openstreetcam_description">ഒഎസ്എമ്മിലേക്ക് സംഭാവന ചെയ്യാനുപയോഗിക്കുന്ന വ്യക്തമായ അനുമതിയോടെ ക്രൗഡ്‍സോഴ്സ് ചെയ്ത സ്ട്രീറ്റ്-ലെവൽ ഫോട്ടോകൾ പങ്ക് വെക്കാനുള്ള സേവന ആപ്പ്</string>
-    <string name="link_openrouteservice_wheelchair_description">വീൽചെയർ ഉപയോക്താക്കൾക്കായി കൃത്യമായ നാവിഗേഷൻ.</string>
     <string name="link_nominatim_description">ഒഎസ്എം ഡാറ്റയ്ക്ക് വേണ്ടിയുള്ള ജിയോകോഡർ, മറ്റനേകം സേവനങ്ങൾ ഉപയോഗിക്കന്നു</string>
     <string name="link_city_roads_description">ഒരു നഗരത്തിലെ എല്ലാ റോഡുകളും അച്ചടിച്ച്, ടി-ഷർട്ടുകളിലും, മഗ്ഗുകളിലും മറ്റും,..</string>
     <string name="link_myosmatic_description">സ്ട്രീറ്റ് ഡയറക്ടറി ഐച്ഛികമാക്കി ലളിതമായ ഘട്ടങ്ങളിലൂടെ പ്രിന്റ് ചെയ്യാവുന്ന സിറ്റി മാപ്പുകൾ സൃഷ്ടിക്കുക</string>
@@ -592,7 +590,6 @@
     <string name="link_show_me_the_way_description">തത്സമയം ഓസ്എം എഡിറ്റുകൾ സംഭവിക്കുന്നത് കാണുക</string>
     <string name="link_osrm_description">ചുറ്റുപാടുമുള്ള ഏറ്റവും വേഗതയേറിയ എഞ്ചിൻ</string>
     <string name="link_openrouteservice_description">വാഹനങ്ങൾക്കും നടന്നു പോകുന്നതിനുമായി വിവിധ മുൻഗണനകളോടെ റൂട്ടിംഗ് ചെയ്യാം. (ഒരു ആരംഭ ബിന്ദുവിൽ നിന്ന് X മിനിറ്റിനുള്ളിൽ എത്താനാകുന്ന പ്രദേശം) ഐസോക്രോണുകളും കാണിക്കാം.</string>
-    <string name="link_osm_haiku_description">ഒരു ഹൈകു(ഒരു തരം ജാപ്പനീസ് കവിത) ജനറേറ്റ് ചെയ്യുന്നതിന് OSM ഡാറ്റ ഉപയോഗിക്കുന്നു</string>
     <string name="link_openinframap_description">പവർ, ടെലികോം, വാതകം, എണ്ണ ഇൻഫ്രാസ്ട്രക്ചർ എന്നിവ കാണിക്കുന്ന ഒരു മാപ്പ്</string>
     <string name="link_openorienteeringmap_description">ഓറിയന്ററിംഗ് വിനോദത്തിനായി അച്ചടിക്കാവുന്ന മാപ്പുകൾ സൃഷ്ടിക്കുക</string>
     <string name="link_openstreetbrowser_description">വിഭാഗം അനുസരിച്ച് OpenStreetMap സവിശേഷതകൾ ബ്രൗസ് ചെയ്യുന്നതിനുള്ള ഒരു മാപ്പ്</string>
@@ -707,13 +704,10 @@
     <string name="pref_title_sync2">ഉത്തരങ്ങൾ തനിയെ അപ്ലോഡ് ചെയ്യുക</string>
     <string name="open_url">URL തുറക്കുക</string>
     <string name="quest_buildingType_silo">സിലോ</string>
-    <string name="quest_buildingType_historic">ചരിതപധാനമായ</string>
-    <string name="quest_buildingType_historic_description">ചരിത്രപരമായ മൂല്യമുള്ള അല്ലെങ്കിൽ അറിയപ്പെടാത്തതോ വ്യക്തമല്ലാത്തതോ ആവശ്യത്തിനായി നിർമ്മിച്ചത്</string>
     <string name="quest_buildingType_abandoned">ഉപേക്ഷിച്ചത്</string>
     <string name="quest_buildingType_abandoned_description">ഉപയോഗിക്കാത്ത ഈ കെട്ടിടത്തിന്റെ യഥാർത്ഥ പ്രവർത്തനം അല്ലെങ്കിൽ ഉദ്ദേശ്യം അജ്ഞാതമാണ്</string>
     <string name="quest_buildingType_ruins">അവശിഷ്ടങ്ങൾ</string>
     <string name="quest_buildingType_ruins_description">ഉപയോഗശൂന്യമായതും നശിപ്പിക്കപ്പെട്ടതും തിരിച്ചറിയാൻ സാധിക്കാത്തതുമായ കെട്ടിടം</string>
-    <string name="link_disaster_ninja_description">സമീപകാലത്തെ പ്രകൃതി ദുരന്തങ്ങൾ കാണിക്കുന്ന മാപ്പ്, ഹ്യുമാനിറ്റേറിയൻ മാപ്പർമാർക്ക് താൽപര്യമുള്ളതാണ്. കൂടാതെ, മാപ്പ് ചെയ്തതും പരിഷ്കരിച്ചതും  അപഗ്രഥനം ചെയ്യാനുള്ള രസകരമായ സ്ഥിതിവിവരക്കണക്കുകളും കാണിക്കുന്നു.</string>
     <string name="quest_lanes_title">ഈ റോഡിൽ കാറുകൾക്കായി എത്ര വരികൾ ഉണ്ട്</string>
     <string name="quest_lanes_answer_noLanes">അടയാളപ്പെടുത്തിയ പാതകളൊന്നുമില്ല</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">ഇരുവശത്തേക്കും പോകാവുന്ന ഇടത്തേക്ക് തിരിയുന്ന വരി അതിനുണ്ട്</string>

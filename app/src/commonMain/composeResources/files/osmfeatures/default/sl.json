@@ -139,6 +139,9 @@
           "name": "Bar",
           "terms": ["bife", "kava", "pivnica"]
         },
+        "amenity/bar/lgbtq": {
+          "name": "Bar LGBT+"
+        },
         "amenity/bbq": {
           "name": "Žar"
         },
@@ -222,6 +225,14 @@
         "amenity/community_centre/community_hall": {
           "name": "Dom skupnosti"
         },
+        "amenity/community_centre/cultural_centre": {
+          "name": "Kulturno središče",
+          "terms": ["kulturno središče", "kulturni center"]
+        },
+        "amenity/community_centre/lgbtq": {
+          "name": "Središče skupnosti LGBT+",
+          "terms": ["središče skupnosti lgbt+", "center skupnosti lgbt+"]
+        },
         "amenity/community_centre/parish_hall": {
           "name": "Župnijski dom"
         },
@@ -251,14 +262,32 @@
           "name": "Zdravnik",
           "terms": ["doktor", "zdravnik", "zdravstvo", "prva pomoč"]
         },
+        "amenity/doctors/allergology": {
+          "name": "Alergologija"
+        },
         "amenity/doctors/cardiology": {
           "name": "Kardiolog"
+        },
+        "amenity/doctors/child_psychiatry": {
+          "name": "Otroška in mladostniška psihiatrija"
         },
         "amenity/doctors/dermatology": {
           "name": "Dermatolog"
         },
+        "amenity/doctors/gastroenterology": {
+          "name": "Gastroenterologija"
+        },
+        "amenity/doctors/gynaecology": {
+          "name": "Porodništvo / ginekologija"
+        },
         "amenity/doctors/haematology": {
           "name": "Hematolog"
+        },
+        "amenity/doctors/nephrology": {
+          "name": "Nefrologija"
+        },
+        "amenity/doctors/neurology": {
+          "name": "Nevrologija"
         },
         "amenity/doctors/neurosurgery": {
           "name": "Nevrokirurg"
@@ -266,8 +295,50 @@
         "amenity/doctors/oncology": {
           "name": "Onkolog"
         },
+        "amenity/doctors/ophthalmology": {
+          "name": "Oftalmologija"
+        },
+        "amenity/doctors/orthopaedics": {
+          "name": "Ortopedska kirurgija"
+        },
+        "amenity/doctors/otolaryngology": {
+          "name": "Otolaringologija"
+        },
+        "amenity/doctors/paediatrics": {
+          "name": "Pediatrija"
+        },
+        "amenity/doctors/pathology": {
+          "name": "Patologija"
+        },
         "amenity/doctors/plastic_surgery": {
           "name": "Plastični kirurg"
+        },
+        "amenity/doctors/proctology": {
+          "name": "Kolorektalna kirurgija"
+        },
+        "amenity/doctors/psychiatrist": {
+          "name": "Psihiatrija"
+        },
+        "amenity/doctors/pulmonology": {
+          "name": "Pulmologija"
+        },
+        "amenity/doctors/radiology": {
+          "name": "Radiologija"
+        },
+        "amenity/doctors/rheumatology": {
+          "name": "Revmatologija"
+        },
+        "amenity/doctors/surgery": {
+          "name": "Splošna kirurgija"
+        },
+        "amenity/doctors/trauma": {
+          "name": "Travmatološka kirurgija"
+        },
+        "amenity/doctors/urology": {
+          "name": "Urologija"
+        },
+        "amenity/dog_toilet": {
+          "name": "Pasje stranišče"
         },
         "amenity/dojo": {
           "name": "Dojo in šola borilnih veščin",
@@ -301,6 +372,12 @@
         },
         "amenity/fast_food/chinese": {
           "name": "Kitajska hitra hrana"
+        },
+        "amenity/fast_food/indian": {
+          "name": "Indijska hitra hrana"
+        },
+        "amenity/fast_food/mexican": {
+          "name": "Mehiška hitra hrana"
         },
         "amenity/fire_station": {
           "name": "Gasilska postaja",
@@ -343,9 +420,15 @@
           "name": "Sladoledarna",
           "terms": ["slaščičarna", "bistro"]
         },
+        "amenity/ice_cream/frozen_yogurt": {
+          "name": "Trgovina z zmrznjenim jogurtom"
+        },
         "amenity/internet_cafe": {
           "name": "Internet Cafe",
           "terms": ["internet", "kiber", "taksi", "tele", "kava", "net", "omrežje", "internet kafe"]
+        },
+        "amenity/kitchen": {
+          "name": "Skupna kuhinja"
         },
         "amenity/letter_box": {
           "name": "Poštni nabiralnik"
@@ -357,12 +440,21 @@
         "amenity/library_dropoff": {
           "name": "Nabiralnik za vračanje knjig"
         },
+        "amenity/lounger": {
+          "name": "Ležalnik"
+        },
+        "amenity/love_hotel": {
+          "name": "Ljubezenski hotel"
+        },
         "amenity/marketplace": {
           "name": "Tržnica",
           "terms": ["trg"]
         },
         "amenity/monastery": {
           "name": "Posest samostana"
+        },
+        "amenity/money_transfer": {
+          "name": "Postaja za prenos denarja"
         },
         "amenity/mortuary": {
           "name": "Mrtvašnica"
@@ -373,6 +465,9 @@
         "amenity/nightclub": {
           "name": "Nočni klub",
           "terms": ["disko", "diskoteka"]
+        },
+        "amenity/nightclub/lgbtq": {
+          "name": "Nočni klub LGBT+"
         },
         "amenity/parking": {
           "name": "Parkirišče"
@@ -407,6 +502,9 @@
         "amenity/pharmacy": {
           "name": "Lekarna"
         },
+        "amenity/photo_booth": {
+          "name": "Fotokabina"
+        },
         "amenity/place_of_worship": {
           "name": "Verski objekt",
           "terms": ["verski objekt", "kraj čaščenja", "sakralni objekt"]
@@ -422,11 +520,20 @@
         "amenity/place_of_worship/christian/jehovahs_witness": {
           "name": "Kraljeva dvorana Jehovovih prič"
         },
+        "amenity/place_of_worship/christian/la_luz_del_mundo": {
+          "name": "Svetišče La Luz del Mundo"
+        },
+        "amenity/place_of_worship/christian/quaker": {
+          "name": "Zborna hiša kvekerjev"
+        },
         "amenity/place_of_worship/hindu": {
           "name": "Hindujski tempel"
         },
         "amenity/place_of_worship/jewish": {
           "name": "Judovska sinagoga"
+        },
+        "amenity/place_of_worship/multifaith": {
+          "name": "Večversko mesto čaščenja"
         },
         "amenity/place_of_worship/muslim": {
           "name": "Muslimanska mošeja"
@@ -465,6 +572,9 @@
         },
         "amenity/pub/lgbtq": {
           "name": "Pivnica LGBTQ+"
+        },
+        "amenity/pub/microbrewery": {
+          "name": "Pivnica"
         },
         "amenity/public_bath": {
           "name": "Javno kopališče",
@@ -513,6 +623,9 @@
         "amenity/restaurant/french": {
           "name": "Francoska restavracija"
         },
+        "amenity/restaurant/georgian": {
+          "name": "Gruzijska restavracija"
+        },
         "amenity/restaurant/german": {
           "name": "Nemška restavracija"
         },
@@ -534,14 +647,23 @@
         "amenity/restaurant/mexican": {
           "name": "Mehiška restavracija"
         },
+        "amenity/restaurant/noodle": {
+          "name": "Restavracija z rezanci"
+        },
         "amenity/restaurant/pizza": {
           "name": "Picerija"
+        },
+        "amenity/restaurant/ramen": {
+          "name": "Ramen restavracija"
         },
         "amenity/restaurant/seafood": {
           "name": "Restavracija z morsko hrano"
         },
         "amenity/restaurant/spanish": {
           "name": "Španska restavracija"
+        },
+        "amenity/restaurant/sushi": {
+          "name": "Restavracija s sušijem"
         },
         "amenity/restaurant/thai": {
           "name": "Tajska restavracija"
@@ -562,9 +684,22 @@
           "name": "Zavetišče",
           "terms": ["zaklonišče", "zaklon", "bivak"]
         },
+        "amenity/shelter/gazebo": {
+          "name": "Gazebo"
+        },
+        "amenity/shelter/public_transport": {
+          "name": "Zavetje javnega prevoza"
+        },
+        "amenity/shelter/sun_shelter": {
+          "name": "Zavetje pred soncem"
+        },
         "amenity/shower": {
           "name": "Tuš",
           "terms": ["prha"]
+        },
+        "amenity/smoking_area": {
+          "name": "Prostor za kajenje",
+          "terms": ["prostor za kajenje", "prostor za kadilce", "območje za kajenje", "območje za kadilce"]
         },
         "amenity/social_facility": {
           "name": "Socialnovarstvena ustanova",
@@ -649,6 +784,13 @@
         "amenity/townhall/city": {
           "name": "Mestna dvorana"
         },
+        "amenity/toy_library": {
+          "name": "Izposojevalnica igrač",
+          "terms": ["izposojevalnica igrač", "izposoja igrač"]
+        },
+        "amenity/trolley_bay": {
+          "name": "Prostor za nakupovalne vozičke"
+        },
         "amenity/vehicle_inspection": {
           "name": "Pregled / inšpekcija vozil"
         },
@@ -658,6 +800,9 @@
         },
         "amenity/vending_machine/bottle_return": {
           "name": "Naprava za vračilo steklenic"
+        },
+        "amenity/vending_machine/bread": {
+          "name": "Avtomat za kruh"
         },
         "amenity/vending_machine/cigarettes": {
           "name": "Avtomat za cigarete"
@@ -672,8 +817,24 @@
         "amenity/vending_machine/drinks": {
           "name": "Avtomat za pijače"
         },
+        "amenity/vending_machine/eggs": {
+          "name": "Avtomat za jajca"
+        },
+        "amenity/vending_machine/feminine_hygiene": {
+          "name": "Avtomat za izdelke za žensko higieno"
+        },
+        "amenity/vending_machine/flowers": {
+          "name": "Avtomat za cvetlice",
+          "terms": ["avtomat za cvetlice", "avtomat za rože"]
+        },
+        "amenity/vending_machine/food": {
+          "name": "Avtomat za hrano"
+        },
         "amenity/vending_machine/food/snacks": {
           "name": "Avtomat za prigrizke"
+        },
+        "amenity/vending_machine/fuel": {
+          "name": "Avtomat za gorivo"
         },
         "amenity/vending_machine/ice_cream": {
           "name": "Avtomat za sladoled",
@@ -689,6 +850,9 @@
         "amenity/vending_machine/parking_tickets": {
           "name": "Avtomat za prodajo parkirnih lističev",
           "terms": ["avtomat", "prodaja", "karte", "kartice", "listič", "list", "parkirišče", "parkiranje"]
+        },
+        "amenity/vending_machine/pizza": {
+          "name": "Avtomat za pice"
         },
         "amenity/vending_machine/public_transport_tickets": {
           "name": "Avtomat za prodajo vozovnic",
@@ -719,6 +883,12 @@
         },
         "area": {
           "name": "Mnogokotnik",
+          "relation": {
+            "role_labels": {
+              "inner": "Notranji rob",
+              "outer": "Zunanji rob"
+            }
+          },
           "terms": ["poligon", "območje"]
         },
         "area/footway": {
@@ -730,11 +900,21 @@
         "area/highway/traffic_island": {
           "name": "Območje prometnega otoka"
         },
+        "attraction": {
+          "name": "Zanimivost"
+        },
         "attraction/amusement_ride": {
           "name": "Zabaviščna vožnja"
         },
         "attraction/animal": {
           "name": "Ograda za živali"
+        },
+        "attraction/bungee_jumping": {
+          "name": "Skakanje z elastiko"
+        },
+        "attraction/maze": {
+          "name": "Blodnjak",
+          "terms": ["blodnjak", "labirint"]
         },
         "attraction/train": {
           "name": "Turistični vlak"
@@ -833,15 +1013,25 @@
         "barrier/wall/noise_barrier": {
           "name": "Zvočna pregrada"
         },
+        "barrier/yes": {
+          "name": "Ovira (neopredeljene vrste)"
+        },
         "boundary/hazard": {
           "name": "Nevarno območje"
         },
         "bridge/support": {
           "name": "Podpora mostu"
         },
+        "bridge/support/pier": {
+          "name": "Mostni podpornik",
+          "terms": ["mostni podpornik", "podpornik mostu", "steber mostu", "mostni steber"]
+        },
         "building": {
           "name": "Zgradba",
           "terms": ["hiša", "objekt", "stavba", "zgradba"]
+        },
+        "building/allotment_house": {
+          "name": "Vrtičkarska hiša"
         },
         "building/apartments": {
           "name": "Večstanovanjska zgradba"
@@ -865,6 +1055,9 @@
         "building/cabin": {
           "name": "Koča",
           "terms": ["kabina", "brunarica"]
+        },
+        "building/carport": {
+          "name": "Avtomobilski nadstrešek"
         },
         "building/cathedral": {
           "name": "Katedrala"
@@ -923,6 +1116,9 @@
           "name": "Rastlinjak",
           "terms": ["rastlinjak", "topla greda"]
         },
+        "building/hangar": {
+          "name": "Hangarska zgradba"
+        },
         "building/hospital": {
           "name": "Bolnišnica",
           "terms": ["bolnišnica", "bolnica"]
@@ -937,6 +1133,10 @@
         },
         "building/house/terraced": {
           "name": "Vrstna hiša"
+        },
+        "building/houseboat": {
+          "name": "Plavajoča hiša",
+          "terms": ["plavajoča hiša", "hiša na vodi", "hiša-čoln"]
         },
         "building/hut": {
           "name": "Koča",
@@ -1001,14 +1201,27 @@
           "name": "Hlev",
           "terms": ["štala"]
         },
+        "building/stadium": {
+          "name": "Zgradba stadiona"
+        },
+        "building/static_caravan": {
+          "name": "Premična hiška",
+          "terms": ["premična hiška", "mobilna hiška", "premični dom", "mobilni dom"]
+        },
         "building/sty": {
-          "name": "Svinjak"
+          "name": "Svinjak",
+          "terms": ["svinjak"]
         },
         "building/synagogue": {
-          "name": "Zgradba sinagoge"
+          "name": "Zgradba sinagoge",
+          "terms": ["zgradba sinagoge", "stavba sinagoge", "zgradba judovske shodnice", "stavba judovske shodnice", "sinagoga", "judovska shodnica"]
         },
         "building/temple": {
-          "name": "Zgradba svetišča / templja"
+          "name": "Zgradba svetišča / templja",
+          "terms": ["svetiščna stavba", "svetiščna zgradba", "stavba svetišča", "zgradba svetišča", "tempeljska stavba", "tempeljska zgradba", "stavba templja", "zgradba templja", "svetišče", "tempelj"]
+        },
+        "building/tent": {
+          "name": "Trajen šotor"
         },
         "building/terrace": {
           "name": "Niz vrstnih hiš"
@@ -1214,8 +1427,17 @@
           "name": "Kletarstvo",
           "terms": ["vinarstvo", "vinarna", "klet", "vinska klet", "kletarstvo", "vinoteka"]
         },
+        "demolished/building": {
+          "name": "Nedavno podrta zgradba"
+        },
+        "disused/shop": {
+          "name": "Trajno zaprta trgovina"
+        },
         "education": {
           "name": "Izobraževalna ustanova"
+        },
+        "education/college": {
+          "name": "Univerzitetni kampus"
         },
         "education/dancing_school": {
           "name": "Plesna šola"
@@ -1232,11 +1454,17 @@
         "education/music_school": {
           "name": "Glasbena šola"
         },
+        "education/prep_school": {
+          "name": "Šola za pripravo na izpite / inštrukcije"
+        },
         "education/school": {
           "name": "Šolsko območje"
         },
         "education/university": {
           "name": "Univerzitetno območje"
+        },
+        "education/yes": {
+          "name": "Izobraževalna ustanova (neopredeljene vrste)"
         },
         "embankment": {
           "name": "Nasip"
@@ -1271,6 +1499,9 @@
         "emergency/first_aid_kit": {
           "name": "Komplet prve pomoči",
           "terms": ["prva pomoč"]
+        },
+        "emergency/landing_site": {
+          "name": "Mesto za pristajanje v sili"
         },
         "emergency/life_ring": {
           "name": "Reševalni obroč",
@@ -1362,12 +1593,39 @@
         "healthcare/alternative/homeopathy": {
           "name": "Homeopat"
         },
+        "healthcare/alternative/naturopathy": {
+          "name": "Naturopat"
+        },
+        "healthcare/alternative/osteopathy": {
+          "name": "Osteopat"
+        },
+        "healthcare/alternative/traditional_chinese_medicine": {
+          "name": "Zdravnik tradicionalne kitajske medicine"
+        },
+        "healthcare/audiologist": {
+          "name": "Avdiolog"
+        },
         "healthcare/birthing_center": {
           "name": "Porodnišnica"
+        },
+        "healthcare/blood_donation": {
+          "name": "Center za darovanje krvi"
+        },
+        "healthcare/counselling": {
+          "name": "Svetovalni center"
+        },
+        "healthcare/dentist/orthodontics": {
+          "name": "Ortodont"
         },
         "healthcare/hospice": {
           "name": "Hospic",
           "terms": ["umirajoči"]
+        },
+        "healthcare/laboratory": {
+          "name": "Zdravstveni laboratorij"
+        },
+        "healthcare/midwife": {
+          "name": "Porodno babištvo"
         },
         "healthcare/psychotherapist": {
           "name": "Psihoterapevt"
@@ -2901,12 +3159,18 @@
         "shop/cosmetics": {
           "name": "Kozmetična trgovina"
         },
+        "shop/country_store": {
+          "name": "Trgovina s kmetijskimi potrebščinami"
+        },
         "shop/curtain": {
           "name": "Trgovina z zavesami",
           "terms": ["zavese", "senčila"]
         },
         "shop/dairy": {
           "name": "Mlekarna"
+        },
+        "shop/deli": {
+          "name": "Delikatesa"
         },
         "shop/department_store": {
           "name": "Veleblagovnica",
@@ -2991,6 +3255,9 @@
         "shop/gas": {
           "name": "Trgovina s plinskimi jeklenkami"
         },
+        "shop/general": {
+          "name": "Splošna trgovina"
+        },
         "shop/gift": {
           "name": "Prodajalna daril",
           "terms": ["darila"]
@@ -3018,6 +3285,9 @@
         "shop/hardware": {
           "name": "Železnina",
           "terms": ["izdelki iz kovin"]
+        },
+        "shop/health_food": {
+          "name": "Trgovina z zdravo hrano"
         },
         "shop/hearing_aids": {
           "name": "Trgovina s slušnimi pripomočki"
@@ -3144,6 +3414,9 @@
           "name": "Foto trgovina",
           "terms": ["foto delavnica", "prodajalna fotografske opreme"]
         },
+        "shop/piercing": {
+          "name": "Studio za piercing"
+        },
         "shop/pottery": {
           "name": "Trgovina z lončenino",
           "terms": ["trgovina z lončenino", "lončarna"]
@@ -3176,6 +3449,9 @@
         "shop/seafood": {
           "name": "Ribarnica",
           "terms": ["morska hrana", "ribe", "škampi", "hitra hrana"]
+        },
+        "shop/sewing": {
+          "name": "Trgovina s šiviljskim materialom"
         },
         "shop/shoe_repair": {
           "name": "Popravljalnica čevljev"
@@ -3333,6 +3609,9 @@
           "name": "Kamp",
           "terms": ["kamp", "kamping", "šotor"]
         },
+        "tourism/camp_site/group_only": {
+          "name": "Območje skupinskega taborjenja"
+        },
         "tourism/caravan_site": {
           "name": "Parkirišče za avtodome",
           "terms": ["parkirišče za karavaning"]
@@ -3375,7 +3654,8 @@
           "name": "Označevalec poti"
         },
         "tourism/information/visitor_centre": {
-          "name": "Središče za obiskovalce"
+          "name": "Središče za obiskovalce",
+          "terms": ["središče za obiskovalce", "center za obiskovalce"]
         },
         "tourism/motel": {
           "name": "Motel",
@@ -3386,7 +3666,8 @@
           "terms": ["muzej"]
         },
         "tourism/museum/history": {
-          "name": "Zgodovinski muzej"
+          "name": "Zgodovinski muzej",
+          "terms": ["zgodovinski muzej", "muzej zgodovine", "muzej za zgodovino"]
         },
         "tourism/picnic_site": {
           "name": "Prostor za piknike",
@@ -3403,6 +3684,9 @@
         "tourism/zoo": {
           "name": "Živalski vrt",
           "terms": ["zoo"]
+        },
+        "tourism/zoo/safari": {
+          "name": "Safari park"
         },
         "traffic_calming": {
           "name": "Grbine za umirjanje hitrosti",
@@ -3425,6 +3709,9 @@
         },
         "traffic_calming/island": {
           "name": "Otok za umirjanje prometa"
+        },
+        "traffic_calming/mini_bumps": {
+          "name": "Mali ležeči policaji"
         },
         "traffic_calming/rumble_strip": {
           "name": "Cestne tresavke",
@@ -3450,50 +3737,155 @@
         },
         "type/boundary": {
           "name": "Meja",
-          "terms": ["rob"]
+          "terms": ["rob"],
+          "relation": {
+            "role_labels": {
+              "inner": "Notranji rob",
+              "outer": "Zunanji rob"
+            }
+          }
         },
         "type/boundary/administrative": {
           "name": "Upravna meja",
           "relation": {
             "role_labels": {
-              "label": "Oznaka"
+              "admin_centre": "Prestolnica/sedež",
+              "label": "Oznaka",
+              "inner": "Notranji rob",
+              "outer": "Zunanji rob"
             }
           },
           "terms": ["administrativna meja"]
         },
         "type/boundary/protected_area": {
-          "name": "Zaščiteno območje"
+          "name": "Zaščiteno območje",
+          "terms": ["zaščiteno območje", "zavarovano območje"]
+        },
+        "type/connectivity": {
+          "name": "Pasovna povezljivost"
+        },
+        "type/destination_sign": {
+          "relation": {
+            "role_labels": {
+              "intersection": "Križišče",
+              "sign": "Fizični znak",
+              "from": "Od",
+              "to": "Do"
+            }
+          }
         },
         "type/multipolygon": {
           "name": "Več mnogokotnikov",
-          "terms": ["zbirka mnogokotnikov", "zbirka poligonov"]
+          "terms": ["zbirka mnogokotnikov", "zbirka poligonov"],
+          "relation": {
+            "role_labels": {
+              "inner": "Notranji rob",
+              "outer": "Zunanji rob"
+            }
+          }
         },
         "type/restriction": {
           "name": "Prepoved",
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          },
           "terms": ["prepovedano"]
+        },
+        "type/restriction/no_entry": {
+          "name": "Ni vstopa",
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          }
+        },
+        "type/restriction/no_exit": {
+          "name": "Ni izhoda",
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          }
         },
         "type/restriction/no_left_turn": {
           "name": "Ni mogoče zaviti levo",
-          "terms": ["zavijanje levo ni dovoljeno"]
+          "terms": ["zavijanje levo ni dovoljeno"],
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          }
         },
         "type/restriction/no_right_turn": {
           "name": "Ni mogoče zaviti desno",
-          "terms": ["zavijanje desno ni dovoljeno"]
+          "terms": ["zavijanje desno ni dovoljeno"],
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          }
         },
         "type/restriction/no_straight_on": {
-          "name": "Prepovedana vožnja naravnost"
+          "name": "Prepovedana vožnja naravnost",
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          }
         },
         "type/restriction/no_u_turn": {
-          "name": "Prepovedano polkrožno obračanje"
+          "name": "Prepovedano polkrožno obračanje",
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          }
         },
         "type/restriction/only_left_turn": {
-          "name": "Obvezna leva smer"
+          "name": "Obvezna leva smer",
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          }
         },
         "type/restriction/only_right_turn": {
-          "name": "Obvezna desna smer"
+          "name": "Obvezna desna smer",
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          }
         },
         "type/restriction/only_straight_on": {
-          "name": "Le naravnost naprej"
+          "name": "Le naravnost naprej",
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          }
         },
         "type/route": {
           "name": "Proga",
@@ -3659,7 +4051,15 @@
           "name": "Plitvina",
           "terms": ["brodenje", "brod"]
         },
-        "type/restriction/only_u_turn": {},
+        "type/restriction/only_u_turn": {
+          "relation": {
+            "role_labels": {
+              "from": "Od",
+              "to": "Do",
+              "via": "Preko"
+            }
+          }
+        },
         "traffic_sign/maxspeed-US-CA-LR": {
           "name": "Znak omejitve hitrosti"
         },
@@ -3797,6 +4197,9 @@
         "amenity/bus_station": {
           "name": "Avtobusna postaja / Terminal"
         },
+        "amenity/college": {
+          "name": "Univerzitetni kampus"
+        },
         "amenity/coworking_space": {
           "name": "Prostor za sodelo"
         },
@@ -3822,6 +4225,9 @@
         "amenity/nursing_home": {
           "name": "Dom za bolniško nego",
           "terms": ["dom za ostarele", "dom za nego", "dom za oskrbo", "oskrbovalni dom", "dom za starostnike", "bolnišnični dom"]
+        },
+        "amenity/prep_school": {
+          "name": "Šola za pripravo na izpite / inštrukcije"
         },
         "amenity/school": {
           "name": "Šolsko območje"
