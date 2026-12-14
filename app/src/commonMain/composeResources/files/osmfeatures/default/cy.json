@@ -248,6 +248,9 @@
           "name": "Gwasanaeth Rhentu Ceir",
           "terms": ["rhannu", "doc", "hwb", "rentu", "llogi", "benthyg", "benthyca", "hurio", "man llogi"]
         },
+        "amenity/car_sharing": {
+          "name": "Gorsaf Rannu Ceir"
+        },
         "amenity/car_wash": {
           "name": "Golchi Car",
           "terms": ["golchfa", "golchi", "car", "ceir", "cerbyd"]
@@ -714,6 +717,9 @@
           "name": "Lle Parcio Hygyrch",
           "terms": ["anabl", "anableddau", "anhawster", "anawsterau", "cadair olwyn", "cadeiriau olwyn"]
         },
+        "amenity/parking_surface": {
+          "name": "Maes Parcio Arwynebol"
+        },
         "amenity/payment_centre": {
           "name": "Canolfan Dalu",
           "terms": ["talu", "thalu", "treth", "arian", "ariannol", "cyllid", "arian parod", "siec", "card", "cerdyn", "carden", "cardiau", "debyd", "credyd"]
@@ -758,6 +764,9 @@
         "amenity/place_of_worship/jewish": {
           "name": "Synagog Iddewig",
           "terms": ["iddewaeth", "jwdea", "iddewon", "iddewyddiaeth", "iddewiaeth", "yahweh", "yhwh", "g-d"]
+        },
+        "amenity/place_of_worship/multifaith": {
+          "name": "Man Addoli Aml-ffydd"
         },
         "amenity/place_of_worship/muslim": {
           "name": "Mosg Islamaidd",
@@ -963,6 +972,9 @@
         "amenity/shelter/public_transport": {
           "name": "Cysgod Cludiant"
         },
+        "amenity/shelter/sun_shelter": {
+          "name": "Cysgod Haul"
+        },
         "amenity/shower": {
           "name": "Cawod",
           "terms": ["shower", "siowar", "ymolchi", "golchi"]
@@ -998,7 +1010,7 @@
           "name": "Cartref Grŵp i'r Henoed"
         },
         "amenity/social_facility/homeless_shelter": {
-          "name": "Cysgod Pobl Ddigartref",
+          "name": "Cysgod i Bobl Ddigartref",
           "terms": ["digartrefedd", "di-gartref", "ddi-gartref"]
         },
         "amenity/social_facility/nursing_home": {
@@ -1205,12 +1217,21 @@
         "amenity/watering_place": {
           "name": "Man Dŵr i Anifeiliaid"
         },
+        "amenity/weighbridge": {
+          "name": "Pont Bwyso"
+        },
         "animal/horse_walker": {
           "name": "Cerddwr Ceffylau",
           "terms": ["hyfforddiant ceffyl"]
         },
         "area": {
           "name": "Ardal",
+          "relation": {
+            "role_labels": {
+              "inner": "Ymyl Mewnol",
+              "outer": "Ymyl Allanol"
+            }
+          },
           "terms": ["poligon", "polygon", "bolygon", "pholygon", "siap", "siâp"]
         },
         "area/footway": {
@@ -1385,6 +1406,9 @@
         },
         "barrier/motorcycle_barrier": {
           "name": "Rhwystr Beiciau Modur"
+        },
+        "barrier/planter": {
+          "name": "Gwely Plannu (Rhwystr)"
         },
         "barrier/retaining_wall": {
           "name": "Wal Gynnal",
@@ -1623,6 +1647,9 @@
         },
         "building/temple": {
           "name": "Adeilad Teml"
+        },
+        "building/tent": {
+          "name": "Pabell Barhaol"
         },
         "building/terrace": {
           "name": "Rhes Teras"
@@ -1993,6 +2020,9 @@
           "name": "Bwncer Tywod",
           "terms": ["llestair", "rhwystr", "atalfa"]
         },
+        "golf/cartpath": {
+          "name": "Llwybr Cart Golff"
+        },
         "golf/clubhouse": {
           "name": "Clwb Golff"
         },
@@ -2062,6 +2092,12 @@
         "healthcare/birthing_center": {
           "name": "Canolfan Geni"
         },
+        "healthcare/blood_donation": {
+          "name": "Canolfan Rhoi Gwaed"
+        },
+        "healthcare/counselling": {
+          "name": "Canolfan Cwnsela"
+        },
         "healthcare/dentist/orthodontics": {
           "name": "Orthodontydd"
         },
@@ -2081,6 +2117,9 @@
         "healthcare/optometrist": {
           "name": "Optometrydd",
           "terms": ["llygad", "llygaid", "sbectol", "lasik", "gwelededd"]
+        },
+        "healthcare/physiotherapist": {
+          "name": "Ffisiotherapydd"
         },
         "healthcare/podiatrist": {
           "name": "Podiatrydd",
@@ -2122,6 +2161,9 @@
         },
         "highway/crossing/informal": {
           "name": "Croesfan Anffurfiol"
+        },
+        "highway/crossing/traffic_signals": {
+          "name": "Croesfan â Goleuadau Traffig"
         },
         "highway/crossing/uncontrolled": {
           "name": "Croesfan â Marciau"
@@ -2165,6 +2207,9 @@
         },
         "highway/elevator": {
           "name": "Lifft"
+        },
+        "highway/emergency_access_point": {
+          "name": "Pwynt Mynediad Brys"
         },
         "highway/emergency_bay": {
           "name": "Safle Stopio Brys",
@@ -2278,6 +2323,9 @@
           "name": "Cyswllt Prif Ffordd",
           "terms": ["ramp", "heol", "stryd", "hewl", "ffordd", "lon", "lôn", "dolen", "cyffordd", "gyffordd", "chyffordd"]
         },
+        "highway/raceway": {
+          "name": "Trac Rasio Chwaraeon Modur"
+        },
         "highway/raceway/karting": {
           "name": "Trac Rasio Gwibgerti"
         },
@@ -2326,6 +2374,9 @@
           "name": "Eil Parcio",
           "terms": ["ail"]
         },
+        "highway/service_area": {
+          "name": "Ardal Wasanaeth Balmantog"
+        },
         "highway/services": {
           "name": "Ardal Wasanaethau",
           "terms": ["gwasanaethau"]
@@ -2362,6 +2413,9 @@
         },
         "highway/traffic_signals": {
           "name": "Goleuadau Traffig"
+        },
+        "highway/trailhead": {
+          "name": "Dechrau Llwybr"
         },
         "highway/trunk": {
           "name": "Cefnffordd"
@@ -2436,8 +2490,14 @@
         "historic/memorial/stolperstein-EU": {
           "name": "Plac Coffa Stolperstein"
         },
+        "historic/millstone": {
+          "name": "Maen Melin"
+        },
         "historic/monument": {
           "name": "Heneb"
+        },
+        "historic/pillory": {
+          "name": "Rhigod Hanesyddol"
         },
         "historic/ruins": {
           "name": "Adfeilion"
@@ -2558,6 +2618,10 @@
         "landuse/industrial/depot": {
           "name": "Depo",
           "terms": ["depot", "bws", "tryc", "lori", "cerbyd", "iard", "storfa", "stordy", "parcio", "ysgubor", "hangar"]
+        },
+        "landuse/industrial/scrap_yard": {
+          "name": "Iard Sborion",
+          "terms": ["sbwriel", "car", "ceir", "metel", "sgrap", "gwastraff", "hen heyrn", "haearn", "cerbyd"]
         },
         "landuse/industrial/slaughterhouse": {
           "name": "Lladd-dy"
@@ -2726,6 +2790,9 @@
         },
         "leisure/fitness_station/rings": {
           "name": "Cylchoedd Ymarfer Corff"
+        },
+        "leisure/fitness_station/sign": {
+          "name": "Arwydd Cyfarwyddiadau Ymarfer Corff"
         },
         "leisure/fitness_station/stairs": {
           "name": "Grisiau Ymarfer Corff",
@@ -3244,6 +3311,9 @@
         "man_made/silo": {
           "name": "Seilo"
         },
+        "man_made/silo/crop": {
+          "name": "Seilo Cnydau"
+        },
         "man_made/ski_jump": {
           "name": "Tŵr Naid Sgïo",
           "terms": ["naid", "naid sgïo", "rhedeg", "rhediad", "strwythur", "rhiw", "bryn"]
@@ -3309,6 +3379,9 @@
         "man_made/tower/communication": {
           "name": "Tŵr Cyfathrebu",
           "terms": ["twr"]
+        },
+        "man_made/tower/cooling": {
+          "name": "Tŵr Oeri"
         },
         "man_made/tower/diving": {
           "name": "Platfform Plymio"
@@ -3380,6 +3453,9 @@
         },
         "marker/utility/power": {
           "name": "Marciwr Pŵer"
+        },
+        "military/bunker": {
+          "name": "Byncer Milwrol"
         },
         "military/checkpoint": {
           "name": "Rheolfa Filwrol",
@@ -3687,7 +3763,7 @@
         },
         "office/estate_agent": {
           "name": "Swyddfa Asiant Eiddo",
-          "terms": ["gwerthwr tai", "asiant tai", "ty", "tŷ"]
+          "terms": ["gwerthwr tai", "asiant tai", "gosod eiddo"]
         },
         "office/financial": {
           "name": "Swyddfa Gyllid"
@@ -3745,6 +3821,12 @@
         },
         "office/political_party": {
           "name": "Swyddfa Blaid Gwleidyddol"
+        },
+        "office/private_investigator": {
+          "name": "Swyddfa Ymchwilydd Preifat"
+        },
+        "office/property_management": {
+          "name": "Swyddfa Reoli Eiddo / Lesio"
         },
         "office/quango": {
           "name": "Swyddfa Gorff Quasi-Aflywodraethol"
@@ -3982,6 +4064,9 @@
         "power/generator/source/hydro": {
           "name": "Tyrbin Dŵr"
         },
+        "power/generator/source/nuclear": {
+          "name": "Adweithydd Niwclear"
+        },
         "power/generator/source/wind": {
           "name": "Tyrbin Gwynt"
         },
@@ -4139,6 +4224,14 @@
         },
         "public_transport/stop_area": {
           "name": "Ardal Safle Gludiant",
+          "relation": {
+            "role_labels": {
+              "entrance": "Mynedfa",
+              "subway_entrance": "Mynedfa Tanddaear",
+              "stop": "Arhosfan",
+              "platform": "Platfform"
+            }
+          },
           "terms": ["stop", "stopio", "atal", "trafnidiaeth", "cyhoeddus"]
         },
         "public_transport/stop_position": {
@@ -4183,6 +4276,9 @@
         "railway": {
           "name": "Nodwedd Rheilffordd"
         },
+        "railway/abandoned": {
+          "name": "Gweddillion Trac Rheilffordd Gweladwy"
+        },
         "railway/buffer_stop": {
           "name": "Stop Byffer",
           "terms": ["rhagod", "halt", "safle"]
@@ -4217,11 +4313,17 @@
         "railway/signal": {
           "name": "Signal Rheilffordd"
         },
+        "railway/signal_box": {
+          "name": "Caban Signalau"
+        },
         "railway/subway": {
           "name": "Trac Tanddaear"
         },
         "railway/subway_entrance": {
           "name": "Mynedfa Tanddaear"
+        },
+        "railway/train_wash": {
+          "name": "Lle Golchi Trenau"
         },
         "railway/tram": {
           "name": "Trac Tram"
@@ -5140,13 +5242,22 @@
         },
         "type/boundary": {
           "name": "Ffin",
-          "terms": ["bowndari", "bowndry", "bowndri", "fin", "border", "bordor", "bordar"]
+          "terms": ["bowndari", "bowndry", "bowndri", "fin", "border", "bordor", "bordar"],
+          "relation": {
+            "role_labels": {
+              "inner": "Ymyl Mewnol",
+              "outer": "Ymyl Allanol"
+            }
+          }
         },
         "type/boundary/administrative": {
           "name": "Ffin Gweinyddol",
           "relation": {
             "role_labels": {
-              "label": "Label"
+              "admin_centre": "Prifddinas / Sedd",
+              "label": "Label",
+              "inner": "Ymyl Mewnol",
+              "outer": "Ymyl Allanol"
             }
           },
           "terms": ["bowndari", "bowndry", "bowndri", "fin", "border", "bordor", "bordar"]
@@ -5160,6 +5271,13 @@
         },
         "type/destination_sign": {
           "name": "Arwydd Gyrchfan",
+          "relation": {
+            "role_labels": {
+              "sign": "Arwydd Ffisegol",
+              "from": "O",
+              "to": "I"
+            }
+          },
           "terms": ["cyrchfan", "allanfa", "mynediad"]
         },
         "type/enforcement": {
@@ -5172,36 +5290,125 @@
         },
         "type/multipolygon": {
           "name": "Amlbolygon",
-          "terms": ["amlochron", "amlpolygon"]
+          "terms": ["amlochron", "amlpolygon"],
+          "relation": {
+            "role_labels": {
+              "inner": "Ymyl Mewnol",
+              "outer": "Ymyl Allanol"
+            }
+          }
         },
         "type/restriction": {
           "name": "Rhwystr",
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          },
           "terms": ["cyfyngfa", "ataliad", "ildio", "stop", "rhwystro", "rwystro"]
         },
+        "type/restriction/no_entry": {
+          "name": "Dim Mynedfa",
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          }
+        },
+        "type/restriction/no_exit": {
+          "name": "Dim Allanfa",
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          }
+        },
         "type/restriction/no_left_turn": {
-          "name": "Dim Troad i'r Chwith"
+          "name": "Dim Troad i'r Chwith",
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          }
         },
         "type/restriction/no_right_turn": {
-          "name": "Dim Troad i'r Dde"
+          "name": "Dim Troad i'r Dde",
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          }
         },
         "type/restriction/no_straight_on": {
-          "name": "Dim Syth Ymlaen"
+          "name": "Dim Syth Ymlaen",
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          }
         },
         "type/restriction/no_u_turn": {
-          "name": "Dim Tro Pedol"
+          "name": "Dim Tro Pedol",
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          }
         },
         "type/restriction/only_left_turn": {
-          "name": "Troi i’r Chwith yn Unig"
+          "name": "Troi i’r Chwith yn Unig",
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          }
         },
         "type/restriction/only_right_turn": {
-          "name": "Troi i’r Dde yn Unig"
+          "name": "Troi i’r Dde yn Unig",
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          }
         },
         "type/restriction/only_straight_on": {
-          "name": "Syth Ymlaen yn Unig"
+          "name": "Syth Ymlaen yn Unig",
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          }
         },
         "type/restriction/only_u_turn": {
           "name": "Tro Pedol yn Unig",
-          "terms": ["u-turn", "tro-u", "troi", "troad", "dim ond"]
+          "terms": ["u-turn", "tro-u", "troi", "troad", "dim ond"],
+          "relation": {
+            "role_labels": {
+              "from": "O",
+              "to": "I",
+              "via": "Drwy"
+            }
+          }
         },
         "type/route": {
           "name": "Ffordd",
@@ -5209,7 +5416,17 @@
         },
         "type/route/aerialway": {
           "name": "Ffordd Awyr",
-          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"]
+          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"],
+          "relation": {
+            "role_labels": {
+              "platform": "Platfform",
+              "platform_entry_only": "Platfform (Casglu yn Unig)",
+              "platform_exit_only": "Platfform (Gollwng yn Unig)",
+              "stop": "Arhosfan",
+              "stop_entry_only": "Arhosfan (Casglu yn Unig)",
+              "stop_exit_only": "Arhosfan (Gollwng yn Unig)"
+            }
+          }
         },
         "type/route/bicycle": {
           "name": "Ffordd Seiclo",
@@ -5217,6 +5434,16 @@
         },
         "type/route/bus": {
           "name": "Ffordd Fysiau",
+          "relation": {
+            "role_labels": {
+              "platform": "Platfform",
+              "platform_entry_only": "Platfform (Casglu yn Unig)",
+              "platform_exit_only": "Platfform (Gollwng yn Unig)",
+              "stop": "Arhosfan",
+              "stop_entry_only": "Arhosfan (Casglu yn Unig)",
+              "stop_exit_only": "Arhosfan (Gollwng yn Unig)"
+            }
+          },
           "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd", "bws", "bysiau"]
         },
         "type/route/climbing": {
@@ -5229,7 +5456,17 @@
         },
         "type/route/ferry": {
           "name": "Ffordd Fferi",
-          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"]
+          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"],
+          "relation": {
+            "role_labels": {
+              "platform": "Platfform",
+              "platform_entry_only": "Platfform (Casglu yn Unig)",
+              "platform_exit_only": "Platfform (Gollwng yn Unig)",
+              "stop": "Arhosfan",
+              "stop_entry_only": "Arhosfan (Casglu yn Unig)",
+              "stop_exit_only": "Arhosfan (Gollwng yn Unig)"
+            }
+          }
         },
         "type/route/foot": {
           "name": "Ffordd Gerdded",
@@ -5245,11 +5482,31 @@
         },
         "type/route/light_rail": {
           "name": "Ffordd Reilffordd Ysgafn",
-          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"]
+          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"],
+          "relation": {
+            "role_labels": {
+              "platform": "Platfform",
+              "platform_entry_only": "Platfform (Casglu yn Unig)",
+              "platform_exit_only": "Platfform (Gollwng yn Unig)",
+              "stop": "Arhosfan",
+              "stop_entry_only": "Arhosfan (Casglu yn Unig)",
+              "stop_exit_only": "Arhosfan (Gollwng yn Unig)"
+            }
+          }
         },
         "type/route/monorail": {
           "name": "Ffordd Drên-un-Gledren",
-          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd", "monoreil", "monorheil"]
+          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd", "monoreil", "monorheil"],
+          "relation": {
+            "role_labels": {
+              "platform": "Platfform",
+              "platform_entry_only": "Platfform (Casglu yn Unig)",
+              "platform_exit_only": "Platfform (Gollwng yn Unig)",
+              "stop": "Arhosfan",
+              "stop_entry_only": "Arhosfan (Casglu yn Unig)",
+              "stop_exit_only": "Arhosfan (Gollwng yn Unig)"
+            }
+          }
         },
         "type/route/mtb": {
           "name": "Ffordd Feicio Mynydd",
@@ -5272,19 +5529,59 @@
         },
         "type/route/subway": {
           "name": "Ffordd Dan Ddaear",
-          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"]
+          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"],
+          "relation": {
+            "role_labels": {
+              "platform": "Platfform",
+              "platform_entry_only": "Platfform (Casglu yn Unig)",
+              "platform_exit_only": "Platfform (Gollwng yn Unig)",
+              "stop": "Arhosfan",
+              "stop_entry_only": "Arhosfan (Casglu yn Unig)",
+              "stop_exit_only": "Arhosfan (Gollwng yn Unig)"
+            }
+          }
         },
         "type/route/train": {
           "name": "Ffordd Drên",
-          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"]
+          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"],
+          "relation": {
+            "role_labels": {
+              "platform": "Platfform",
+              "platform_entry_only": "Platfform (Casglu yn Unig)",
+              "platform_exit_only": "Platfform (Gollwng yn Unig)",
+              "stop": "Arhosfan",
+              "stop_entry_only": "Arhosfan (Casglu yn Unig)",
+              "stop_exit_only": "Arhosfan (Gollwng yn Unig)"
+            }
+          }
         },
         "type/route/tram": {
           "name": "Ffordd Dram",
-          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"]
+          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"],
+          "relation": {
+            "role_labels": {
+              "platform": "Platfform",
+              "platform_entry_only": "Platfform (Casglu yn Unig)",
+              "platform_exit_only": "Platfform (Gollwng yn Unig)",
+              "stop": "Arhosfan",
+              "stop_entry_only": "Arhosfan (Casglu yn Unig)",
+              "stop_exit_only": "Arhosfan (Gollwng yn Unig)"
+            }
+          }
         },
         "type/route/trolleybus": {
           "name": "Ffordd Fysiau Trydan",
-          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"]
+          "terms": ["ffordd", "lwybr", "llwybr", "rowt", "riwt", "trywydd", "trywedd"],
+          "relation": {
+            "role_labels": {
+              "platform": "Platfform",
+              "platform_entry_only": "Platfform (Casglu yn Unig)",
+              "platform_exit_only": "Platfform (Gollwng yn Unig)",
+              "stop": "Arhosfan",
+              "stop_entry_only": "Arhosfan (Casglu yn Unig)",
+              "stop_exit_only": "Arhosfan (Gollwng yn Unig)"
+            }
+          }
         },
         "type/route_master": {
           "name": "Meistr Llwybr",
@@ -5304,10 +5601,21 @@
         },
         "type/waterway": {
           "name": "Ffordd Ddŵr",
+          "relation": {
+            "role_labels": {
+              "main_stream": "Prif Ffrwd",
+              "mouth": "Aber",
+              "side_stream": "Is-ffrwd",
+              "spring": "Ffynnon"
+            }
+          },
           "terms": ["ffyrdd", "dwr", "dŵr", "afon", "nant"]
         },
         "waterway": {
           "name": "Nodwedd Ffyrdd Dŵr"
+        },
+        "waterway/access_point": {
+          "name": "Pwynt Mynediad Dyfrffordd"
         },
         "waterway/boatyard": {
           "name": "Cei Masnachol",
@@ -5415,6 +5723,10 @@
         "railway/station": {
           "name": "Gorsaf Drenau"
         },
+        "railway/stop": {
+          "name": "Lleoliad Safle Trên",
+          "terms": ["stop", "stopio", "atal", "trafnidiaeth", "cyhoeddus"]
+        },
         "office/travel_agent": {
           "name": "Asiantaeth Teithio",
           "terms": ["criws", "awyren", "hedfan", "hotel", "tocyn", "pecyn", "gwyliau"]
@@ -5454,6 +5766,9 @@
         },
         "highway/bus_stop": {
           "name": "Safle Bysiau"
+        },
+        "highway/raceway_unspecific": {
+          "name": "Trac Rasio Chwaraeon Modur"
         },
         "highway/traffic_sign": {
           "name": "Arwydd Draffig",

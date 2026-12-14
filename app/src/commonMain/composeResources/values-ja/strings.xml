@@ -160,7 +160,7 @@ OpenStreetMap を匿名で編集することはできません。あなたが行
     <string name="quest_sport_ice_hockey">アイスホッケー</string>
     <string name="quest_sport_netball">ネットボール</string>
     <string name="quest_sport_rugby">ラグビー</string>
-    <string name="quest_select_hint">選択:</string>
+    <string name="quest_select_hint">選択</string>
     <string name="quest_sport_manySports_confirmation_description">このピッチは、これらのスポーツのために特別に設計されていますか（マーキングや設備が存在するか）、あらゆる種類のゲーム用の一般的なピッチとして使用できますか？</string>
     <string name="quest_manySports_confirmation_specific">具体的にこれらは</string>
     <string name="quest_manySports_confirmation_generic">汎用</string>
@@ -365,7 +365,6 @@ OpenStreetMap を匿名で編集することはできません。あなたが行
     <string name="quest_generic_item_invalid_value">より具体的な値を選択してください。</string>
     <string name="quest_buildingType_answer_multiple_types">複数の用途で利用されている</string>
     <string name="quest_buildingType_answer_multiple_types_description">この建物の主な利用を選択してください。例えば1階に店舗があって2階以上がアパートになっているならその建物はアパートです。</string>
-    <string name="quest_buildingType_answer_construction_site">現在も建設中</string>
     <string name="quest_buildingType_residential">住居</string>
     <string name="quest_buildingType_residential_description">人が住んでいる建物</string>
     <string name="quest_buildingType_house">住宅</string>
@@ -589,7 +588,6 @@ OpenStreetMap を匿名で編集することはできません。あなたが行
     <string name="link_welcome_mat_description">OpenStreetMapの一般情報および組織としてOSMと連携する方法</string>
     <string name="link_mapillary_description">クラウドソースされたストリートレベルの写真を共有し、OSMへの投稿に使用することを明示的に許可するサービスとアプリ</string>
     <string name="link_openstreetcam_description">クラウドソースされたストリートレベルの写真を共有し、OSMへの投稿に使用することを明示的に許可するサービスとアプリ</string>
-    <string name="link_openrouteservice_wheelchair_description">車椅子利用者のためのターンバイターン方式のナビゲーション</string>
     <string name="link_nominatim_description">他の多くのサービスで使用されるOSMデータのジオコーダー</string>
     <string name="link_city_roads_description">Tシャツ、マグカップに印刷するために、都市のすべての道路をレンダリングします,...</string>
     <string name="link_myosmatic_description">いくつかの簡単な手順で印刷可能な都市マップを生成します。オプションでフォルダーを使用できます。</string>
@@ -597,7 +595,6 @@ OpenStreetMap を匿名で編集することはできません。あなたが行
     <string name="link_show_me_the_way_description">OSMの編集をリアルタイムで見る</string>
     <string name="link_osrm_description">最速のルーティングエンジン</string>
     <string name="link_openrouteservice_description">さまざまな車両や徒歩でのルーティングで、それぞれに好みがあります。等時線(開始点からX分で到達可能なエリア)を表示することもできます。</string>
-    <string name="link_osm_haiku_description">OSMデータを使って俳句(日本の詩の一種)を生成する</string>
     <string name="link_openinframap_description">電力、通信、ガス、石油インフラを示す地図</string>
     <string name="link_openorienteeringmap_description">オリエンテーリングスポーツ用の印刷可能な地図を作成する</string>
     <string name="link_openstreetbrowser_description">カテゴリ別に OpenStreetMap の地図機能を閲覧するための地図</string>
@@ -713,13 +710,10 @@ OpenStreetMap を匿名で編集することはできません。あなたが行
     <string name="pref_title_sync2">回答の自動アップロード</string>
     <string name="open_url">URLを開く</string>
     <string name="quest_buildingType_silo">サイロ</string>
-    <string name="quest_buildingType_historic">歴史的</string>
-    <string name="quest_buildingType_historic_description">歴史的価値のある建物で、未知のまたは不明瞭な目的のために建設されたもの</string>
     <string name="quest_buildingType_abandoned">放棄された建物</string>
     <string name="quest_buildingType_abandoned_description">役割や役目が不明な使用されていない建物</string>
     <string name="quest_buildingType_ruins">廃墟</string>
     <string name="quest_buildingType_ruins_description">遺棄された建物</string>
-    <string name="link_disaster_ninja_description">最近の自然災害を示す地図で、人道支援マッパーにとって興味深いものです。また、 は、場所がどの程度適切にマッピングされ、最新のものであるかを分析するための多くの興味深い統計を示しています。</string>
     <string name="quest_lanes_title">この道路は何車線ありますか？</string>
     <string name="quest_lanes_answer_noLanes">車線分けなし</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">双方向の左折車線があります</string>

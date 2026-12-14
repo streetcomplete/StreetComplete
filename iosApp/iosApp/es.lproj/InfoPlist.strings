@@ -1,1 +1,2 @@
+"NSCameraUsageDescription" = "Se necesita permisos de cámara para adjuntar fotos a las notas del mapa.";
 "NSLocationWhenInUseUsageDescription" = "Es necesario que el programa acceda a tu ubicación para mostrarla en el mapa y ver tareas cercanas.";

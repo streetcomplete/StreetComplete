@@ -4425,7 +4425,7 @@
         },
         "shop/houseware": {
           "name": "Mastrum-aparata vendejo",
-          "terms": ["mastrumado", "mastrumaparatoj", "mastrumaj aparatoj", "potoj", "manĝ    iloj", "kuirejo"]
+          "terms": ["mastrumado", "mastrumaparatoj", "mastrumaj aparatoj", "potoj", "manĝiloj", "kuirejo"]
         },
         "shop/hunting": {
           "name": "Ĉasil-vendejo",
@@ -5208,6 +5208,10 @@
         "railway/station": {
           "name": "Stacio fervoja",
           "terms": ["stacidomo fervoja"]
+        },
+        "railway/stop": {
+          "name": "Haltejo fervoja (haltloko - trako)",
+          "terms": ["haltejo", "fervojo", "trajno"]
         },
         "office/travel_agent": {
           "name": "Vojaĝa oficejo",

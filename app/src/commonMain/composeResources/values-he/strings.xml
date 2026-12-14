@@ -361,7 +361,6 @@
     <string name="quest_generic_item_invalid_value">נא לבחור ערך ספציפי יותר.</string>
     <string name="quest_buildingType_answer_multiple_types">יש לו שימושים מרובים</string>
     <string name="quest_buildingType_answer_multiple_types_description">יש פשוט לבחור את השימוש העיקרי של מבנה זה. לדוגמה, אם יש חנות בקומת הקרקע עם דירות מעליה, זה עדיין בעיקר בניין דירות.</string>
-    <string name="quest_buildingType_answer_construction_site">הוא עדיין בבנייה</string>
     <string name="quest_buildingType_residential">מגורים</string>
     <string name="quest_buildingType_residential_description">מבנה בו מתגוררים אנשים</string>
     <string name="quest_buildingType_house">בית</string>
@@ -585,7 +584,6 @@
     <string name="link_welcome_mat_description">מידע כללי לגבי OpenStreetMap  וכיצד לעבוד עם OSM כארגון</string>
     <string name="link_mapillary_description">שירות ויישום לשיתוף תמונות רחוב ממקורות המון, עם הרשאות מפורשות להשתמש בהן לתרומה ל-OSM</string>
     <string name="link_openstreetcam_description">שירות ויישום לשיתוף תמונות רחוב ממקורות המון, עם הרשאות מפורשות להשתמש בהן לתרומה ל-OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">ניווט פנייה אחר פנייה למשתמשי כסאות גלגלים</string>
     <string name="link_nominatim_description">הגיאוקודר לנתוני OSM, המשמש שירותים רבים אחרים</string>
     <string name="link_city_roads_description">הצגת כל הרחובות בעיר, להדפסה על חולצות, ספלים ועוד…</string>
     <string name="link_myosmatic_description">יצירת מפות ערים להדפסה במספר צעדים פשוטים, עם אפשרות להוספת מדריך רחובות</string>
@@ -593,7 +591,6 @@
     <string name="link_show_me_the_way_description">צפייה בעריכות OSM מתרחשות בזמן אמת</string>
     <string name="link_osrm_description">מנוע הניווט המהיר ביותר בסביבה</string>
     <string name="link_openrouteservice_description">ניווט למגוון כלי רכב וברגל, עם העדפות לכל אחד. ניתן גם להציג איזוקרונים (אזורים שניתן להגיע אליהם תוך X דקות מנקודת התחלה מסוימת)</string>
-    <string name="link_osm_haiku_description">שימוש במידע OSM ליצירת הייקו (צורת שירה יפנית)</string>
     <string name="link_openinframap_description">מפה המציגה תשתיות חשמל, טלפוניה, גז ושמן</string>
     <string name="link_openorienteeringmap_description">יצירת מפות שניתנות להדפסה לטובת ספורט ההתמצאות</string>
     <string name="link_openstreetbrowser_description">מפה לגלישה במאפיינים של מפות OpenStreetMap  לפי קטגוריה</string>
@@ -701,13 +698,10 @@
     <string name="pref_title_sync2">העלה תשובות אוטומטית</string>
     <string name="open_url">פתח/י URL</string>
     <string name="quest_buildingType_silo">סילו (ממגורה)</string>
-    <string name="quest_buildingType_historic">היסטורי</string>
-    <string name="quest_buildingType_historic_description">בניין בעל ערך היסטורי, נבנה לצורך לא ידוע או לא ברור</string>
     <string name="quest_buildingType_abandoned">נטוש</string>
     <string name="quest_buildingType_abandoned_description">מבנה שאינו בשימוש אשר ייעודו או שימושו המקורי אינו ידוע</string>
     <string name="quest_buildingType_ruins">הריסות</string>
     <string name="quest_buildingType_ruins_description">מבנה עזוב, הרוס ובלתי ניתן לזיהוי</string>
-    <string name="link_disaster_ninja_description">מפה שמציגה אסונות טבע שאירעו לאחרונה, שמעניינים ממפים הומניטריים. בנוסף, מציגה מידע סטטיסטי רב לניתוח עד כמה מקומות הם ממופים ומעודכנים.</string>
     <string name="quest_lanes_title">כמה נתיבים למכוניות יש בכביש זה?</string>
     <string name="quest_lanes_answer_noLanes">אין נתיבים מסומנים</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">יש נתיב פניה שמאלה דו-סטרי</string>

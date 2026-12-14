@@ -158,7 +158,7 @@ Syöttämäsi tieto lisätään suoraan OpenStreetMapiin omalla nimelläsi, ilma
     <string name="quest_sport_ice_hockey">Jääkiekko</string>
     <string name="quest_sport_netball">Verkkopallo</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Valitse:</string>
+    <string name="quest_select_hint">Valitse</string>
     <string name="quest_sport_manySports_confirmation_description">Onko tämä kenttä suunniteltu juuri tälle lajille (merkinnät ja välineet näkyvillä) vai yleiskentäksi monille lajeille?</string>
     <string name="quest_manySports_confirmation_specific">Tarkalleen nämä</string>
     <string name="quest_manySports_confirmation_generic">Yleiskäyttöön</string>
@@ -363,7 +363,6 @@ Osittain tarkoittaa, että WC:hen pääsee pöyrätuolilla, mutta tarjolla ei v�
     <string name="quest_generic_item_invalid_value">Valitse tarkempi arvo.</string>
     <string name="quest_buildingType_answer_multiple_types">Sillä on monia tarkoituksia</string>
     <string name="quest_buildingType_answer_multiple_types_description">Valitse rakennuksen päätarkoitus. Esimerkiksi jos alakerrassa on kauppa ja sen yläpuolella asumiseen tarkoitettuja huoneistoja, se on silti pääasiassa asuinrakennus.</string>
-    <string name="quest_buildingType_answer_construction_site">Se on vielä rakenteilla</string>
     <string name="quest_buildingType_residential">Asuinrakennus</string>
     <string name="quest_buildingType_residential_description">rakennus, jossa asutaan</string>
     <string name="quest_buildingType_house">Talo</string>
@@ -588,7 +587,6 @@ Viimeiseksi, muista turvallisuus: huomioi ympäristösi äläkä mene yksityisal
     <string name="link_welcome_mat_description">Yleistä tietoa OpenStreetMapsista ja ohjeita miten toimia OSM:n kanssa organisaationa</string>
     <string name="link_mapillary_description">Palvelu ja sovellus joukkoistettujen kuvien jakamiseen katutasolta luvan kanssa käyttää niitä OSM julkaisemiseen</string>
     <string name="link_openstreetcam_description">Katutasokuvien jakamisen palvelu ja sovellus OSM-kartoituksen käyttöön (kuvien jakamisella annetaan kuvien käyttöoikeus)</string>
-    <string name="link_openrouteservice_wheelchair_description">Pyörätuolikäyttäjille suunnattu navigaattori</string>
     <string name="link_nominatim_description">Geokooderi useille muille palveluille OSM-datan käytöön</string>
     <string name="link_city_roads_description">Mahdollistaa kaupungin teiden tulostamisen T-paitoihin, tauluihin,…</string>
     <string name="link_myosmatic_description">Muodostaa tulostettavan kaupunkikartan helpolla tavalla, optiona katuosoiteet</string>
@@ -596,7 +594,6 @@ Viimeiseksi, muista turvallisuus: huomioi ympäristösi äläkä mene yksityisal
     <string name="link_show_me_the_way_description">Katso OSM-editointeja reaaliajassa</string>
     <string name="link_osrm_description">Nopein reitityspalvelu</string>
     <string name="link_openrouteservice_description">Reititys ajoneuvoille ja jalankulkijoille reititysasetuksineen. Saat näkyviin myös tietyssä ajassa saavutettavissa olevan alueen lähtöpisteestä.</string>
-    <string name="link_osm_haiku_description">Käyttää OSM-dataa haikurunon luomiseen (japanilainen runotyyli)</string>
     <string name="link_openinframap_description">Sähkö-, tele-, kaasu- ja öljyinfrastruktuuriin liittyvä kartta</string>
     <string name="link_openorienteeringmap_description">Luo tulostettavia karttoja suunnistusta varten</string>
     <string name="link_openstreetbrowser_description">OpenStreetMap-kartan selailuun ominaisuusluokittain</string>
@@ -713,13 +710,10 @@ taso</string>
     <string name="pref_title_sync2">Lähetä vastaukset automaattisesti</string>
     <string name="open_url">Avaa URL</string>
     <string name="quest_buildingType_silo">Siilo</string>
-    <string name="quest_buildingType_historic">Historiallinen</string>
-    <string name="quest_buildingType_historic_description">historiallisesti arvokas rakennus, tarkoitus tuntematon tai epäselvä</string>
     <string name="quest_buildingType_abandoned">Hylätty</string>
     <string name="quest_buildingType_abandoned_description">käyttämätön rakennus, jonka alkuperäinen käyttötarkoitus on tuntematon</string>
     <string name="quest_buildingType_ruins">Raunio</string>
     <string name="quest_buildingType_ruins_description">hylätty, pilalla oleva ja tunnistamaton rakennus</string>
-    <string name="link_disaster_ninja_description">Viimeaikaiset luonnonkatastrofit näyttävä kartta humanitaarisille kartoittajille. Näyttää myös monia mielenkiintoisia tilastoja analysoidakseen kuinka hyvin kartoitettuja ja ajantasaisia kartat ovat.</string>
     <string name="quest_lanes_title">Montako autokaistaa on tällä tiellä?</string>
     <string name="quest_lanes_answer_noLanes">Ei merkittyjä kaistoja</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Siinä on kaksisuuntainen kaista vasemmalle</string>
@@ -1501,4 +1495,9 @@ Esimerkiksi 1,3 tai 2b,4,6.</string>
     <string name="quest_charging_station_other_socket">Muu pistoke…</string>
     <string name="quest_charging_station_add_socket">Lisää pistoke</string>
     <string name="quest_parking_charge_answer_no_fee">Ei maksua lainkaan</string>
+    <string name="quest_leave_new_note_disable_quest">Poista kaikki käytöstä</string>
+    <string name="zoom_buttons_show_default">Suurilla näytöillä</string>
+    <string name="zoom_buttons_show_always">Aina</string>
+    <string name="zoom_buttons_show_never">Ei koskaan</string>
+    <string name="quest_cycleway_direction_title">Ilmaiseeko liikennemerkki pyöräilyn molempiin suuntiin? Jos ei, kumpaan suuntaan pyöräilijät kulkevat?</string>
 </resources>

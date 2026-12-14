@@ -1,5 +1,5 @@
 # Do not edit. Data is from res/country/metadata and https://github.com/streetcomplete/countrymetadata
 additionalStreetsignLanguages: [scn]
-atmOperators: [Poste Italiane, Euronet, Banca Agricola Popolare di Sicilia, Unicredit, UniCredit Bank, Crédit Agricole, Monte dei Paschi di Siena, Intesa Sanpaolo, Euronet Worldwide, Postamat, UniCredit, CryptoLocalATM, Banca di Credito Cooperativo G. Toniolo di S. Cataldo, Credem, Banco di Sicilia, Banca di Credito Cooperativo di Pachino, BPER Banca, BNL]
-chargingStationOperators: [Enel X Way, Enel X, Be Charge, Plenitude, Enel, EuroSpin, Poste Italiane, Ewiva, Duferco, Eurospin, Scame, enel, Lidl, Duferco Energia, Tesla, Sagelio srl, Parco Corolla, Ionity, Eniwa, Eni, Circontrol]
+atmOperators: [Poste Italiane, Euronet, Banca Agricola Popolare di Sicilia, Unicredit, Monte dei Paschi di Siena, Crédit Agricole, UniCredit Bank, Intesa Sanpaolo, Euronet Worldwide, UniCredit, Postamat, CryptoLocalATM, Credem, Banco di Sicilia, Banca di Credito Cooperativo di Pachino, Banca di Credito Cooperativo Giuseppe Toniolo e San Michele di San Cataldo, Banca di Credito Cooperativo G. Toniolo di S. Cataldo, BPER Banca, BNL]
+chargingStationOperators: [Enel X Way, Enel X, Be Charge, Plenitude, Enel, EuroSpin, Poste Italiane, Ewiva, Duferco, Eurospin, Scame, Lidl, Duferco Energia, enel, Tesla, Sagelio srl, Parco Corolla, Ionity, Eniwa, Eni, Circontrol]
 parcelLockerBrand: [InPost, Amazon Hub, Amazon Locker]

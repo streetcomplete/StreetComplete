@@ -147,8 +147,10 @@
 
     <string name="quest_leave_new_note_title">Leave a note instead?</string>
     <string name="quest_leave_new_note_description">You can leave a public note for other mappers to resolve at this location, or hide this quest for yourself only</string>
+    <string name="quest_leave_new_note_description_disable">Alternatively, you can disable all quests of this type. This can be changed again in the settings.</string>
     <string name="quest_leave_new_note_yes">Leave note</string>
     <string name="quest_leave_new_note_no">Hide</string>
+    <string name="quest_leave_new_note_disable_quest">Disable all</string>
     <string name="quest_leave_new_note_as_answer">In this case, you need to leave a note in which you explain the situation.</string>
 
 
@@ -185,6 +187,7 @@
 
     <string name="quest_source_dialog_title">Are you sure you checked this on-site?</string>
     <string name="quest_source_dialog_note">Only information that was verified in-person should be entered.</string>
+    <string name="quest_disable_confirmation_title">Are you sure you want to disable all quests of this type?</string>
     <string name="dialog_session_dont_show_again">Don’t show again for this session</string>
 
     <string name="dialog_dont_notify_again2">Unsubscribe</string>
@@ -472,13 +475,11 @@
     <string name="link_calendar_description">Are OpenStreetMap events or community meetings near you? (If not, you could add your own!)</string>
     <string name="link_learnosm_description">New to OpenStreetMap? This is a beginner’s guide</string>
     <string name="link_neis_one_description">A huge collection of statistics for OpenStreetMap contributors, like where and how you contributed, who else is around you plus leaderboards</string>
-    <string name="link_disaster_ninja_description">Map that shows recent natural disasters, interesting for humanitarian mappers. Also, shows many interesting statistics to analyze how well-mapped and up-to-date places are.</string>
     <string name="link_welcome_mat_description">General information about OpenStreetMap and how to work with OSM as an organization</string>
     <string name="link_mapillary_description">A service and app for sharing crowdsourced street-level photos, with explicit permission to use them for contributing to OSM</string>
     <string name="link_ohsomehex_description">Explore OSM data across scales from the “big picture” up to individual objects over space and time</string>
     <string name="link_openstreetcam_description">A service and app for sharing crowdsourced street-level photos, with explicit permission to use them for contributing to OSM</string>
     <string name="link_panoramax_description">A free and open source software and nonprofit service for sharing crowdsourced street-level photos</string>
-    <string name="link_openrouteservice_wheelchair_description">Turn-by-turn navigation for wheelchair users</string>
     <string name="link_nominatim_description">The geocoder for OSM data, used by many other services</string>
     <string name="link_photon_description">A standalone extension to Nominatim, featuring fuzzy search and search-as-you-type</string>
     <string name="link_city_roads_description">Render all roads of a city, for printing on T-Shirts, mugs,…</string>
@@ -489,7 +490,6 @@
     <string name="link_graphhopper_description">A flexible routing engine</string>
     <string name="link_valhalla_description">Routing engine with a very small memory footprint, multi-modal routing, isochrones and more.</string>
     <string name="link_openrouteservice_description">Routing for a variety of vehicles and on foot, each with preferences. Can also show isochrones (reachable area in X minutes from a starting point).</string>
-    <string name="link_osm_haiku_description">Using OSM data to generate a haiku (a form of Japanese poetry)</string>
     <string name="link_opencampingmap_description">A map of campsites</string>
     <string name="link_prettymapp_description">Create pretty multi-colored map posters of neighborhoods</string>
     <string name="link_opengeofiction_description">Tired of mapping reality? Collaboratively create fictional maps!</string>
@@ -563,6 +563,9 @@
     <string name="pref_title_keep_screen_on">Keep screen on</string>
 
     <string name="pref_title_zoom_buttons">Show map zoom buttons</string>
+    <string name="zoom_buttons_show_default">On large screens</string>
+    <string name="zoom_buttons_show_always">Always</string>
+    <string name="zoom_buttons_show_never">Never</string>
 
     <string name="pref_title_sync2">Upload answers automatically</string>
     <string name="autosync_on">On</string>
@@ -895,7 +898,6 @@
     <string name="quest_generic_item_invalid_value">Please select a more specific value.</string>
     <string name="quest_buildingType_answer_multiple_types">It has multiple purposes</string>
     <string name="quest_buildingType_answer_multiple_types_description">Simply select the main purpose of this building. E.g. if there is a shop on the ground floor with apartments above it, it is still mainly an apartment building.</string>
-    <string name="quest_buildingType_answer_construction_site">It is still being constructed</string>
     <string name="quest_buildingType_residential">Residential</string>
     <string name="quest_buildingType_residential_description">building where people live</string>
     <string name="quest_buildingType_house">House</string>
@@ -964,6 +966,8 @@
     <string name="quest_buildingType_greenhouse">Greenhouse</string>
     <string name="quest_buildingType_other">Other</string>
     <string name="quest_buildingType_other_description">a specific building that is not selectable in this app</string>
+    <string name="quest_buildingType_status">Status</string>
+    <string name="quest_buildingType_status_description">the building is currently not used</string>
     <string name="quest_buildingType_shed">Shed</string>
     <string name="quest_buildingType_boathouse">Boathouse</string>
     <string name="quest_buildingType_container">Container</string>
@@ -983,10 +987,10 @@
     <string name="quest_buildingType_tower">Tower</string>
     <string name="quest_buildingType_tower_description">any kind of tower</string>
     <string name="quest_buildingType_bunker">Bunker</string>
-    <string name="quest_buildingType_historic">Historic</string>
-    <string name="quest_buildingType_historic_description">building of historic value, constructed for an unknown or unclear purpose</string>
+    <string name="quest_buildingType_disused">Disused</string>
+    <string name="quest_buildingType_disused_description">vacant building</string>
     <string name="quest_buildingType_abandoned">Abandoned</string>
-    <string name="quest_buildingType_abandoned_description">unused building whose original function or purpose is unknown</string>
+    <string name="quest_buildingType_abandoned_description">vacant building in serious disrepair</string>
     <string name="quest_buildingType_ruins">Ruins</string>
     <string name="quest_buildingType_ruins_description">derelict, ruined and unidentifiable building</string>
     <string name="quest_buildingType_fire_station">Fire station building</string>
@@ -1019,7 +1023,7 @@
     <string name="quest_camera_type_fixed">Fixed</string>
     <string name="quest_camera_type_panning">Panning</string>
 
-    <string name="quest_camp_drinking_water_title">Is drinking water freely available for guests here?</string>
+    <string name="quest_camp_drinking_water_title">Is drinking water accessible to guests here?</string>
     <string name="quest_camp_shower_title">Are there showers here?</string>
     <string name="quest_camp_power_supply_title">Are there any power outlets available for guests?</string>
     <string name="quest_camp_power_supply_hint">This could be outlets directly at the camp pitches, outlets in a service building accessible by guests, a dedicated charging station for phones, laptops, etc.</string>
@@ -1081,6 +1085,7 @@
     <string name="quest_crossing_hint">An informal trail crossing a road:</string>
 
     <string name="quest_cycleway_title2">Is there a bicycle lane or path here? What type?</string>
+    <string name="quest_cycleway_direction_title">Does a sign indicate two-way cycling here? If not, which direction do cyclists go?</string>
     <string name="quest_cycleway_value_track">protected bicycle lane or bicycle path</string>
     <string name="quest_cycleway_value_lane">bicycle lane</string>
     <string name="quest_cycleway_value_none">none</string>
@@ -1105,6 +1110,8 @@
     <string name="quest_cyclewayPartSurface_title">What’s the surface of the bicycle path here?</string>
 
     <string name="quest_cycleway_width_title">How wide is the bicycle path here?</string>
+
+    <string name="default_disabled_msg_sign_at_next_intersection">This quest type is disabled by default because the user potentially needs to walk to the next intersection to see that sign, and that may be a little far.</string>
 
     <string name="quest_dietType_glutenfree_name_title">Are gluten-free products offered here?</string>
     <string name="quest_dietType_explanation_glutenfree">Preparing gluten-free products requires knowledge, as common spices and sauces may contain gluten. Gluten-free food would be explicitly labeled as such.</string>
@@ -1232,6 +1239,7 @@
 
     <string name="quest_level_title2">On which level number is this place located?</string>
     <string name="quest_level_thing_title">On which level number is this thing located?</string>
+    <string name="quest_level_hint">Places on the same level are highlighted, compare them to your surroundings to find the correct level. Flick through a few levels and you’ll get it.</string>
 
     <string name="quest_lit_title">Is it lit here?</string>
 
@@ -1418,9 +1426,11 @@
     <string name="quest_fee_answer_yes_but">Yes,…</string>
     <string name="quest_fee_answer_no_but_maxstay">No, but there is a max duration…</string>
     <string name="quest_fee_add_times">Add times</string>
+    <string name="unit_months">months</string>
     <string name="unit_days">days</string>
     <string name="unit_hours">hours</string>
     <string name="unit_minutes">minutes</string>
+    <string name="unit_month">month</string>
     <string name="unit_day">day</string>
     <string name="unit_hour">hour</string>
     <string name="unit_minute">minute</string>
@@ -1716,13 +1726,14 @@
     <string name="quest_surface_value_woodchips">Woodchips</string>
     <string name="quest_surface_value_concrete_lanes">Concrete lanes</string>
     <string name="quest_surface_value_metal">Metal</string>
+    <string name="quest_surface_value_metal_grid">Metal grid</string>
     <string name="quest_surface_value_unhewn_cobblestone">Unhewn cobblestone</string>
     <string name="quest_surface_value_clay">Clay</string>
     <string name="quest_surface_value_artificial_turf">Artificial turf</string>
     <string name="quest_surface_value_rubber">Rubber granules</string>
     <string name="quest_surface_value_acrylic">Synthetic resin</string>
 
-    <string name="quest_tactilePaving_title_crosswalk">Does this crosswalk have tactile paving on both ends?</string>
+    <string name="quest_tactilePaving_title_crosswalk">Is there tactile paving at the kerbs on both ends of this crosswalk?</string>
     <string name="quest_tactilePaving_incorrect">Only on one side</string>
     <string name="quest_tactilePaving_title_steps">Is there tactile paving at the top and bottom of these steps?</string>
     <string name="quest_tactilePaving_steps_top">Only at the top</string>
@@ -1831,6 +1842,9 @@
     <string name="overlay_addresses_no_entrance">It’s not an entrance…</string>
 
     <string name="overlay_buildings">Buildings</string>
+    <string name="overlay_buildings_different_current_use2">Current use differs from original use</string>
+    <string name="overlay_buildings_original_use">Constructed as…</string>
+    <string name="overlay_buildings_current_use">Now…</string>
 
     <string name="overlay_places">Places</string>
     <string name="name_label">Name:</string>

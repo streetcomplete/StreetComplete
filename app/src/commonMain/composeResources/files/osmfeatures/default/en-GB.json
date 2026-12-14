@@ -501,7 +501,7 @@
         },
         "amenity/fast_food/fish_and_chips": {
           "name": "Fish & Chips Fast Food",
-          "terms": ["breakfast", "cafe", "café", "dine", "dining", "dinner", "drive-in", "eat", "french fries", "grill", "lunch", "table"]
+          "terms": ["breakfast", "cafe", "café", "dine", "dining", "dinner", "drive-in", "eat", "fish and chips", "french fries", "grill", "lunch", "table"]
         },
         "amenity/fast_food/hot_dog": {
           "name": "Hot Dog Fast Food",
@@ -2280,7 +2280,7 @@
         },
         "highway/cycleway": {
           "name": "Cycle Path",
-          "terms": ["bicycle path", "bike path", "cycling path"]
+          "terms": ["bicycle path", "bike path", "bikeway", "cycling path"]
         },
         "highway/cycleway/bicycle_foot": {
           "name": "Cycle & Foot Path",
@@ -5439,7 +5439,7 @@
         },
         "shop/shoes": {
           "name": "Shoe Shop",
-          "terms": ["boots", "cleats", "clogs", "footwear", "heels", "loafers", "oxfords", "sandals", "slippers", "sneakers", "shoe store"]
+          "terms": ["boots", "cleats", "clogs", "footwear", "heels", "loafers", "oxfords", "sandals", "shoes", "slippers", "sneakers", "shoe store"]
         },
         "shop/spices": {
           "name": "Spice Shop",
@@ -6056,6 +6056,10 @@
         "railway/station": {
           "name": "Railway Station",
           "terms": ["public transit", "public transportation", "rail", "station", "terminal", "track", "train", "transit", "transportation", "train station"]
+        },
+        "railway/stop": {
+          "name": "Train Stopping Location",
+          "terms": ["public transit", "public transportation", "rail", "track", "train", "transit", "transportation"]
         },
         "office/travel_agent": {
           "name": "Travel Agency",

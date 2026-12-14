@@ -1,6 +1,6 @@
 # Do not edit. Data is from res/country/metadata and https://github.com/streetcomplete/countrymetadata
-atmOperators: [Ibercaja, Banco Sabadell, ING, Caja Rural, Banco Santander, Shitcoins.club, Euronet, BBVA]
-chargingStationOperators: [Endesa, Zunder, Repsol, Tesla, Endesa X, Wenea, Mercadona, Iberdrola, Cargacoches, Acciona, PlaceToPlug, Monasterio de Boltaña, Ionity, Feníe Energía, Acciona Energía, Ayuntamiento de Jaca, Ayuntamiento de Huesca]
-clothesContainerOperators: [aRopa2, Cáritas, Caritas]
+atmOperators: [Ibercaja, Banco Sabadell, ING, Banco Santander, Shitcoins.club, Euronet, Caja Rural de Aragón, Caja Rural, BBVA]
+chargingStationOperators: [Endesa, Zunder, Repsol, Tesla, Iberdrola, Endesa X, Wenea, Mercadona, Cargacoches, PlaceToPlug, Monasterio de Boltaña, Ionity, Feníe Energía, Acciona Energía, Acciona, Galp, Ayuntamiento de Jaca, Ayuntamiento de Huesca]
+clothesContainerOperators: [aRopa2, Cáritas, Caritas, A Todo Trapo Zaragoza]
 officialLanguages: [es, an, ca]
 parcelLockerBrand: [Amazon Hub, InPost, Amazon Locker]

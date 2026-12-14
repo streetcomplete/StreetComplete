@@ -158,7 +158,7 @@ La informo, kiun vi donas estas direkte aldonata al OpenStreetMap nome de vi, se
     <string name="quest_sport_ice_hockey">Glacihokeo</string>
     <string name="quest_sport_netball">Netbalo</string>
     <string name="quest_sport_rugby">Rugbeo</string>
-    <string name="quest_select_hint">Elektu el:</string>
+    <string name="quest_select_hint">Elektu el</string>
     <string name="quest_sport_manySports_confirmation_description">Ĉu ĉi tiu sportejo estas desegnita por ekzakte ĉi tiuj sportoj specife (estas markoj kaj ekipaĵo) aŭ kiel ĝenerala sportejo por ĉia ludoj? </string>
     <string name="quest_manySports_confirmation_specific">Specife tiuj</string>
     <string name="quest_manySports_confirmation_generic">Ĝenerala celo</string>
@@ -363,7 +363,6 @@ Parte signifas, ke rulseĝo povas eniri kaj uzi la ripozejon, sed neniu manplato
     <string name="quest_generic_item_invalid_value">Bonvolu elekti pli specifan valoron.</string>
     <string name="quest_buildingType_answer_multiple_types">Ĝi estas plurcela</string>
     <string name="quest_buildingType_answer_multiple_types_description">Simple elektu la ĉefan celon de ĉi tiu konstruaĵo. Ekz. se estas butiko sur la teretaĝo kun apartamentoj super ĝi, ĝi ankoraŭ estas ĉefe apartamenta konstruaĵo.</string>
-    <string name="quest_buildingType_answer_construction_site">Ĝi daŭre estas konstruata</string>
     <string name="quest_buildingType_residential">Loĝeja</string>
     <string name="quest_buildingType_residential_description">konstruaĵo, kie homoj loĝas</string>
     <string name="quest_buildingType_house">Domo</string>
@@ -587,14 +586,12 @@ Fine, memoru resti sekura: Estu konscia pri via ĉirkaŭaĵo kaj ne eniru privat
     <string name="link_welcome_mat_description">Ĝeneralaj informoj pri OpenStreetMap kaj kiel labori kun OSM kiel organizo</string>
     <string name="link_mapillary_description">Servo kaj aplikaĵo por kunhavigi amasfontajn stratnivelajn fotojn, kun eksplicita permeso uzi ilin por kontribui al OSM</string>
     <string name="link_openstreetcam_description">Servo kaj aplikaĵo por kunhavigi amasfontajn stratnivelajn fotojn, kun eksplicita permeso uzi ilin por kontribui al OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Turno-post-turno navigacio por rulseĝuzantoj</string>
     <string name="link_nominatim_description">La geokodilo por OSM-datumoj, uzata de multaj aliaj servoj</string>
     <string name="link_city_roads_description">Bildigi ĉiujn vojojn de urbo por presado sur T-ĉemizoj, tasoj, …</string>
     <string name="link_myosmatic_description">Generu preseblajn urbomapojn en kelkaj facilaj paŝoj, laŭvole kun stratadresaro</string>
     <string name="link_brouter_description">Supozeble la plej bona enkursigilo por biciklistoj</string>
     <string name="link_show_me_the_way_description">Rigardu OSM-redaktojn okazi en reala tempo</string>
     <string name="link_osrm_description">La plej rapida enkursigilo</string>
-    <string name="link_osm_haiku_description">Uzante OSM-datenojn por generi hajkon (formo de japana poezio)</string>
     <string name="link_openinframap_description">Mapo montranta elektran, teleentreprenan, gasan, kaj naftan infrastrukturon</string>
     <string name="link_openorienteeringmap_description">Kreu printeblajn mapojn por la orientiĝa sporto</string>
     <string name="link_openstreetbrowser_description">Mapo por foliumi OpenStreetMap-maptrajtojn laŭ kategorioj</string>
@@ -706,8 +703,6 @@ aktiva</string>
     <string name="pref_title_sync2">Alŝutu respondojn aŭtomate</string>
     <string name="open_url">Malfermi URL</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Historia</string>
-    <string name="quest_buildingType_historic_description">konstruaĵo de historia valoro, konstruita por nekonata aŭ neklara celo</string>
     <string name="quest_buildingType_abandoned">Forlasita</string>
     <string name="quest_buildingType_abandoned_description">neuzata konstruaĵo kies origina funkcio aŭ celo estas nekonataj</string>
     <string name="quest_buildingType_ruins">Ruinoj</string>

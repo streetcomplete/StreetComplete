@@ -158,7 +158,7 @@
     <string name="quest_sport_ice_hockey">Χόκεϊ επί πάγου</string>
     <string name="quest_sport_netball">Δικτυοσφαίρα</string>
     <string name="quest_sport_rugby">Ράγκμπι</string>
-    <string name="quest_select_hint">Επιλογή:</string>
+    <string name="quest_select_hint">Επιλέξτε</string>
     <string name="quest_sport_manySports_confirmation_description">Είναι αυτό το γήπεδο σχεδιασμένο ακριβώς για αυτά τα συγκεκριμένα αθλήματα (το μοτίβο και ο εξοπλισμός εμφανίζονται) ή γήπεδο γενικής χρήσης για όλα τα είδη αθλημάτων;</string>
     <string name="quest_manySports_confirmation_specific">Συγκεκριμένα για αυτά</string>
     <string name="quest_manySports_confirmation_generic">Γενικού σκοπού</string>
@@ -269,8 +269,8 @@
     <string name="quest_powerPolesMaterial_concrete">Τσιμέντο</string>
     <string name="quest_maxspeed_answer_advisory_speed_limit">Απλά ένα συμβουλευτικό όριο ταχύτητας…</string>
     <string name="quest_address_house_name_label">Όνομα οικίας:</string>
-    <string name="quest_buildingLevels_roofLevelsLabel2">επίπεδα στην οροφή</string>
-    <string name="quest_buildingLevels_levelsLabel2">κανονικά επίπεδα (χωρίς να υπολογίζουμε την οροφή)</string>
+    <string name="quest_buildingLevels_roofLevelsLabel2">όροφοι στην οροφή (σοφίτα)</string>
+    <string name="quest_buildingLevels_levelsLabel2">κανονικοί όροφοι (χωρίς την οροφή/σοφίτα)</string>
     <string name="quest_buildingLevels_answer_multipleLevels">διαφέρει ανά τμήμα κτιρίου</string>
     <string name="quest_buildingLevels_answer_description">Σε αυτή την περίπτωση, απλώς εισάγετε τις τιμές του υψηλότερου μέρους του κτιρίου.</string>
     <string name="about_category_feedback">Σχόλια</string>
@@ -363,7 +363,6 @@
     <string name="quest_generic_item_invalid_value">Επιλέξτε μια πιο συγκεκριμένη τιμή.</string>
     <string name="quest_buildingType_answer_multiple_types">Έχει πολλαπλούς σκοπούς</string>
     <string name="quest_buildingType_answer_multiple_types_description">Απλά επιλέξτε τον κύριο σκοπό αυτού του κτιρίου. Π.χ. αν υπάρχει ένα κατάστημα στο ισόγειο με διαμερίσματα πάνω από αυτό, εξακολουθεί να είναι κυρίως ένα κτίριο διαμερισμάτων.</string>
-    <string name="quest_buildingType_answer_construction_site">Είναι ακόμα υπό κατασκευή</string>
     <string name="quest_buildingType_residential">Αστικό</string>
     <string name="quest_buildingType_residential_description">κτίριο όπου ζουν άνθρωποι</string>
     <string name="quest_buildingType_house">Οικία</string>
@@ -376,14 +375,14 @@
     <string name="quest_buildingType_hotel">Κτίριο ξενοδοχείου</string>
     <string name="quest_buildingType_dormitory">Κοιτώνας</string>
     <string name="quest_buildingType_houseboat">Πλωτό σπίτι</string>
-    <string name="quest_buildingType_bungalow">μπανγκαλόου</string>
+    <string name="quest_buildingType_bungalow">Μπανγκαλόου</string>
     <string name="quest_buildingType_static_caravan">Κινητό σπίτι</string>
     <string name="quest_buildingType_commercial">Εμπορικό κτίριο</string>
     <string name="quest_buildingType_commercial_generic_description">κτίριο όπου οι άνθρωποι εργάζονται, ψωνίζουν ή κάνουν άλλες εμπορικές δραστηριότητες</string>
-    <string name="quest_buildingType_industrial">βιομηχανικό κτίριο</string>
+    <string name="quest_buildingType_industrial">Βιομηχανικό κτίριο</string>
     <string name="quest_buildingType_industrial_description">π.χ. ένα εργοστάσιο, συνεργείο, γκαράζ επισκευής αυτοκινήτων, …</string>
     <string name="quest_buildingType_office">Κτίριο γραφείων</string>
-    <string name="quest_buildingType_retail">Κατάστημα(τα)</string>
+    <string name="quest_buildingType_retail">Κτίριο λιανικής</string>
     <string name="quest_buildingType_warehouse">Αποθήκη</string>
     <string name="quest_buildingType_kiosk">Περίπτερο</string>
     <string name="quest_buildingType_storage_tank">Δεξαμενή αποθήκευσης</string>
@@ -407,9 +406,9 @@
     <string name="quest_buildingType_university">Κτίριο πανεπιστημίου</string>
     <string name="quest_buildingType_government">Κυβερνητικό κτίριο</string>
     <string name="quest_buildingType_carport">Υπόστεγο αυτοκινήτου</string>
-    <string name="quest_buildingType_carport_description">στέγη για ένα αυτοκίνητο</string>
+    <string name="quest_buildingType_carport_description">στέγαστρο για ένα αυτοκίνητο</string>
     <string name="quest_buildingType_garage">Μονό γκαράζ</string>
-    <string name="quest_buildingType_garages">Πολλαπλό γκαράζ</string>
+    <string name="quest_buildingType_garages">Πολλαπλά γκαράζ</string>
     <string name="quest_buildingType_parking">Κτίριο στάθμευσης</string>
     <string name="quest_buildingType_farm">Σε μια φάρμα</string>
     <string name="quest_buildingType_farmhouse">Αγροικία</string>
@@ -429,7 +428,7 @@
     <string name="quest_buildingType_bunker">Οχυρό</string>
     <string name="quest_address_answer_no_housenumber">Δεν έχει αριθμό σπιτιού…</string>
     <string name="quest_address_answer_no_housenumber_message1">Το κτίριο χαρακτηρίστηκε ως:</string>
-    <string name="quest_buildingType_shrine">Ναός</string>
+    <string name="quest_buildingType_shrine">Κτίριο ιερού</string>
     <string name="quest_maxspeed_title_short2">Ποιο είναι το όριο ταχύτητας για αυτό τον δρόμο;</string>
     <string name="quest_maxspeed_answer_sign">Μία πινακίδα</string>
     <string name="quest_maxspeed_answer_zone2">Βρίσκεται μέσα σε μια (αργή) ζώνη</string>
@@ -452,9 +451,9 @@
     <string name="action_deselect_all">Αποεπιλογή όλων</string>
     <string name="quest_buildingType_retail_description">συμπεριλαμβανομένων κτιρίων για εστιατόρια, καφέ, …</string>
     <string name="quest_tracktype_title">Ποια είναι η επιφανειακή σταθερότητα αυτού του δρόμου;</string>
-    <string name="quest_tracktype_grade1">Στερεό</string>
-    <string name="quest_tracktype_grade4">Κυρίως μαλακό</string>
-    <string name="quest_tracktype_grade5">Μαλακό</string>
+    <string name="quest_tracktype_grade1">Στερεή</string>
+    <string name="quest_tracktype_grade4">Κυρίως μαλακή</string>
+    <string name="quest_tracktype_grade5">Μαλακή</string>
     <string name="quest_building_underground_title">Είναι αυτό το κτίριο εντελώς υπόγειο;</string>
     <string name="quest_wheelchairAccess_limited_description_outside">Εν μέρει σημαίνει ότι δεν υπάρχει παρά ένα μόνο βήμα ύψους 5 εκ για την πρόσβαση σε αυτό.</string>
     <string name="quest_wheelchairAccess_outside_title">Είναι αυτό το μέρος προσβάσιμο σε αναπηρικά αμαξίδια;</string>
@@ -463,7 +462,7 @@
     <string name="quest_motorcycleParkingCoveredStatus_title">Αυτό το πάρκινγκ μοτοσυκλετών καλύπτεται (προστατεύεται από τη βροχή);</string>
     <string name="default_disabled_msg_maxspeed">Αυτός ο τύπος αποστολής είναι απενεργοποιημένος από προεπιλογή, επειδή συνήθως απαιτείται να ελέγχετε ολόκληρη την οδό για πινακίδες ορίων ταχύτητας και όχι μόνο για το επισημασμένο τμήμα. Αυτό μπορεί μερικές φορές να είναι αρκετό απλά για να λύσει μια μόνο αποστολή.</string>
     <string name="pref_title_quests_restore_hidden">Επαναφορά κρυφών αποστολών</string>
-    <string name="on_level">στο επίπεδο %1$s</string>
+    <string name="on_level">στον όροφο %1$s</string>
     <string name="underground">Υπόγειος</string>
     <string name="quest_sidewalk_value_yes">πεζοδρόμιο</string>
     <string name="quest_sidewalk_value_no">χωρίς πεζοδρόμιο</string>
@@ -522,7 +521,7 @@
     <string name="about_description_donate">Σας ευχαριστούμε που σκέφτεστε να υποστηρίξετε αυτήν την εφαρμογή! Για να δείτε τις τρέχουσες δωρεές και να δωρίσετε εσείς, πατήστε στην αντίστοιχη πλατφόρμα:</string>
     <string name="confirmation_cancel_prev_download_confirmed">Λήψη εδώ αντ' αυτού</string>
     <string name="confirmation_cancel_prev_download_cancel">Συνέχεια της τρέχουσας λήψης</string>
-    <string name="quest_buildingType_garages_description">Ξεχωριστοί χώροι για διαφορετικούς ιδιοκτήτες / ενοικιαστές</string>
+    <string name="quest_buildingType_garages_description">ξεχωριστοί χώροι για διαφορετικούς ιδιοκτήτες / ενοικιαστές</string>
     <string name="quest_tourism_information_title">Τι είδους τουριστικές πληροφορίες είναι αυτές;</string>
     <string name="quest_tourism_information_office">Γραφείο τουριστικών πληροφοριών</string>
     <string name="quest_tourism_information_board">Πίνακας πληροφοριών</string>
@@ -585,7 +584,6 @@
     <string name="link_welcome_mat_description">Γενικές πληροφορίες σχετικά με το OpenStreetMap και τον τρόπο συνεργασίας με το OSM ως οργανισμό</string>
     <string name="link_mapillary_description">Μια υπηρεσία και μια εφαρμογή για κοινή χρήση φωτογραφιών σε επίπεδο δρόμου, με σαφή άδεια να τις χρησιμοποιείτε για τη συνεισφορά στο OSM</string>
     <string name="link_openstreetcam_description">Μια υπηρεσία και μια εφαρμογή για κοινή χρήση φωτογραφιών σε επίπεδο δρόμου, με σαφή άδεια να τις χρησιμοποιείτε για τη συνεισφορά στο OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Πλοήγηση στροφή με στροφή για χρήστες αναπηρικών αμαξιδίων</string>
     <string name="link_nominatim_description">Ο γεωκωδικοποιητής για δεδομένα OSM, που χρησιμοποιείται από πολλές άλλες υπηρεσίες</string>
     <string name="link_city_roads_description">Απεικόνιση δρόμων μιας πόλης, για εκτύπωση σε μπλουζάκια, κούπες,…</string>
     <string name="link_myosmatic_description">Δημιουργήστε εκτυπώσιμους χάρτες πόλεων με λίγα εύκολα βήματα, προαιρετικά με έναν κατάλογο οδών</string>
@@ -593,7 +591,6 @@
     <string name="link_show_me_the_way_description">Παρακολουθήστε τροποποιήσεις OSM σε πραγματικό χρόνο</string>
     <string name="link_osrm_description">Η γρηγορότερη μηχανή δρομολόγησης τριγύρω</string>
     <string name="link_openrouteservice_description">Δρομολόγηση για μια ποικιλία οχημάτων και με τα πόδια, το καθένα με προτιμήσεις. Μπορεί επίσης να εμφανίσει ισόχρονες (πρόσβαση σε μια περιοχή σε Χ λεπτά από το σημείο εκκίνησης).</string>
-    <string name="link_osm_haiku_description">Χρήση δεδομένων OSM για τη δημιουργία χαϊκού (μια μορφή ιαπωνικής ποίησης)</string>
     <string name="link_openinframap_description">Ένας χάρτης που δείχνει την υποδομή ενέργειας, τηλεπικοινωνιών, φυσικού αερίου και πετρελαίου</string>
     <string name="link_openorienteeringmap_description">Δημιουργήστε εκτυπώσιμους χάρτες για το άθλημα προσανατολισμού orienteering</string>
     <string name="link_openstreetbrowser_description">Ένας χάρτης για να περιηγηθείτε στα στοιχεία του χάρτη του OpenStreetMap ανά κατηγορία</string>
@@ -629,7 +626,7 @@
     <string name="confirmation_authorize_now_note2">Μπορείτε επίσης αυτό να το κάνετε αργότερα στην οθόνη προφίλ.</string>
     <string name="credits_art_contributors_title">Συνεισφέροντες τέχνης</string>
     <string name="credits_projects_contributors_title">Έργα που έγιναν για το StreetComplete</string>
-    <string name="credits_main_contributors_title">Τρέχων κύριοι συντελεστές</string>
+    <string name="credits_main_contributors_title">Τρέχοντες κύριοι συντελεστές</string>
     <string name="stats_are_syncing">Τα στατιστικά σας συγχρονίζονται ακόμη. Ελέγξτε αυτήν την οθόνη αργότερα.</string>
     <string name="user_statistics_country_wiki_link">Πύλη Χαρτογράφησης %1$s</string>
     <string name="user_statistics_filter_by_country">ανά χώρα</string>
@@ -704,13 +701,10 @@
     <string name="pref_title_sync2">Ανεβάστε αυτόματα απαντήσεις</string>
     <string name="open_url">Άνοιγμα διεύθυνσης URL</string>
     <string name="quest_buildingType_silo">Σιλό</string>
-    <string name="quest_buildingType_historic">Ιστορικό</string>
-    <string name="quest_buildingType_historic_description">κτήριο ιστορικής αξίας, που κατασκευάστηκε για άγνωστο ή ασαφές σκοπό</string>
     <string name="quest_buildingType_abandoned">Εγκαταλελειμμένο</string>
-    <string name="quest_buildingType_abandoned_description">αχρησιμοποίητο κτήριο του οποίου η αρχική λειτουργία ή σκοπός είναι άγνωστη</string>
+    <string name="quest_buildingType_abandoned_description">άδειο κτίριο σε κακή κατάσταση</string>
     <string name="quest_buildingType_ruins">Ερείπια</string>
-    <string name="quest_buildingType_ruins_description">εγκαταλελειμμένο, ερειπωμένο και μη αναγνωρίσιμο κτήριο</string>
-    <string name="link_disaster_ninja_description">Χάρτης που δείχνει τις πρόσφατες φυσικές καταστροφές, ενδιαφέρουσες για τους ανθρωπιστικούς χαρτογράφους. Επίσης, δείχνει πολλά ενδιαφέροντα στατιστικά στοιχεία για να αναλύσετε πόσο καλά χαρτογραφημένα και ενημερωμένα μέρη είναι.</string>
+    <string name="quest_buildingType_ruins_description">εγκαταλελειμμένο, ερειπωμένο και μη αναγνωρίσιμο κτίριο</string>
     <string name="quest_lanes_title">Πόσες λωρίδες για αυτοκίνητα έχει αυτός ο δρόμος;</string>
     <string name="quest_lanes_answer_noLanes">Χωρίς διαγραμμίσεις</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Διαθέτει αμφίδρομη αριστερή λωρίδα</string>
@@ -749,7 +743,7 @@
     <string name="quest_postboxRoyalCypher_title">Ποιος ο βασιλικός κώδικας σε αυτό το γραμματοκιβώτιο;</string>
     <string name="quest_postboxRoyalCypher_type_none">Κανένας δεν είναι ορατός</string>
     <string name="quest_postboxRoyalCypher_type_scottish_crown">Το Στέμμα της Σκωτίας</string>
-    <string name="quest_buildingType_fire_station">Πυροσβεστικός Σταθμός</string>
+    <string name="quest_buildingType_fire_station">Κτίριο πυροσβεστικού σταθμού</string>
     <string name="quest_recycling_type_beverage_cartons">Μόνο χαρτόκουτα ποτών</string>
     <string name="team_mode">Εκκίνηση Λειτουργίας Ομάδας</string>
     <string name="team_mode_exit">Έξοδος από τη Λειτουργία Ομάδας</string>
@@ -814,8 +808,8 @@
     <string name="quest_camera_type_fixed">Σταθερή</string>
     <string name="quest_camera_type_panning">Κινούμενη</string>
     <string name="about_title_faq">Συχνές ερωτήσεις</string>
-    <string name="quest_buildingLevels_title2">Πόσα επίπεδα πάνω από το υπόγειο έχει αυτό το κτίριο;</string>
-    <string name="quest_buildingLevels_title_buildingPart2">Πόσα επίπεδα πάνω από το υπόγειο έχει αυτό το τμήμα του κτιρίου;</string>
+    <string name="quest_buildingLevels_title2">Πόσους ορόφους πάνω από το υπόγειο έχει αυτό το κτίριο;</string>
+    <string name="quest_buildingLevels_title_buildingPart2">Πόσους ορόφους πάνω από το υπόγειο έχει αυτό το τμήμα του κτιρίου;</string>
     <string name="pref_subtitle_quests_preset_name">για προεπιλογή: %1$s</string>
     <string name="default_disabled_msg_roofShape">Αυτός ο τύπος αποστολής είναι απενεργοποιημένος από προεπιλογή, επειδή συχνά το σχήμα της στέγης δεν είναι εύκολα ορατό από τον δρόμο. Αυτός ο τύπος αποστολής είναι επίσης αρκετά χρονοβόρος - στις περισσότερες περιπτώσεις είναι πιο εύκολο και αποτελεσματικό να γίνει η χαρτογράφηση από αεροφωτογραφίες στο σπίτι.</string>
     <string name="quest_religion_animist">Ανιμισμός</string>
@@ -1012,7 +1006,7 @@
     <string name="quest_existence_title2">Είναι αυτό ακόμα εδώ;</string>
     <string name="quest_generalFee_title2">Χρειάζεται να πληρώσετε για να μπείτε εδώ;</string>
     <string name="quest_internet_access_title">Τι είδους σύνδεση στο Διαδίκτυο προσφέρει αυτό το μέρος;</string>
-    <string name="quest_level_title2">Σε ποιον αριθμό επιπέδου βρίσκεται αυτό το μέρος;</string>
+    <string name="quest_level_title2">Σε ποιον αριθμό ορόφου βρίσκεται αυτό το μέρος;</string>
     <string name="quest_lit_title">Υπάρχει φωτισμός εδώ;</string>
     <string name="quest_openingHours_title">Ποιες είναι οι ώρες λειτουργίας εδώ;</string>
     <string name="quest_openingHours_signed_title">Αναγράφονται οι ώρες λειτουργίας εδώ;</string>
@@ -1288,9 +1282,9 @@
     <string name="default_disabled_msg_visible_sign_moped">Αυτός ο τύπος αποστολής είναι απενεργοποιημένος από προεπιλογή, επειδή η πρόσβαση στο μοτοποδήλατο υποδεικνύεται μόνο από συγκεκριμένη πινακίδα στην αρχή/στο τέλος ενός ποδηλατόδρομου.</string>
     <string name="quest_arrow_tutorial">Τα βέλη στην εικόνα δείχνουν προς τις κατευθύνσεις με τις οποίες τρέχει η διαδρομή στον χάρτη στην καρφίτσα της κεντρικής του θέσης. Δοκιμάστε να περιστρέψετε τον χάρτη και θα καταλάβετε.</string>
     <string name="info">Περισσότερες πληροφορίες</string>
-    <string name="quest_buildingLevels_hint">Για κτίρια σε κλίση, η μέτρηση επιπέδων ξεκινά από το επίπεδο του εδάφους της χαμηλότερης πλευράς.
+    <string name="quest_buildingLevels_hint">Για κτίρια σε κλίση, η μέτρηση ορόφων ξεκινά από το επίπεδο του εδάφους της χαμηλότερης πλευράς.
 
-Ένα επίπεδο μετράει ως επίπεδο στέγης όταν τα παράθυρα του βρίσκονται στην οροφή. Ακολούθως, οι στέγες με μηδενικά επίπεδα στέγης δεν είναι απαραίτητα επίπεδες, απλώς δεν είναι αρκετά ψηλές για ένα ολόκληρο επίπεδο.</string>
+Ένας όροφος μετράει ως όροφος στέγης (σοφίτα) όταν τα παράθυρα του βρίσκονται στην οροφή. Ακολούθως, οι στέγες με μηδενικούς ορόφους στέγης δεν είναι απαραίτητα επίπεδες, απλώς δεν είναι αρκετά ψηλές για έναν ολόκληρο όροφο.</string>
     <string name="quest_parcel_locker_brand">Ποια είναι η μάρκα αυτού του ντουλαπιού δεμάτων;</string>
     <string name="quest_powerPolesMaterial_is_terminal">Το ηλεκτρικό καλώδιο είναι στερεωμένο στο κτίριο</string>
     <string name="quest_cycleway_value_sidewalk_ok">κανένας, αλλά ταμπέλα επιτρέπει την ποδηλασία στο πεζοδρόμιο</string>
@@ -1406,7 +1400,7 @@
     <string name="quest_firewood_provided_title">Διατίθενται καυσόξυλα εδώ;</string>
     <string name="quest_first_aid_kit_location">Πού βρίσκεται αυτό το κουτί πρώτων βοηθειών;</string>
     <string name="quest_lane_markings_title">Έχει ο δρόμος διαγραμμίσεις λωρίδων;</string>
-    <string name="quest_level_thing_title">Σε ποιό επίπεδο αριθμητικά βρίσκεται αυτό;</string>
+    <string name="quest_level_thing_title">Σε ποιόν αριθμό ορόφου βρίσκεται αυτό;</string>
     <string name="quest_charging_station_bicycles_title">Μπορούν να φορτιστούν ποδήλατα εδώ;</string>
     <string name="quest_recycling_type_pet_bottles">Φιάλες PET</string>
     <string name="quest_maxweight_add_sign">Προσθήκη πινακίδας</string>
@@ -1503,7 +1497,7 @@
     <string name="quest_buildingType_terraced_house">Αυτοτελής κατοικία σε σειρά</string>
     <string name="quest_buildingType_terraced_house_description">ένα αυτοτελές σπίτι σε μα σειρά όμοιων σπιτιών</string>
     <string name="quest_barrier_opening_not_wheelchair_accessible">Όχι κατάλληλο για αναπηρικά αμαξίδια</string>
-    <string name="quest_charging_station_bicycles_hint2">Κάποιες θέσεις φόρτισης μπορούν να χρησιμοποιηθούν για ηλεκτρικά ποδήλατα. Ελέγξτε μήπως η φόρτιση ηλεκτρικών ποδηλάτων απαγορεύεται, π.χ από οδοσήμανση ή επειδή η περιοχή είναι μόνο για αυτοκίνητα.</string>
+    <string name="quest_charging_station_bicycles_hint2">Κάποιες θέσεις φόρτισης μπορούν να χρησιμοποιηθούν για ηλεκτρικά ποδήλατα. Ελέγξτε μήπως η φόρτιση ηλεκτρικών ποδηλάτων απαγορεύεται, π.χ από σήμανση ή επειδή η περιοχή είναι μόνο για αυτοκίνητα.</string>
     <string name="quest_charging_station_car_access">Μπορούν να φορτίσουν αυτοκίνητα εδώ;</string>
     <string name="quest_charging_station_socket_title">Πόσες θέσεις φόρτισης έχει αυτός ο σταθμός;</string>
     <string name="quest_charging_station_socket_type1">Type 1 (J1772)</string>
@@ -1512,7 +1506,7 @@
     <string name="quest_charging_station_socket_type2_cable">Type 2 (Mennekes), με καλώδιο</string>
     <string name="quest_charging_station_socket_type2_combo">Type 2 Combo (CCS)</string>
     <string name="quest_charging_station_socket_type3a">Type 3A (Scame)</string>
-    <string name="quest_charging_station_socket_type3c">Type 3C (Scame</string>
+    <string name="quest_charging_station_socket_type3c">Type 3C (Scame)</string>
     <string name="quest_charging_station_socket_chademo">CHAdeMO</string>
     <string name="quest_charging_station_socket_chaoji">ChaoJi (CHAdeMO 3.0)</string>
     <string name="quest_charging_station_socket_nacs">NACS (Tesla)</string>
@@ -1522,4 +1516,24 @@
     <string name="quest_charging_station_other_socket">Άλλη πρίζα…</string>
     <string name="quest_charging_station_add_socket">Προσθήκη πρίζας</string>
     <string name="quest_parking_charge_answer_no_fee">Χωρίς χρέωση</string>
+    <string name="quest_lockable_title">Μπορείτε να το κλειδώσετε όσο φορτίζει;</string>
+    <string name="quest_leave_new_note_description_disable">Εναλλακτικά, μπορείτε να απενεργοποιήσετε όλες τις αποστολές αυτού του τύπου. Αυτό μπορεί να αλλάξει ξανά στις ρυθμίσεις.</string>
+    <string name="quest_leave_new_note_disable_quest">Απενεργοποίηση όλων</string>
+    <string name="quest_disable_confirmation_title">Σίγουρα θέλετε να απενεργοποιήσετε όλες τις αποστολές αυτού του τύπου;</string>
+    <string name="zoom_buttons_show_default">Σε μεγάλες οθόνες</string>
+    <string name="zoom_buttons_show_always">Πάντα</string>
+    <string name="zoom_buttons_show_never">Ποτέ</string>
+    <string name="quest_cycleway_direction_title">Υπάρχει σήμανση που να δηλώνει ποδηλατόδρομο δύο κατευθύνσεων εδώ; Εάν όχι, σε ποια κατεύθυνση πηγαίνουν οι ποδηλάτες;</string>
+    <string name="default_disabled_msg_sign_at_next_intersection">Οι αποστολές αυτού του τύπου είναι απενεργοποιημένες από προεπιλογή, καθώς ο χρήστης πιθανόν να χρειαστεί να περπατήσει μέχρι την επόμενη διασταύρωση για να βρει τη σήμανση, κι αυτή μπορεί να είναι λίγο μακριά.</string>
+    <string name="quest_level_hint">Επισημαίνονται τοποθεσίες στον ίδιο όροφο, συγκρίνετέ τες με τον περιβάλλοντα χώρο για να βρείτε τον σωστό όροφο. Ρίξτε μια ματιά σε μερικούς ορόφους και θα το καταλάβετε.</string>
+    <string name="quest_buildingType_status">Κατάσταση</string>
+    <string name="quest_buildingType_status_description">το κτίριο δεν είναι σε ενεργή χρήση</string>
+    <string name="quest_buildingType_disused">Αχρησιμοποίητο</string>
+    <string name="quest_buildingType_disused_description">άδειο κτίριο</string>
+    <string name="unit_months">μήνες</string>
+    <string name="unit_month">μήνας</string>
+    <string name="quest_surface_value_metal_grid">Μεταλλικό πλέγμα</string>
+    <string name="overlay_buildings_different_current_use2">Η τρέχουσα χρήση διαφέρει από την αρχική χρήση</string>
+    <string name="overlay_buildings_original_use">Κατασκευάστηκε ως…</string>
+    <string name="overlay_buildings_current_use">Τώρα…</string>
 </resources>

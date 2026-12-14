@@ -158,7 +158,7 @@ Den information du anger skickas sedan direkt till OpenStreetMap i ditt namn, ut
     <string name="quest_sport_ice_hockey">Ishockey</string>
     <string name="quest_sport_netball">Nätboll</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Välj:</string>
+    <string name="quest_select_hint">Välj</string>
     <string name="quest_sport_manySports_confirmation_description">Är denna plan speciellt ämnad för dessa sporter (med utrustning och målade linjer) eller är det en allmän plan för alla sorters sporter?</string>
     <string name="quest_manySports_confirmation_specific">Dessa specifikt</string>
     <string name="quest_manySports_confirmation_generic">Allmänna ändamål</string>
@@ -363,7 +363,6 @@ Delvis betyder att rullstolsanvändare kan komma in och använda toaletten men a
     <string name="quest_generic_item_invalid_value">Var god lämna ett mer specifikt svar.</string>
     <string name="quest_buildingType_answer_multiple_types">Den har flera ändamål</string>
     <string name="quest_buildingType_answer_multiple_types_description">Välj huvudändamålet för den här byggnaden. T.ex. om det finns en affär på bottenvåningen med lägenheter ovanför sig är det fortsatt i huvudsak ändå ett flerfamiljshus.</string>
-    <string name="quest_buildingType_answer_construction_site">Den är fortfarande under konstruktion</string>
     <string name="quest_buildingType_residential">Bostad</string>
     <string name="quest_buildingType_residential_description">byggnad där personer bor</string>
     <string name="quest_buildingType_house">Hus</string>
@@ -588,7 +587,6 @@ Slutligen, kom ihåg att ta det säkra före det osäkra: var medveten om din om
     <string name="link_welcome_mat_description">Allmän information om OpenStreetMap och hur man arbetar med OSM som organisation</string>
     <string name="link_mapillary_description">En tjänst och app för att dela gatunivå-bilder genom crowdsourcing, med uttryckligt tillstånd att använda dem för att bidra till OSM</string>
     <string name="link_openstreetcam_description">En tjänst och app för att dela gatunivå-bilder genom crowdsourcing, med uttryckligt tillstånd att använda dem för att bidra till OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Sväng-för-sväng-navigering för rullstolsanvändare</string>
     <string name="link_nominatim_description">Geokodern för OSM-data, som används av många andra tjänster</string>
     <string name="link_city_roads_description">Rita alla vägar i en stad för utskrift på t-tröjor, muggar, …</string>
     <string name="link_myosmatic_description">Generera utskrivbara stadskartor med några enkla steg och även med gaturegister</string>
@@ -596,7 +594,6 @@ Slutligen, kom ihåg att ta det säkra före det osäkra: var medveten om din om
     <string name="link_show_me_the_way_description">Se OSM-ändringar i realtid</string>
     <string name="link_osrm_description">Den snabbaste ruttmotorn som finns</string>
     <string name="link_openrouteservice_description">Ruttberäkning för en mängd olika fordon och till fots, var och en med alternativ. Kan också visa isokroner (områden som går att nå på X minuter från en utgångspunkt).</string>
-    <string name="link_osm_haiku_description">Använder OSM-data för att skapa en haiku (en form av japansk poesi)</string>
     <string name="link_openinframap_description">En karta som visar el-, tele-, gas- och oljeinfrastruktur</string>
     <string name="link_openorienteeringmap_description">Skapa utskrivbara orienteringskartor</string>
     <string name="link_openstreetbrowser_description">En karta för att bläddra bland OpenStreetMap-kartfunktioner efter kategori</string>
@@ -713,13 +710,10 @@ nivåer</string>
     <string name="pref_title_sync2">Ladda upp svar automatiskt</string>
     <string name="open_url">Öppna webbadress</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Historisk</string>
-    <string name="quest_buildingType_historic_description">byggnad av historiskt värde, konstruerad för ett okänt eller oklart syfte</string>
     <string name="quest_buildingType_abandoned">Övergiven</string>
     <string name="quest_buildingType_abandoned_description">oanvänd byggnad vars ursprungliga funktion eller syfte är okänd</string>
     <string name="quest_buildingType_ruins">Ruiner</string>
     <string name="quest_buildingType_ruins_description">övergiven, förstörd och oidentifierbar byggnad</string>
-    <string name="link_disaster_ninja_description">Karta som visar de senaste naturkatastroferna, intressant för humanitära kartläggare. Visar också mycket intressant statistik för att analysera hur väl kartlagda och uppdaterade platser är.</string>
     <string name="quest_lanes_title">Hur många körfält för bilar har den här vägen?</string>
     <string name="quest_lanes_answer_noLanes">Inga markerade körfält</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Den har ett gemensamt svängfält i mitten</string>
@@ -1390,10 +1384,12 @@ En våning räknas som en takvåning när dess fönster finns i taket. Det följ
     <string name="quest_drinking_water_potable_unsigned2">Ingen skylt</string>
     <string name="or">eller</string>
     <string name="action_copy">Kopiera</string>
+    <string name="quest_stopName_hint">Du kan trycka på kartan och lägga en till hållplats med samma namn.</string>
     <string name="quest_shelter_capacity_title">Hur många personer kan sova här?</string>
     <string name="quest_handwashing_title">Kan du tvätta händerna här?</string>
     <string name="quest_openingHours_delete">Ta bort</string>
     <string name="quest_streetName_hint">Du kan använda samma namn som för ett intilliggande avsnitt genom att trycka på det på kartan.</string>
+    <string name="quest_streetName_abbreviation_instruction">Förkortningar som t.ex. “Kistav.” bör utökas.</string>
     <string name="quest_streetName_add_language">Lägg till språk</string>
     <string name="ok">OK</string>
     <string name="cancel">Avbryt</string>
@@ -1462,6 +1458,7 @@ En våning räknas som en takvåning när dess fönster finns i taket. Det följ
     <string name="quest_lanes_answer_oneLaneOnly">Endast ett markerat körfält</string>
     <string name="quest_shop_gone_replaced_answer_hint2">Skriv in vad du söker</string>
     <string name="link_gomap_description">Avancerad OSM-redigerare för iOS</string>
+    <string name="link_terraink_description">Designa egna vackra affischer för en stad eller grannskap</string>
     <string name="quest_place_vacant_type_title">Den här lokalen har stått tom. Vad finns här nu?</string>
     <string name="about_title">Om %1$s</string>
     <string name="quest_surface_value_laterite">Laterit</string>
@@ -1491,6 +1488,7 @@ En våning räknas som en takvåning när dess fönster finns i taket. Det följ
     <string name="quest_vending_machine_type">Vilken typ av automat är det här?</string>
     <string name="quest_selection_hint_message_open_settings">Öppna inställningar</string>
     <string name="quest_buildingType_terraced_house">Individuellt radhus</string>
+    <string name="quest_buildingType_terraced_house_description">ett specifikt hus bland en rad av liknande hus</string>
     <string name="quest_barrier_opening_not_wheelchair_accessible">Inte lämpligt för rullstolar</string>
     <string name="quest_charging_station_car_access">Kan man ladda bilar här?</string>
     <string name="quest_charging_station_socket_title">Hur många uttag har den här laddstationen?</string>

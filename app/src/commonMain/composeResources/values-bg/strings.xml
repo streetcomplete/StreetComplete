@@ -158,7 +158,7 @@
     <string name="quest_sport_ice_hockey">Хокей на лед</string>
     <string name="quest_sport_netball">Нетбол</string>
     <string name="quest_sport_rugby">Ръгби</string>
-    <string name="quest_select_hint">Изберете:</string>
+    <string name="quest_select_hint">Изберете</string>
     <string name="quest_sport_manySports_confirmation_description">Тази спортна площадка е специално предназначена за тези спортове или може да се практикува всякакъв подобен спорт.</string>
     <string name="quest_manySports_confirmation_specific">Специално за тези</string>
     <string name="quest_manySports_confirmation_generic">За обща употреба</string>
@@ -362,7 +362,6 @@
     <string name="quest_generic_item_invalid_value">Моля, изберете по-специфична стойност.</string>
     <string name="quest_buildingType_answer_multiple_types">Има различни цели</string>
     <string name="quest_buildingType_answer_multiple_types_description">Просто изберете основното предназначение на сградата. Ако магазини на приземния етаж, но нагоре са апартаменти, изберете "Блок с апартаменти".</string>
-    <string name="quest_buildingType_answer_construction_site">Все още се строи</string>
     <string name="quest_buildingType_residential">Жилищна</string>
     <string name="quest_buildingType_residential_description">сграда, където живеят хора</string>
     <string name="quest_buildingType_house">Къща</string>
@@ -583,7 +582,6 @@
     <string name="link_welcome_mat_description">Обща информация за OpenStreetMap и как да работим с OSM като организация</string>
     <string name="link_mapillary_description">Приложение за събиране и свободно споделяне на снимки от градска среда. Снимките могат да се ползват за редактиране на OSM.</string>
     <string name="link_openstreetcam_description">Приложение за събиране и свободно споделяне на снимки от градска среда. Снимките могат да се ползват за редактиране на OSM.</string>
-    <string name="link_openrouteservice_wheelchair_description">Подробна навигация за хора в инвалидни колички</string>
     <string name="link_nominatim_description">Геокодер за OSM, който се ползва от много доставчици на услуги.</string>
     <string name="link_city_roads_description">Отпечатване на градски карти върху фланелки, чаши и др.</string>
     <string name="link_myosmatic_description">Отпечатвайте карти с няколко лесни стъпки, включително и списък на улиците в района</string>
@@ -591,7 +589,6 @@
     <string name="link_show_me_the_way_description">Наблюдавайте редакциите на OSM в реално време</string>
     <string name="link_osrm_description">Вероятно най-бързият маршрутизатор</string>
     <string name="link_openrouteservice_description">Навигация за различни превозни средства, както и за пешеходци, Показва и изохрони (местата до които можете да стигнете за дадено време).</string>
-    <string name="link_osm_haiku_description">Създайте хайку (вид японска поезия) от данните на OSM</string>
     <string name="link_openinframap_description">Карта показваща различните телекомуникационни и енергийни мрежи</string>
     <string name="link_openorienteeringmap_description">Карти за спортно ориентиране готови за печат</string>
     <string name="link_openstreetbrowser_description">Карта показваща OSM по категории</string>
@@ -702,13 +699,10 @@
     <string name="pref_title_sync2">Автоматично качване на отговорите</string>
     <string name="open_url">Open URL</string>
     <string name="quest_buildingType_silo">Силоз</string>
-    <string name="quest_buildingType_historic">Исторически</string>
-    <string name="quest_buildingType_historic_description">Сграда от историческо значение, построена с неясна цел</string>
     <string name="quest_buildingType_abandoned">Изоставено</string>
     <string name="quest_buildingType_abandoned_description">изоставена сграда, не е известно каква е било преди</string>
     <string name="quest_buildingType_ruins">Руини</string>
     <string name="quest_buildingType_ruins_description">разрушена сграда, неизвестно предназначение</string>
-    <string name="link_disaster_ninja_description">Карта на природните бедствия за лица оказващи хуманитарна помощ. Интересни статистики за актуалността на обектите.</string>
     <string name="quest_lanes_title">Колко ленти за движение на автомобили има този път?</string>
     <string name="quest_lanes_answer_noLanes">Няма маркирани ленти</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Има двупосочна лента за ляв завой (US, Canada)</string>

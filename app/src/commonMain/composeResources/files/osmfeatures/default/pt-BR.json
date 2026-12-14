@@ -708,6 +708,10 @@
           "terms": ["encomendas", "correios", "armários", "automática", "postais", "inteligente", "locker"],
           "aliases": ["Locker dos Correios", "Armário postal", "Armário inteligente"]
         },
+        "amenity/parking": {
+          "name": "Estacionamento",
+          "terms": ["estacionamento", "parada"]
+        },
         "amenity/parking/multi-storey": {
           "name": "Estacionamento de carros multinível",
           "terms": ["estacionamento de carros multinível"]
@@ -735,6 +739,10 @@
         "amenity/parking_space/disabled": {
           "name": "Estacionamento acessível",
           "terms": ["estacionamento acessível"]
+        },
+        "amenity/parking_surface": {
+          "name": "Estacionamento de superfície",
+          "terms": ["parque de estacionamento", "estacionar", "at-grade", "surface"]
         },
         "amenity/payment_centre": {
           "name": "Centro de pagamento",
@@ -1139,6 +1147,10 @@
         "amenity/toy_library": {
           "name": "Brinquedoteca ou ludoteca",
           "terms": ["brinquedoteca", "ludoteca", "biblioteca de brinquedos", "sala de jogos"]
+        },
+        "amenity/traffic_park": {
+          "name": "Parque de condução infantil",
+          "terms": ["bicycle safety centre", "children''s traffic park", "learn to ride centre", "traffic garden", "traffic playground", "aprendizagem", "conduzir", "sinalização", "sinais", "trânsito"]
         },
         "amenity/trolley_bay": {
           "name": "Baia de carrinhos de supermercado",
@@ -2338,6 +2350,15 @@
           "name": "Casa de parto",
           "terms": ["centro de parto normal", "maternidade", "parto normal", "parteira", "obstetrícia", "nascimento", "hospital", "clínica", "saúde", "bebê", "infantil"]
         },
+        "healthcare/blood_donation": {
+          "name": "Hemocentro",
+          "terms": ["hemocentro", "doação de sangue", "banco de sangue", "transfusão de sangue", "sangue"],
+          "aliases": ["Centro de doação de sangue"]
+        },
+        "healthcare/counselling": {
+          "name": "Centro de aconselhamento",
+          "terms": ["centro de aconselhamento"]
+        },
         "healthcare/dentist/orthodontics": {
           "name": "Ortodontista",
           "terms": ["ortodontista"]
@@ -2415,6 +2436,11 @@
         },
         "highway/crossing/informal": {
           "name": "Travessia informal"
+        },
+        "highway/crossing/traffic_signals": {
+          "name": "Faixa de pedestres com semáforo",
+          "terms": ["sinal de travessia de pedestres", "travessia de pedestres com sinal", "travessia de bicicletas com sinal"],
+          "aliases": ["Travessia de pedestres com semáforo", "Travessia de pedestres com sinal de tráfego"]
         },
         "highway/crossing/uncontrolled": {
           "name": "Faixa de pedestres sem semáforo",
@@ -6479,6 +6505,10 @@
           "name": "Estação de trem",
           "aliases": ["Estação ferroviária"],
           "terms": ["estação ferroviária", "trem", "trilhos", "estação", "terminal", "transporte público", "transporte", "trânsito"]
+        },
+        "railway/stop": {
+          "name": "Local de parada de trem",
+          "terms": ["localização de parada de trem"]
         },
         "office/travel_agent": {
           "name": "Agência de Viagens",

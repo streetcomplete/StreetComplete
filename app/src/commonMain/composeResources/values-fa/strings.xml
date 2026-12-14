@@ -363,7 +363,6 @@
     <string name="quest_generic_item_invalid_value">لطفا یک مقدار واضح‌تر را انتخاب کنید.</string>
     <string name="quest_buildingType_answer_multiple_types">چندمنظوره است</string>
     <string name="quest_buildingType_answer_multiple_types_description">به‌سادگی کاربری اصلی این ساختمان را انتخاب کنید. برای مثال اگر در طبقه همکف یک فروشگاه هست و روی آن واحدهای آپارتمانی قرار دارد، هنوز هم یک ساختمان آپارتمانی به شمار می‌رود.</string>
-    <string name="quest_buildingType_answer_construction_site">هنوز در حال ساخت است</string>
     <string name="quest_buildingType_residential">مسکونی</string>
     <string name="quest_buildingType_residential_description">ساختمانی که مردم در آن زندگی می‌کنند</string>
     <string name="quest_buildingType_house">خانه</string>
@@ -587,7 +586,6 @@
     <string name="link_welcome_mat_description">اطلاعات کلی در مورد نقشه متن باز OSM و نحوه کار با آن به عنوان یک سازمان</string>
     <string name="link_mapillary_description">سامانه و برنامه‌ای برای به اشتراک‌گذاری تصاویر سطح خیابان، با اجازه صریح استفاده از آنها برای مشارکت در OSM</string>
     <string name="link_openstreetcam_description">سامانه و برنامه‌ای برای به اشتراک‌گذاری تصاویر سطح خیابان، با اجازه صریح استفاده از آنها برای مشارکت در OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">مسیریابی پویا برای معلولان با صندلی چرخدار</string>
     <string name="link_nominatim_description">کد جغرافیایی داده‌های OSM که توسط بسیاری از سامانه‌های دیگر استفاده می‌شود</string>
     <string name="link_city_roads_description">ارائه همه جاده‌های یک شهر برای چاپ روی تیشرت، لیوان و…</string>
     <string name="link_myosmatic_description">نقشه‌های قابل چاپ شهری را در چند گام ساده، به صورت انتخابی با فهرست راهنمای خیابانی ایجاد کنید.</string>
@@ -595,7 +593,6 @@
     <string name="link_show_me_the_way_description">مشاهده ویرایش‌های OSM به صورت لحظه‌ای</string>
     <string name="link_osrm_description">سریع‌ترین سامانه مسیریابی</string>
     <string name="link_openrouteservice_description">مسیریابی انواع وسایل نقلیه و پیاده به صورت دلخواه ارائه می‌شود. همچنین بطور لحظه‌ای زمان رسیدن به مقصد نیز قابل مشاهده است (نمایش زمان دستیابی از نقطه شروع)</string>
-    <string name="link_osm_haiku_description">استفاده از داده‌های OSM برای تولید یک هایکو (شعر بی قافیه سه سطری ژاپنی)</string>
     <string name="link_openinframap_description">نقشه‌ای که زیرساخت‌های برق، مخابرات، گاز و نفت را نشان می‌دهد</string>
     <string name="link_openorienteeringmap_description">برای ورزش جهت‌یابی، نقشه‌های چاپ‌کردنی بسازید.</string>
     <string name="link_openstreetbrowser_description">یک نقشه برای جستجوی عوارض نقشه OSM برحسب دسته‌بندی</string>
@@ -707,13 +704,10 @@
     <string name="pref_title_sync2">بارگذاری خودکار پاسخ‌ها</string>
     <string name="open_url">بازگشایی نشانی</string>
     <string name="quest_buildingType_silo">سیلو، انبار غله</string>
-    <string name="quest_buildingType_historic">تاریخی</string>
-    <string name="quest_buildingType_historic_description">بنایی با ارزش تاریخی که برای هدفی ناشناخته یا نامشخص ساخته شده است</string>
     <string name="quest_buildingType_abandoned">متروکه</string>
     <string name="quest_buildingType_abandoned_description">ساختمان بلا استفاده که کارکرد اصلی یا هدف آن ناشناخته است</string>
     <string name="quest_buildingType_ruins">خرابه</string>
     <string name="quest_buildingType_ruins_description">ساختمانی متروکه، ویران و غیرقابل شناسایی</string>
-    <string name="link_disaster_ninja_description">نقشه‌ای که بلایای طبیعی اخیر را نشان می‌دهد که برای نقشه‌برداران بشردوستانه جالب است. همچنین، بسیاری از آمارهای متنوع را برای تجزیه و تحلیل چگونگی نقشه‌کشی و به‌روز بودن مکان‌ها نشان می‌دهد.</string>
     <string name="quest_lanes_title">این مسیر چند خط عبور برای خودروها دارد؟</string>
     <string name="quest_lanes_answer_noLanes">بدون خط‌کشی خطوط عبور</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">دارای دوربرگردان برای چرخش به چپ دو طرفه می‌باشد
@@ -1531,4 +1525,24 @@
     <string name="quest_charging_station_other_socket">پریز دیگر…</string>
     <string name="quest_charging_station_add_socket">افزودن پریز</string>
     <string name="quest_parking_charge_answer_no_fee">هیچ هزینه‌ای وجود ندارد</string>
+    <string name="quest_lockable_title">آیا می‌توان این را هنگام شارژ قفل کرد؟</string>
+    <string name="quest_leave_new_note_description_disable">در عوض، می‌توانید همهٔ کوئست‌های این نوع را غیرفعال کنید. این را می‌توان دوباره در تنظیمات تغییر داد.</string>
+    <string name="quest_leave_new_note_disable_quest">غیرفعال کردن همه</string>
+    <string name="quest_disable_confirmation_title">آیا مطمئن هستید که می‌خواهید همهٔ کوئست‌های این نوع را غیرفعال کنید؟</string>
+    <string name="zoom_buttons_show_default">در صفحه‌های بزرگ</string>
+    <string name="zoom_buttons_show_always">همیشه</string>
+    <string name="zoom_buttons_show_never">هرگز</string>
+    <string name="quest_cycleway_direction_title">آیا تابلو نشان می‌دهد که دوچرخه‌سواری در اینجا دوطرفه است؟ اگر نه، دوچرخه‌سواران در کدام جهت می‌روند؟</string>
+    <string name="default_disabled_msg_sign_at_next_intersection">این نوع کوئست به‌طور پیش‌فرض غیرفعال است زیرا کاربر ممکن است لازم باشد تا تقاطع بعدی پیاده برود تا آن تابلو را ببیند، و این ممکن است کمی دور باشد.</string>
+    <string name="quest_level_hint">مکان‌هایی که در همان سطح هستند برجسته شده‌اند؛ آن‌ها را با محیط اطراف خود مقایسه کنید تا سطح درست را پیدا کنید. چند سطح را جابه‌جا کنید و متوجه می‌شوید.</string>
+    <string name="quest_buildingType_status">وضعیت</string>
+    <string name="quest_buildingType_status_description">ساختمان در حال حاضر استفاده نمی‌شود</string>
+    <string name="quest_buildingType_disused">بلااستفاده</string>
+    <string name="quest_buildingType_disused_description">ساختمان خالی</string>
+    <string name="unit_months">ماه‌ها</string>
+    <string name="unit_month">ماه</string>
+    <string name="quest_surface_value_metal_grid">شبکه فلزی</string>
+    <string name="overlay_buildings_different_current_use2">کاربری فعلی با کاربری اصلی متفاوت است</string>
+    <string name="overlay_buildings_original_use">ساخته‌شده به‌عنوان…</string>
+    <string name="overlay_buildings_current_use">اکنون…</string>
 </resources>

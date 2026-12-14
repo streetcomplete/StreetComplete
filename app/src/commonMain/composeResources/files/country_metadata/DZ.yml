@@ -1,6 +1,6 @@
 # Do not edit. Data is from res/country/metadata and https://github.com/streetcomplete/countrymetadata
 additionalStreetsignLanguages: [en]
-atmOperators: [Algérie Poste, بريد الجزائر, BNP Paribas, Société Générale, CPA القرض الشعبي الجزائري, BNA, BEA, BDL, CPA, CNEP, BADR Banque, Algérie poste, Algerie Poste]
+atmOperators: [Algérie Poste, بريد الجزائر, BNP Paribas, CPA القرض الشعبي الجزائري, Société Générale, BNA, BEA, BDL, Algérie poste, CPA, CNEP, BADR Banque, Algerie Poste]
 domesticSocketTypes: [typef, typec]
 mobileCountryCode: 603
 noParkingSignStyle: vienna

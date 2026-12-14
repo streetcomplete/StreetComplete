@@ -158,7 +158,7 @@ A información engadida inclúese de xeito directo no OpenStreetMap no teu nome 
     <string name="quest_sport_ice_hockey">Hóckey sobre xeo</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rugbi</string>
-    <string name="quest_select_hint">Escolle:</string>
+    <string name="quest_select_hint">Escolle</string>
     <string name="quest_sport_manySports_confirmation_description">A pista deseñouse para estos deportes (hai marcas no chan e equipamento) ou é unha pista de propósito xeral para calquera tipo de xogo?</string>
     <string name="quest_manySports_confirmation_specific">Específico para eses deportes</string>
     <string name="quest_manySports_confirmation_generic">De propósito xeral</string>
@@ -363,7 +363,6 @@ Se non hai sinais ó longo de toda a rúa á que pertence o treito escollido, em
     <string name="quest_generic_item_invalid_value">Por favor, escolle un valor máis preciso.</string>
     <string name="quest_buildingType_answer_multiple_types">Ten múltiples obxectivos</string>
     <string name="quest_buildingType_answer_multiple_types_description">Escolle soamente o obxectivo principal deste edificio. Por ex. se hai unha tenda no andar baixo con apartamentos enriba, segue sendo de xeito principal un edificio de apartamentos.</string>
-    <string name="quest_buildingType_answer_construction_site">Aínda esta en construción</string>
     <string name="quest_buildingType_residential">Residencial</string>
     <string name="quest_buildingType_residential_description">edificio habitábel</string>
     <string name="quest_buildingType_house">Casa</string>
@@ -588,7 +587,6 @@ Finalmente, lembra coidares de ti mesmo: presta atención ao que tes ao teu redo
     <string name="link_welcome_mat_description">Información xeral sobre o OpenStreetMap e como traballar co OSM como organización</string>
     <string name="link_mapillary_description">Un servizo e unha aplicación para compartir imaxes a nivel de rúa, con permiso explícito para empregalas para contribuír no OSM</string>
     <string name="link_openstreetcam_description">Un servizo e unha aplicación para compartir imaxes a nivel de rúa, con permiso explícito para empregalas para contribuír no OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Navegación paso a paso para usuarios de cadeiras de rodas</string>
     <string name="link_nominatim_description">O xeocodificador para datos do OSM, empregado por moitos otros servizos</string>
     <string name="link_city_roads_description">Renderiza todas as estradas dunha cidade, para imprimir en camisolas, cuncas, …</string>
     <string name="link_myosmatic_description">Xera mapas de cidades imprimíbeis nuns sinxelos pasos, de xeito opcional cun directorio de rúas</string>
@@ -596,7 +594,6 @@ Finalmente, lembra coidares de ti mesmo: presta atención ao que tes ao teu redo
     <string name="link_show_me_the_way_description">Ollar as edicións do OSM en tempo real</string>
     <string name="link_osrm_description">O motor de enrutamento máis rápido</string>
     <string name="link_openrouteservice_description">Enrutamento para unha variedade de vehículos e a pé, cada un con preferencias.  Tamén pode amosar isocronas (área accesíbel en X minutos dende un punto de partida).</string>
-    <string name="link_osm_haiku_description">Empregando datos do OSM para xerar un haiku (un xeito de poesía xaponesa)</string>
     <string name="link_openinframap_description">Un mapa que amosa a infraestrutura de enerxía, telecomunicacións, gas e petróleo</string>
     <string name="link_openorienteeringmap_description">Crea mapas imprimíbeis para o deporte de orientación</string>
     <string name="link_openstreetbrowser_description">Un mapa para explorar os elementos do mapa do OpenStreetMap por categorías</string>
@@ -711,13 +708,10 @@ logros</string>
     <string name="pref_title_sync2">Subir respostas de xeito automático</string>
     <string name="open_url">Abrir URL</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Histórico</string>
-    <string name="quest_buildingType_historic_description">edificio de valor histórico, construído para un propósito descoñecido ou pouco claro</string>
     <string name="quest_buildingType_abandoned">Abandonado</string>
     <string name="quest_buildingType_abandoned_description">edificio en desuso cuxa función ou propósito orixinal é descoñecido</string>
     <string name="quest_buildingType_ruins">Ruínas</string>
     <string name="quest_buildingType_ruins_description">edificio abandonado, en ruinas e inidentificable</string>
-    <string name="link_disaster_ninja_description">Mapa que amosa desastres naturais recentes, interesante para os cartógrafos humanitarios. Tamén amosa moitas estatísticas interesantes para analizar que tan ben cartografados e actualizados están os lugares.</string>
     <string name="quest_lanes_title">Cantos carrís para vehículos ten esta estrada?</string>
     <string name="quest_lanes_answer_noLanes">Carrís sen marcar</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Ten un carril central bidireccional para xirar á esquerda</string>

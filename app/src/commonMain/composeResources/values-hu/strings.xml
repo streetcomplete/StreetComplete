@@ -158,7 +158,7 @@ A megadott adatok közvetlenül az OpenStreetMapre kerülnek a nevedben, ehhez n
     <string name="quest_sport_ice_hockey">Jégkorong</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rögbi</string>
-    <string name="quest_select_hint">Válassz:</string>
+    <string name="quest_select_hint">Válassz</string>
     <string name="quest_sport_manySports_confirmation_description">Ezen a sportpályán kifejezetten ezeket a sportágakat lehet űzni (fel vannak festve a jelzések és van hozzájuk felszerelés) vagy ez egy általános célú sportpálya mindenféle sportághoz?</string>
     <string name="quest_manySports_confirmation_specific">Kifejezetten ezeket</string>
     <string name="quest_manySports_confirmation_generic">Általános célú</string>
@@ -363,7 +363,6 @@ A „részben” azt jelenti, hogy kerekesszékkel ugyan be lehet menni és lehe
     <string name="quest_generic_item_invalid_value">Kérjük, válassz konkrétabb értéket.</string>
     <string name="quest_buildingType_answer_multiple_types">Többcélú</string>
     <string name="quest_buildingType_answer_multiple_types_description">Jelöld ki az épület elsődleges rendeltetését. Ha például a földszinten egy üzlet van, fölötte pedig lakások, attól még az inkább egy társasház.</string>
-    <string name="quest_buildingType_answer_construction_site">Még építés alatt áll</string>
     <string name="quest_buildingType_residential">Lakóépület</string>
     <string name="quest_buildingType_residential_description">olyan épület, amelyben emberek laknak</string>
     <string name="quest_buildingType_house">Családi ház</string>
@@ -587,7 +586,6 @@ Végezetül, légy óvatos: figyelj a környezetedre, és ne lépj magánterüle
     <string name="link_welcome_mat_description">Általános információk az OpenStreetMappel kapcsolatban és hogy miként tudod az OpenStreetMapet felhasználni szervezetként</string>
     <string name="link_mapillary_description">Egy szolgáltatás és app utcaszintű fényképekre, amelyekre engedélyünk van, hogy felhasználhatjuk az OSM szerkesztése során</string>
     <string name="link_openstreetcam_description">Egy szolgáltatás és app utcaszintű fényképekre, amelyekre engedélyünk van, hogy felhasználhatjuk az OSM szerkesztése során</string>
-    <string name="link_openrouteservice_wheelchair_description">Részletes navigáció kerekesszékes felhasználók számára</string>
     <string name="link_nominatim_description">Címkereső az OSM adatokhoz, számos más szolgáltatás is használja</string>
     <string name="link_city_roads_description">Egy város összes útjának kinyomtatása, pólókra, bögrékre, …</string>
     <string name="link_myosmatic_description">Nyomtatható térkép hozható létre néhány egyszerű lépéssel, opcionálisan utcanévjegyzékkel együtt</string>
@@ -595,7 +593,6 @@ Végezetül, légy óvatos: figyelj a környezetedre, és ne lépj magánterüle
     <string name="link_show_me_the_way_description">Figyeld az OpenStreetMap-szerkesztéseket valós időben</string>
     <string name="link_osrm_description">A leggyorsabb útvonaltervező</string>
     <string name="link_openrouteservice_description">Útvonaltervező számos járműtípushoz és gyalogosok számára, különféle beállításokkal. Izokrón térképet is tud készíteni (adott pontról adott idő alatt elérhető terület).</string>
-    <string name="link_osm_haiku_description">OSM adatok alapján haikut ír (egy japán versforma)</string>
     <string name="link_openinframap_description">Térkép, amely az elektromos, telekommunikációs, gáz- és olajinfrastruktúrát jeleníti meg</string>
     <string name="link_openorienteeringmap_description">Nyomtatható tájfutótérképet tud készíteni</string>
     <string name="link_openstreetbrowser_description">Térkép, amelyen az OpenStreetMap térképadatok kategóriák szerint böngészhetők</string>
@@ -712,13 +709,10 @@ szintje</string>
     <string name="pref_title_sync2">Válaszok automatikus feltöltése</string>
     <string name="open_url">URL megnyitása</string>
     <string name="quest_buildingType_silo">Siló</string>
-    <string name="quest_buildingType_historic">Történelmi</string>
-    <string name="quest_buildingType_historic_description">történelmi értékkel bíró épület, eredeti rendeltetése már nem ismert</string>
     <string name="quest_buildingType_abandoned">Elhagyatott</string>
     <string name="quest_buildingType_abandoned_description">használaton kívüli épület, aminek az eredeti funkciója vagy rendeltetése ismeretlen</string>
     <string name="quest_buildingType_ruins">Romos</string>
     <string name="quest_buildingType_ruins_description">elhagyatott, romos és beazonosíthatatlan épület</string>
-    <string name="link_disaster_ninja_description">Térkép, amely megjeleníti a közelmúltbéli természeti katasztrófákat, hasznos információt szolgáltatva a humanitárius térképezőknek. Valamint számos érdekes statisztikát is megjelenít arról, hogy mennyire feltérképezettek és naprakészek az egyes helyek.</string>
     <string name="quest_lanes_title">Hány forgalmi sávos ez az út?</string>
     <string name="quest_lanes_answer_noLanes">Nincsenek felfestve sávok</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Kétirányú balra kanyarodó sávval rendelkezik (USA és Kanada)</string>

@@ -7,144 +7,145 @@
         },
         "address": {
           "name": "Indirizzo",
-          "terms": ["numero civico", "indirizzo", "cap", "città", "località", "luogo"]
+          "terms": ["numero civico", "indirizzo", "via", "strada", "piazza", "cap", "codice postale", "città", "comune", "località", "luogo", "sede", "ubicazione", "frazione"]
         },
         "advertising": {
           "name": "Dispositivo pubblicitario",
-          "terms": ["schermo pubblicitario", "bandiera", "insegna al neon", "segno"]
+          "terms": ["schermo pubblicitario", "bandiera", "insegna al neon", "cartello pubblicitario"]
         },
         "advertising/billboard": {
           "name": "Cartellone pubblicitario",
-          "terms": ["pubblicità", "cartellone", "promozione", "propaganda", "réclame", "manifesto"]
+          "terms": ["pubblicità", "cartellone", "annuncio", "spam", "tabellone", "affissione", "poster", "promozione", "propaganda", "reclame", "manifesto", "inserzione"]
         },
         "advertising/board": {
           "name": "Bacheca",
-          "terms": ["annuncio", "pubblicità", "annunci", "lavagna", "bacheca", "bacheca di sughero", "volantini", "cartello", "spam", "lavagna bianca"]
+          "terms": ["annuncio", "pubblicità", "annunci", "lavagna", "bacheca", "bacheca di sughero", "volantini", "cartello", "spam", "lavagna bianca", "avvisi", "tabellone", "albo", "pannello", "affissioni", "comunicazioni"]
         },
         "advertising/column": {
           "name": "Espositore pubblicitario cilindrico",
-          "terms": ["espositore pubblicitario", "espositori", "cilindro", "cilindrico", "pubblicità", "cartellone", "totem"]
+          "terms": ["espositore pubblicitario", "espositori", "cilindro", "cilindrico", "pubblicità", "totem", "colonna", "affissioni", "manifesti", "locandine", "poster", "annunci", "reclame", "pilastro", "morris", "litfass", "spam"]
         },
         "advertising/poster_box": {
-          "name": "Scatola per poster",
-          "terms": ["annuncio", "pubblicità", "spam"]
+          "name": "Teca per poster",
+          "terms": ["mupi", "city light", "bacheca pubblicitaria", "cassonetto luminoso", "quadro luminoso", "pannello luminoso", "tabellone pubblicitario", "spazio affissioni", "vetrina pubblicitaria", "espositore luminoso", "teca pubblicitaria", "cartellone bifacciale", "manifesto illuminato", "locandina luminosa"]
         },
         "advertising/sign": {
-          "name": "Cartellone pubblicitario"
+          "name": "Insegna",
+          "terms": ["lightbox", "stand informativo", "luminoso", "negozio", "logo", "attività", "ingresso", "nome", "azienda", "entrata", "insegna pubblicitaria", "insegna luminosa", "insegna commerciale", "insegna d'esercizio", "marchio"]
         },
         "advertising/totem": {
           "name": "Totem pubblicitario",
-          "terms": ["espositore pubblicitario", "espositori", "cilindro", "cilindrico", "pubblicità", "cartellone", "totem"]
+          "terms": ["espositore pubblicitario", "pubblicità", "totem", "monolite", "stele pubblicitaria", "pilone pubblicitario", "colonna pubblicitaria", "torre pubblicitaria", "insegna verticale", "insegna a palo", "insegna autoportante", "cartello prezzi", "tabellone prezzi", "display prezzi", "pannello su palo", "espositore verticale", "cippo pubblicitario", "prezzario carburanti"]
         },
         "aerialway": {
-          "name": "Caratteristiche del trasporto a fune"
+          "name": "Elemento del trasporto a fune"
         },
         "aerialway/cable_car": {
           "name": "Funivia",
-          "terms": ["tramvia", "tranvia"]
+          "terms": ["tramvia", "tranvia", "teleferica", "funicolare aerea", "impianto a fune", "impianto di risalita", "trasporto a fune", "skyway", "cable car", "impianto sciistico"]
         },
         "aerialway/chair_lift": {
           "name": "Seggiovia",
-          "terms": ["seggiovia"]
+          "terms": ["chairlift", "impianto di risalita", "impianto sciistico", "seggiolino"]
         },
         "aerialway/drag_lift": {
           "name": "Sciovia",
-          "terms": ["sci", "teleferica", "skilift", "lift"]
+          "terms": ["sci", "skilift", "lift", "ancora", "gancio", "poma", "baby lift", "drag lift", "impianto di risalita", "impianto sciistico", "traino sciatori"]
         },
         "aerialway/gondola": {
           "name": "Cabinovia",
-          "terms": ["cabinovia", "ovovia"]
+          "terms": ["cabinovia", "ovovia", "telecabina", "ovetti", "funitel", "bidonvia", "impianto di risalita", "impianto sciistico"]
         },
         "aerialway/goods": {
           "name": "Teleferica",
-          "terms": ["funivia", "cavo", "gru", "merci"]
+          "terms": ["funivia merci", "filo a sbalzo", "palorcio", "blondin", "gru a cavo", "montacarichi aereo", "trasporto materiali", "trasporto legname", "esbosco", "carrello a fune", "impianto a fune"]
         },
         "aerialway/j-bar": {
-          "name": "Ski-lift",
-          "terms": ["trascinamento", "sci", "snowboard", "cavo di superficie", "jbar"]
+          "name": "Sciovia a J",
+          "terms": ["sci", "snowboard", "skilift", "ski lift", "j-bar", "j bar", "gancio a j", "barra a j", "ancora singola", "ancora monoposto", "traino sciatori", "drag lift", "impianto di risalita", "impianto sciistico"]
         },
         "aerialway/magic_carpet": {
           "name": "Tapis roulant",
-          "terms": ["tappeto", "scorrevole", "mobile", "magico", "cintura", "cinghia", "nastro", "snowboard", "superficie", "trasportatore"]
+          "terms": ["tappeto scorrevole", "tappeto mobile", "tappeto magico", "tappeto sci", "nastro trasportatore", "risalita bambini", "risalita bimbi", "baby lift", "risalita principianti", "impianto di risalita", "impianto sciistico", "impianto di superficie", "cintura", "cinghia", "snowboard"]
         },
         "aerialway/mixed_lift": {
           "name": "Seggio-cabinovia",
-          "terms": ["seggiovia", "cabinovia", "telecombi", "telemix"]
+          "terms": ["seggiocabinovia", "cabinoseggiovia", "telecombi", "telemix", "chondola", "impianto misto", "impianto combinato", "impianto ibrido", "impianto di risalita", "impianto sciistico", "ovovia mista", "mixed lift", "hybrid lift"]
         },
         "aerialway/platter": {
-          "name": "Skilift",
-          "terms": ["skylift", "sciovia", "skilift"]
+          "name": "Sciovia a piattello",
+          "terms": ["skilift a piattello", "sciovia a piattello", "ski lift monoposto", "skilift a disco", "poma", "teleski", "piattelli"]
         },
         "aerialway/pylon": {
           "name": "Pilone di trasporto a fune",
-          "terms": ["pilone", "palone", "traliccio"]
+          "terms": ["palone", "pilone funivia", "sostegno di linea", "sostegno funivia", "traliccio funivia", "palo seggiovia", "palo skilift", "torre funivia"]
         },
         "aerialway/rope_tow": {
           "name": "Manovia",
-          "terms": ["manovia"]
+          "terms": ["telecorda", "sciovia a fune bassa", "skilift a fune bassa", "ski lift a fune bassa", "traino a fune"]
         },
         "aerialway/t-bar": {
-          "name": "Ski-lift ad àncora",
-          "terms": ["drag lift", "sci", "cavo di superficie", "tbar"]
+          "name": "Sciovia ad ancora",
+          "terms": ["sciovia ad ancora", "skilift ad ancora", "ski lift ad ancora", "ancoretta", "ancore", "sciovia a t", "skilift a t", "sciovia biposto", "skilift biposto", "skilift doppio", "t-bar"]
         },
         "aerialway/zip_line": {
-          "name": "Teleferica",
-          "terms": ["aereo", "aerea", "volo", "volante", "pista", "corsia", "volpe volante", "vela", "foefie", "fune", "tirolese", "traverso", "zipline", "zip", "corda"]
+          "name": "Zip line",
+          "terms": ["fune aerea", "volpe volante", "vela", "foefie", "tirolese", "zipline", "zip", "corda", "zip-line", "teleferica", "tyrolienne", "carrucola", "volo dell'angelo", "flying fox"]
         },
         "aeroway": {
           "name": "Infrastruttura aeroportuale"
         },
         "aeroway/aerodrome": {
           "name": "Aeroporto",
-          "terms": ["aerodromo", "aerovia", "aeroplano", "aeroporto", "jet", "aereo"]
+          "terms": ["aerodromo", "aerovia", "aeroplano", "aeroporto", "jet", "aereo", "aviosuperficie", "campo di volo", "scalo aereo", "aeroscalo", "base aerea", "idroscalo", "aeroclub", "aviazione", "voli"]
         },
         "aeroway/apron": {
           "name": "Parcheggio per aeromobili",
-          "terms": ["parcheggio aeromobili", "linea di volo", "hardstand", "rampa", "asfalto", "taxiway"]
+          "terms": ["parcheggio aeromobili", "linea di volo", "hardstand", "taxiway", "piazzale aeromobili", "piazzale aerei", "piazzale aeroportuale", "piazzale di sosta", "parcheggio aerei", "area di stazionamento", "sosta aerei", "rampa aerei", "apron", "tarmac"]
         },
         "aeroway/gate": {
           "name": "Gate aeroportuale",
-          "terms": ["gate dell'aeroporto", "uscita", "cancello", "imbarco", "aeroporto", "varco"]
+          "terms": ["gate dell'aeroporto", "gate d'imbarco", "porta d'imbarco", "uscita d'imbarco", "varco d'imbarco", "sala d'imbarco", "cancello d'imbarco", "imbarco aereo", "imbarco passeggeri", "boarding gate"]
         },
         "aeroway/hangar": {
           "name": "Hangar",
-          "terms": ["hangar", "angar", "aviorimessa", "aerorimessa", "rimessa", "capannone"]
+          "terms": ["hangar", "angar", "aviorimessa", "aerorimessa", "rimessa aerei", "rimessa aeromobili", "rimessa elicotteri", "rimessa dirigibili", "ricovero aerei", "ricovero aeromobili", "deposito aerei", "capannone aerei", "capannone aeroportuale", "officina aerei", "manutenzione aerei", "shelter aerei"]
         },
         "aeroway/helipad": {
           "name": "Elisuperficie",
-          "terms": ["elicottero", "elisuperficie", "eliporto"]
+          "terms": ["elicottero", "elisuperficie", "eliporto", "elipista", "eliscalo", "helipad", "piazzola elicotteri", "piazzola elisoccorso", "piattaforma elicotteri", "atterraggio elicotteri", "pista elicotteri", "base elisoccorso"]
         },
         "aeroway/holding_position": {
-          "name": "Circuito di attesa per aeromobili",
-          "terms": ["posizione di attesa dell'aeromobile", "parcheggio aeremobile", "area parcheggio aerei"]
+          "name": "Punto di attesa per aeromobili",
+          "terms": ["punto di attesa pista", "punto attesa", "posizione di attesa", "linea di attesa", "attesa aeromobili", "attesa aerei", "attesa rullaggio", "attesa ils", "punto di arresto", "barra di arresto", "holding position", "holding point", "stop bar"]
         },
         "aeroway/jet_bridge": {
           "name": "Manicotto d’imbarco",
-          "terms": ["pontile", "passerella", "imbarco", "manicotto", "passeggeri", "portale", "connettore", "gate"]
+          "terms": ["passeggeri", "connettore d'imbarco", "finger", "pontile d'imbarco", "passerella d'imbarco", "manicotto d'imbarco", "tunnel d'imbarco", "ponte d'imbarco", "corridoio d'imbarco", "braccio d'imbarco", "passerella telescopica", "manicotto telescopico", "pontile mobile"]
         },
         "aeroway/parking_position": {
-          "name": "Posizione di parcheggio per aeromobili",
-          "terms": ["posizione di parcheggio dell'aeromobile"]
+          "name": "Postazione di parcheggio per aeromobili",
+          "terms": ["piazzola aerei", "piazzola aeromobili", "stand aerei", "stand aeromobili", "parcheggio aerei", "parcheggio aeromobili", "stallo aerei", "stallo aeromobili", "sosta aerei", "sosta aeromobili", "posto aereo", "baia aerei"]
         },
         "aeroway/runway": {
           "name": "Pista di decollo/atterraggio",
-          "terms": ["pista di atterraggio"]
+          "terms": ["pista di atterraggio", "pista di decollo", "pista aeroportuale", "pista per aerei", "pista d'atterraggio", "pista d'involo", "striscia di atterraggio", "runway", "elipista"]
         },
         "aeroway/spaceport": {
           "name": "Spazioporto",
-          "terms": ["cosmodromo", "centro di lancio di razzi", "complesso di lancio di razzi", "sito di lancio di razzi", "raggio di razzi", "porto spaziale'"]
+          "terms": ["cosmodromo", "centro di lancio di razzi", "complesso di lancio di razzi", "sito di lancio di razzi", "base di lancio", "centro spaziale", "poligono spaziale", "rampa di lancio", "base missilistica", "stazione di lancio", "centro di lancio", "aerospazioporto"]
         },
         "aeroway/taxiway": {
           "name": "Pista di rullaggio",
-          "terms": ["rullaggio", "pista", "aeroporto", "manovra"]
+          "terms": ["pista di rullaggio", "via di rullaggio", "raccordo aeroportuale", "corsia di rullaggio", "taxiway", "raccordo di rullaggio", "area di manovra aeroportuale"]
         },
         "aeroway/terminal": {
           "name": "Terminal aeroportuale",
-          "terms": ["aeroporto", "aerodromo"]
+          "terms": ["aeroporto", "aerodromo", "terminal aeroportuale", "terminal passeggeri", "edificio passeggeri", "stazione aeroportuale", "terminal partenze", "terminal arrivi", "terminal aereo", "terminale", "aerostazione", "area imbarchi", "check-in"]
         },
         "aeroway/windsock": {
           "name": "Manica a vento",
-          "terms": ["manica", "vento", "anemoscopio", "anemometro", "aria", "velocità", "direzione"]
+          "terms": ["anemoscopio", "anemometro", "manica a vento", "indicatore del vento", "segnalatore del vento", "cono a vento", "cono del vento", "calza a vento", "banderuola segnavento", "segnavento", "indicatore direzione vento", "palo segnavento", "indicatore velocità vento"]
         },
         "allotments/plot": {
           "name": "Orto pubblico",
@@ -174,7 +175,8 @@
           "terms": ["atm", "sportello automatico", "automated teller machine"]
         },
         "amenity/baking_oven": {
-          "name": "Forno"
+          "name": "Forno",
+          "terms": ["forno a cupola", "forno ad alveare", "pane", "forno in argilla", "forno di terra", "forno a legna", "forno in muratura", "forno per pizza", "forno tabun", "cottura", "fuoco", "calore", "cucina"]
         },
         "amenity/bank": {
           "name": "Banca",
@@ -190,7 +192,7 @@
         },
         "amenity/bbq": {
           "name": "Barbecue / Griglia",
-          "aliases": ["Barbecue", "Griglia", "Barbeque"]
+          "terms": ["barbeque", "bbq", "grill", "girarrosto", "grigliata", "carne ai ferri", "carne alla brace", "spiedo", "fossa", "forno metallico", "legna", "carbonella"]
         },
         "amenity/bench": {
           "name": "Panchina",
@@ -222,7 +224,8 @@
           "terms": ["riparazione", "biciclette", "meccanico", "bici", "cicli"]
         },
         "amenity/bicycle_wash": {
-          "name": "Lavaggio biciclette"
+          "name": "Lavaggio biciclette",
+          "terms": ["bicilavaggio", "bici", "velocipede", "bicicletta", "mountain bike", "lavabici", "macchina automatica per il lavaggio della bicicletta", "stazione di pulizia", "cyclewash"]
         },
         "amenity/biergarten": {
           "name": "Biergarten",
@@ -258,7 +261,8 @@
           "terms": ["americano", "napoletano", "tazzina", "moka", "caffè", "filtro", "cappuccino", "cacao", "cafe", "caffelatte", "macchiato", "latte", "espresso"]
         },
         "amenity/cafe/teahouse": {
-          "name": "Casa da tè"
+          "name": "Casa da tè",
+          "terms": ["sala da tè", "tè nero", "tè verde", "bevande calde", "tè oolong", "tè", "bevanda al tè", "tè bianco", "tè giallo", "the", "thè", "bevanda", "infuso", "decotto", "tisana"]
         },
         "amenity/car_pooling": {
           "name": "Stazione per il Car Pooling",
@@ -291,7 +295,7 @@
         },
         "amenity/childcare": {
           "name": "Asilo nido / Assistenza all'infanzia",
-          "aliases": ["Asilo nido", "Servizi per l'infanzia"]
+          "terms": ["servizi per l'infanzia", "nido d'infanzia", "struttura educativa per bambini", "nido in famiglia"]
         },
         "amenity/cinema": {
           "name": "Cinema",
@@ -325,6 +329,10 @@
           "name": "Centro sociale",
           "terms": ["evento", "sala", "sala comune", "salone", "polivalente"]
         },
+        "amenity/community_centre/chitalishte_BG": {
+          "name": "Čitalište",
+          "terms": ["sala di lettura", "bulgaria", "edificio pubblico multifunzionale", "centro di aggregazione", "biblioteca", "teatro", "luogo di lettura", "centro comunitario", "sala comunitaria"]
+        },
         "amenity/community_centre/club_home": {
           "name": "Sede di club",
           "terms": ["club", "sede"]
@@ -332,6 +340,12 @@
         "amenity/community_centre/community_hall": {
           "name": "Sala comunitaria",
           "terms": ["sala comune", "salone comunitario", "salone comune"]
+        },
+        "amenity/community_centre/cultural_centre": {
+          "name": "Centro culturale"
+        },
+        "amenity/community_centre/family_centre": {
+          "name": "Centro per le famiglie"
         },
         "amenity/community_centre/lgbtq": {
           "name": "Centro sociale LGBTQ+",
@@ -400,6 +414,9 @@
         "amenity/doctors/general": {
           "name": "Medico di base",
           "terms": ["gp", "medico di famiglia"]
+        },
+        "amenity/doctors/gynaecology": {
+          "name": "Ginecologo / Ostetrico"
         },
         "amenity/doctors/haematology": {
           "name": "Ematologo",
@@ -633,6 +650,9 @@
         "amenity/kitchen": {
           "name": "Cucina comune"
         },
+        "amenity/kneipp_water_cure": {
+          "name": "Impianto Kneipp"
+        },
         "amenity/lavoir": {
           "name": "Lavatoio",
           "terms": ["lavatoio", "lavanderia", "abiti", "pulizia", "risciacquo"]
@@ -727,8 +747,8 @@
           "terms": ["parcheggio disabili", "disabili", "sedia a rotelle", "stallo"]
         },
         "amenity/parking_surface": {
-          "name": "Parcheggio a raso",
-          "aliases": ["Parcheggio di superficie", "Parcheggio all'aperto", "Parcheggio per macchine", "Parcheggio per automobili", "Parcheggio per veicoli"]
+          "name": "Area di parcheggio all'aperto",
+          "terms": ["superficie", "raso", "parcheggio", "area"]
         },
         "amenity/payment_centre": {
           "name": "Centro per i pagamenti",
@@ -763,7 +783,7 @@
           "terms": ["sala del regno", "testimoni di geova", "geova", "jw"]
         },
         "amenity/place_of_worship/christian/la_luz_del_mundo": {
-          "name": "Tempio La luz del mundo"
+          "name": "Luogo di culto La luz del mundo"
         },
         "amenity/place_of_worship/christian/quaker": {
           "name": "Casa di incontro degli Amici Quaccheri"
@@ -775,6 +795,10 @@
         "amenity/place_of_worship/jewish": {
           "name": "Sinagoga ebraica",
           "terms": ["ebreo", "ebrea", "sinagoga", "ebraismo", "sionismo"]
+        },
+        "amenity/place_of_worship/multifaith": {
+          "name": "Luogo di culto multireligioso",
+          "terms": ["multireligione", "multireligioso"]
         },
         "amenity/place_of_worship/muslim": {
           "name": "Moschea musulmana",
@@ -905,6 +929,9 @@
           "name": "Ristorante greco",
           "terms": ["bar", "colazione", "caffè", "mensa", "cena", "locale", "drivein", "grigliata", "pranzo", "tavolo", "gyros", "pitas", "olive", "greco", "feta", "ellenico"]
         },
+        "amenity/restaurant/hotpot": {
+          "name": "Ristorante hot pot"
+        },
         "amenity/restaurant/indian": {
           "name": "Ristorante indiano",
           "terms": ["bar", "colazione", "cena", "locale", "drivein", "mangiare", "cibo", "grigliata", "pranzo", "tavolo", "curry", "tikka", "masala", "tandoori", "indiano"]
@@ -981,6 +1008,9 @@
         "amenity/shelter/public_transport": {
           "name": "Pensilina per fermata bus"
         },
+        "amenity/shelter/sun_shelter": {
+          "name": "Struttura parasole"
+        },
         "amenity/shower": {
           "name": "Doccia",
           "terms": ["docce", "doccia", "doccia calda", "doccia fredda", "doccia pubblica"]
@@ -1002,6 +1032,9 @@
         },
         "amenity/social_facility/assisted_living": {
           "name": "Residenza sanitaria assistenziale per anziani"
+        },
+        "amenity/social_facility/day_care": {
+          "name": "Centro socio-assistenziale diurno"
         },
         "amenity/social_facility/food_bank": {
           "name": "Banco alimentare",
@@ -1179,6 +1212,9 @@
           "name": "Distributore automatico di snack",
           "terms": ["distributore automatico", "macchinetta", "snack", "cibo"]
         },
+        "amenity/vending_machine/fuel": {
+          "name": "Distributore automatico di carburante"
+        },
         "amenity/vending_machine/ice_cream": {
           "name": "Macchinetta del gelato",
           "terms": ["gelato", "cioccolata", "ghiaccoli", "ghiacciato", "vaniglia", "grattachecca", "gelati", "panna", "fragola", "pistacchio"]
@@ -1206,6 +1242,12 @@
         "amenity/vending_machine/stamps": {
           "name": "Macchinetta dei francobolli",
           "terms": ["posta", "spedizione", "invio", "francobollo", "francobolli", "marca da bollo"]
+        },
+        "amenity/vending_machine/sweets": {
+          "name": "Distributore automatico di dolciumi"
+        },
+        "amenity/vending_machine/water": {
+          "name": "Distributore automatico di acqua potabile"
         },
         "amenity/veterinary": {
           "name": "Veterinario",
@@ -1240,8 +1282,17 @@
         "amenity/weighbridge": {
           "name": "Bilancia per camion"
         },
+        "animal/horse_walker": {
+          "name": "Giostra per cavalli"
+        },
         "area": {
           "name": "Area",
+          "relation": {
+            "role_labels": {
+              "inner": "Bordo interno",
+              "outer": "Bordo esterno"
+            }
+          },
           "terms": ["area", "poligono"]
         },
         "area/footway": {
@@ -1579,7 +1630,7 @@
         },
         "building/farm": {
           "name": "Residenza della fattoria",
-          "terms": ["fattoria", "casa del fattore", "casa del contadino", "residenza del contadino", "residenza del fattore", "dimora del contadino", "dimora del fattore", "casa colonica"]
+          "terms": ["casa colonica", "residenza agricola", "fattoria", "casa del contadino", "residenza del contadino", "dimora del contadino"]
         },
         "building/farm_auxiliary": {
           "name": "Edificio della fattoria non abitato",
@@ -1670,6 +1721,9 @@
           "name": "Edificio per negozi",
           "terms": ["edificio commerciale", "commerciale", "negozi", "rivendita", "concessionario"]
         },
+        "building/riding_hall": {
+          "name": "Maneggio coperto"
+        },
         "building/roof": {
           "name": "Tettoia",
           "terms": ["tetto", "pensilina", "copertura", "riparo"]
@@ -1714,6 +1768,9 @@
         "building/temple": {
           "name": "Tempio",
           "terms": ["tempio", "templi", "luogo di preghiera"]
+        },
+        "building/tent": {
+          "name": "Tenda fissa"
         },
         "building/terrace": {
           "name": "Fila di case a schiera"
@@ -2036,6 +2093,9 @@
           "name": "Defibrillatore",
           "terms": ["dae", "defibrillatore", "aed"]
         },
+        "emergency/disaster_response": {
+          "name": "Stazione di risposta alle emergenze"
+        },
         "emergency/fire_alarm": {
           "name": "Box soccorso antincendio",
           "terms": ["antincendio", "pompieri", "fuoco", "incendio", "allarme", "soccorso", "chiamata"]
@@ -2212,6 +2272,12 @@
           "name": "Centro nascita",
           "terms": ["maternità", "bambini", "bebè", "neonati", "nascita", "parto", "travaglio", "gravidanza", "post-partum"]
         },
+        "healthcare/blood_donation": {
+          "name": "Centro di donazione del sangue"
+        },
+        "healthcare/counselling": {
+          "name": "Centro di consulenza sanitaria"
+        },
         "healthcare/dentist/orthodontics": {
           "name": "Ortodontista"
         },
@@ -2289,6 +2355,9 @@
         "highway/crossing/informal": {
           "name": "Attraversamento informale"
         },
+        "highway/crossing/traffic_signals": {
+          "name": "Attraversamento con semaforo"
+        },
         "highway/crossing/uncontrolled": {
           "name": "Attraversamento pedonale segnalato",
           "terms": ["attraversamento", "strisce", "zebra", "pedonale", "pedoni", "piedi", "incrocio", "passaggio"]
@@ -2323,6 +2392,18 @@
         "highway/cycleway/crossing/unmarked": {
           "name": "Attraversamento ciclabile non segnalato",
           "terms": ["percorso", "ciclabile", "pista", "attraversamento", "incrocio", "bicicletta", "bici", "velocipedi", "bike"]
+        },
+        "highway/cycleway/moped_link-NL": {
+          "name": "Percorso per ciclomotori"
+        },
+        "highway/cycleway/traffic_island": {
+          "name": "Isola di rifugio per biciclette"
+        },
+        "highway/cycleway/traffic_island_shared": {
+          "name": "Isola di rifugio ciclopedonale"
+        },
+        "highway/cyclist_waiting_aid": {
+          "name": "Supporto d'attesa per ciclisti"
         },
         "highway/elevator": {
           "name": "Ascensore",
@@ -2383,6 +2464,9 @@
           "name": "Dare la precedenza",
           "terms": ["precedenza", "dare precedenza", "cartello"]
         },
+        "highway/hitchhiking": {
+          "name": "Punto di autostop segnalato"
+        },
         "highway/ladder": {
           "name": "Scala a pioli"
         },
@@ -2402,6 +2486,9 @@
           "name": "Autostrada",
           "terms": ["autostrada"]
         },
+        "highway/motorway_junction": {
+          "name": "Svincolo"
+        },
         "highway/motorway_link": {
           "name": "Svincolo autostradale",
           "terms": ["svincolo", "rampa", "uscita", "autostrada", "ingresso"]
@@ -2419,6 +2506,15 @@
         },
         "highway/path/crossing": {
           "name": "Attraversamento ciclopedonale"
+        },
+        "highway/path/crossing/traffic_signals": {
+          "name": "Attraversamento ciclabile e pedonale semaforizzato"
+        },
+        "highway/path/crossing/uncontrolled": {
+          "name": "Attraversamento ciclabile e pedonale segnalato"
+        },
+        "highway/path/crossing/unmarked": {
+          "name": "Attraversamento ciclabile e pedonale non segnalato"
         },
         "highway/path/informal": {
           "name": "Percorso informale"
@@ -2495,6 +2591,9 @@
         "highway/service/parking_aisle": {
           "name": "Corsia di un parcheggio",
           "terms": ["corsia parcheggio"]
+        },
+        "highway/service_area": {
+          "name": "Area di servizio pavimentata"
         },
         "highway/services": {
           "name": "Area di servizio",
@@ -2629,6 +2728,9 @@
         "historic/memorial/stolperstein-EU": {
           "name": "Pietra d'inciampo"
         },
+        "historic/millstone": {
+          "name": "Macina"
+        },
         "historic/monument": {
           "name": "Monumento",
           "terms": ["monumento"]
@@ -2690,8 +2792,8 @@
           "terms": ["wi-fi", "wifi", "hotspot", "internet", "accesso", "punto", "zona", "wifi libero"]
         },
         "junction": {
-          "name": "Svincolo",
-          "terms": ["svincolo", "uscita"]
+          "name": "Intersezione",
+          "terms": ["svincolo", "uscita", "intersezione", "stop", "precedenza", "quadrivio", "incrocio"]
         },
         "landuse": {
           "name": "Caratteristica di uso del terreno"
@@ -2702,6 +2804,9 @@
         "landuse/aquaculture": {
           "name": "Acquacoltura",
           "terms": ["pesci", "crostacei", "alghe", "gambero", "gamberi", "gamberetti", "aragoste", "maricoltura", "algacoltura", "allevamento", "molluschi", "cozze", "ostriche", "orate"]
+        },
+        "landuse/aquaculture/fish": {
+          "name": "Allevamento ittico / Incubatoio"
         },
         "landuse/brownfield": {
           "name": "Area dismessa"
@@ -2721,6 +2826,9 @@
           "name": "Cantiere",
           "terms": ["scavo", "cantiere", "construction", "costruzione"]
         },
+        "landuse/education": {
+          "name": "Area scolastica"
+        },
         "landuse/farmland": {
           "name": "Terreno agricolo",
           "terms": ["fattoria", "campi", "campo", "agricoltura", "agricolo", "contadino", "campagna"]
@@ -2735,6 +2843,9 @@
         "landuse/forest": {
           "name": "Foresta gestita",
           "terms": ["macchia"]
+        },
+        "landuse/garages": {
+          "name": "Area di autorimesse"
         },
         "landuse/grass": {
           "name": "Prato",
@@ -2880,6 +2991,9 @@
         "leisure/bandstand": {
           "name": "Palco"
         },
+        "leisure/bathing_place": {
+          "name": "Luogo di balneazione"
+        },
         "leisure/beach_resort": {
           "name": "Stabilimento balneare",
           "terms": ["spiaggia", "spiaggia attrezzata", "bagni", "bagno", "stabilimento balneare"]
@@ -2978,6 +3092,9 @@
         "leisure/garden/community": {
           "name": "Orti in concessione",
           "terms": ["orti", "orto", "pubblico", "concessione", "lotto", "orti urbani"]
+        },
+        "leisure/garden/kitchen": {
+          "name": "Orto giardino"
         },
         "leisure/garden/residential": {
           "name": "Giardino residenziale"
@@ -4248,7 +4365,7 @@
           "name": "Tettoia di pannelli fotovoltaici"
         },
         "power/generator/method/photovoltaic/location/roof": {
-          "name": "Solaio di pannelli fotovoltaici"
+          "name": "Pannello fotovoltaico sul tetto"
         },
         "power/generator/source/hydro": {
           "name": "Turbina idraulica",
@@ -4465,6 +4582,10 @@
         },
         "railway": {
           "name": "Elemento ferroviario"
+        },
+        "railway/abandoned": {
+          "name": "Resti visibili di ferrovia",
+          "terms": ["resti", "ferrovia", "visibili"]
         },
         "railway/buffer_stop": {
           "name": "Respingente",
@@ -5512,11 +5633,23 @@
         },
         "type/boundary": {
           "name": "Confine",
-          "terms": ["confine"]
+          "terms": ["confine"],
+          "relation": {
+            "role_labels": {
+              "inner": "Bordo interno",
+              "outer": "Bordo esterno"
+            }
+          }
         },
         "type/boundary/administrative": {
           "name": "Confine amministrativo",
-          "terms": ["confine amministrativo"]
+          "terms": ["confine amministrativo"],
+          "relation": {
+            "role_labels": {
+              "inner": "Bordo interno",
+              "outer": "Bordo esterno"
+            }
+          }
         },
         "type/boundary/protected_area": {
           "name": "Area protetta"
@@ -5536,7 +5669,13 @@
         },
         "type/multipolygon": {
           "name": "Multipoligono",
-          "terms": ["multipoligono"]
+          "terms": ["multipoligono"],
+          "relation": {
+            "role_labels": {
+              "inner": "Bordo interno",
+              "outer": "Bordo esterno"
+            }
+          }
         },
         "type/public_transport/stop_area_group": {
           "name": "Raggruppamento aree di fermata del trasporto pubblico",
@@ -5789,6 +5928,9 @@
           "name": "Stazione ferroviaria",
           "terms": ["stop", "fermata", "transito", "treno", "passeggeri"]
         },
+        "railway/stop": {
+          "name": "Posizione fermata del treno"
+        },
         "office/travel_agent": {
           "name": "Agenzia di viaggi",
           "terms": ["agenzia di viaggi"]
@@ -5855,8 +5997,14 @@
           "name": "Percorso ciclopedonale",
           "terms": ["percorso", "pista", "bicicletta", "ciclopedonale", "ciclabile", "pedonale", "velocipedi", "misto", "promiscuo", "sentiero", "multiuso", "separato"]
         },
+        "highway/path/traffic_island_shared": {
+          "name": "Isola di rifugio ciclopedonale"
+        },
         "highway/path/crossing/informal": {
           "name": "Attraversamento informale"
+        },
+        "highway/path/crossing/marked": {
+          "name": "Attraversamento ciclabile e pedonale segnalato"
         },
         "highway/path/crossing/bicycle_foot": {
           "name": "Attraversamento ciclabile e pedonale",

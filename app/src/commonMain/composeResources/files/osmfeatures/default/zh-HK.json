@@ -6296,6 +6296,10 @@
           "name": "火車站",
           "terms": ["鐵路站建築物"]
         },
+        "railway/stop": {
+          "name": "鐵路列車停靠位置",
+          "terms": ["鐵路列車停靠位置", "鐵路列車停車位置"]
+        },
         "office/travel_agent": {
           "name": "旅行社",
           "terms": ["travel agency", "旅行社"]

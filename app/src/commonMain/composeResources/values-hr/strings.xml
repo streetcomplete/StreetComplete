@@ -158,7 +158,7 @@ Podaci koje unesete se izravno dodaju u OpenStreetMap pod vašim korisničkim im
     <string name="quest_sport_ice_hockey">Hokej na ledu</string>
     <string name="quest_sport_netball">(Netball)</string>
     <string name="quest_sport_rugby">Ragbi</string>
-    <string name="quest_select_hint">Odaberite:</string>
+    <string name="quest_select_hint">Odaberite</string>
     <string name="quest_sport_manySports_confirmation_description">Je li ovo sportsko igralište namijenjeno upravo tim sportovima (prisutne su oznake i oprema) ili kao sportsko igralište opće namjene za sve vrste igara?</string>
     <string name="quest_manySports_confirmation_specific">Konkretno ovi</string>
     <string name="quest_manySports_confirmation_generic">Opće namjene</string>
@@ -363,7 +363,6 @@ Ako duž cijele ulice nema prometnih znakova koji se odnose na istaknuti dio, pr
     <string name="quest_generic_item_invalid_value">Molim, odabirete precizniju vrijednost.</string>
     <string name="quest_buildingType_answer_multiple_types">Ima više primjena</string>
     <string name="quest_buildingType_answer_multiple_types_description">Jednostavno odaberite glavnu svrhu ove zgrade. Npr. ako se u prizemlju nalazi trgovina s apartmanima iznad nje, to je još uvijek uglavnom stambena zgrada.</string>
-    <string name="quest_buildingType_answer_construction_site">Još nije dovršena</string>
     <string name="quest_buildingType_residential">Stanovanje</string>
     <string name="quest_buildingType_residential_description">Stambeni objekt u kojem ljudi žive</string>
     <string name="quest_buildingType_house">Kuća</string>
@@ -588,7 +587,6 @@ Konačno, ne zaboravite paziti na sigurnost: budite svjesni svoje okoline i ne u
     <string name="link_welcome_mat_description">Opće informacije o OpenStreetMap-u i kako kao organizacija raditi s OSM-om</string>
     <string name="link_mapillary_description">Servis i aplikacija za dijeljenje uličnih fotografija mnogih suradnika, s izričitim dopuštenjem da se koriste za doprinos OSM-u</string>
     <string name="link_openstreetcam_description">Servis i aplikacija za dijeljenje uličnih fotografija mnogih suradnika, s izričitim dopuštenjem da se koriste za doprinos OSM-u</string>
-    <string name="link_openrouteservice_wheelchair_description">Navigacija korak po korak za invalidska kolica</string>
     <string name="link_nominatim_description">Geokoder za OSM podatke, kojeg koriste mnoge druge usluge</string>
     <string name="link_city_roads_description">Prikažite sve ceste u gradu, za tisak na majice, šalice,…</string>
     <string name="link_myosmatic_description">Generirajte karte grada za ispis u nekoliko jednostavnih koraka, po želji s katalogom ulica</string>
@@ -596,7 +594,6 @@ Konačno, ne zaboravite paziti na sigurnost: budite svjesni svoje okoline i ne u
     <string name="link_show_me_the_way_description">Gledajte OSM uređivanja kako se događaju u stvarnom vremenu</string>
     <string name="link_osrm_description">Najbrži navigacijski servis</string>
     <string name="link_openrouteservice_description">Navigacija za razna vozila i pješake, svako sa svojim preferencijama. Može pokazati i izokrone (područja dostupna za X minuta od početne točke).</string>
-    <string name="link_osm_haiku_description">Korištenje OSM podataka za generiranje haikua (vrsta japanske poezije)</string>
     <string name="link_openinframap_description">Karta koja prikazuje električnu, telekomunikacijsku, plinsku i naftnu infrastrukturu</string>
     <string name="link_openorienteeringmap_description">Kreirajte i ispišite karte za orijentacijske sportove</string>
     <string name="link_openstreetbrowser_description">Karta za pregledavanje značajki karte OpenStreetMap po kategorijama</string>
@@ -713,13 +710,10 @@ postignuća</string>
     <string name="pref_title_sync2">Automatsko slanje odgovora</string>
     <string name="open_url">Otvori poveznicu</string>
     <string name="quest_buildingType_silo">Silos</string>
-    <string name="quest_buildingType_historic">Povijesna zgrada</string>
-    <string name="quest_buildingType_historic_description">zgrada povijesne važnosti, napravljena za nepoznatu ili nejasnu svrhu</string>
     <string name="quest_buildingType_abandoned">Napuštena zgrada</string>
     <string name="quest_buildingType_abandoned_description">zgrada koja se ne koristi, a čija je izvorna funkcija ili namjena nepoznata</string>
     <string name="quest_buildingType_ruins">Ruševine</string>
     <string name="quest_buildingType_ruins_description">zapuštena i uništena zgrada koju nije moguće identificirati</string>
-    <string name="link_disaster_ninja_description">Karta koja prikazuje nedavne prirodne katastrofe, zanimljiva za kartografe humanitarnih organizacija. Također, prikazuje mnoštvo zanimljivih statističkih podataka za analizu koliko su dobro kartirana i ažurirana mjesta.</string>
     <string name="quest_lanes_title">Koliko automobilskih traka ima ova cesta?</string>
     <string name="quest_lanes_answer_noLanes">Nema označenih traka</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Ima dvosmjernu traku za skretanje lijevo (USA/Kanada)</string>
@@ -1533,4 +1527,14 @@ U suprotnom, možete preuzeti drugu tipkovnicu u trgovini aplikacija. Na Android
     <string name="quest_charging_station_other_socket">Drugačija utičnica…</string>
     <string name="quest_charging_station_add_socket">Dodaj utičnicu</string>
     <string name="quest_parking_charge_answer_no_fee">Nema nikakve naplate</string>
+    <string name="quest_lockable_title">Može li se zaključati tijekom punjenja?</string>
+    <string name="quest_leave_new_note_description_disable">Alternativno, možete onemogućiti sve zadatke ove vrste. Taj odabir se može kasnije promijeniti u postavkama.</string>
+    <string name="quest_leave_new_note_disable_quest">Onemogući sve</string>
+    <string name="quest_disable_confirmation_title">Jeste li sigurni da želite onemogućiti sve zadatke ove vrste?</string>
+    <string name="zoom_buttons_show_default">Na velikim zaslonima</string>
+    <string name="zoom_buttons_show_always">Uvijek</string>
+    <string name="zoom_buttons_show_never">Nikad</string>
+    <string name="quest_cycleway_direction_title">Postoji li ovdje neka oznaka dvosmjernog biciklističkog prometa? Ako ne, u kojem smjeru voze biciklisti?</string>
+    <string name="default_disabled_msg_sign_at_next_intersection">Ova vrsta zadatka je inicijalno onemogućena, jer bi korisnik možda morao prošetati do sljedećeg raskrižja kako bi vidio taj znak, a to bi moglo biti podaleko.</string>
+    <string name="quest_level_hint">Objekti na istom katu su istaknuti na karti; usporedite ih s okolinom kako biste odabrali ispravan kat. Prođite kroz nekoliko katova i shvatit ćete kako to radi.</string>
 </resources>

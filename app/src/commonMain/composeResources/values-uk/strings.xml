@@ -159,7 +159,7 @@
     <string name="quest_sport_ice_hockey">Хокей</string>
     <string name="quest_sport_netball">Нетбол</string>
     <string name="quest_sport_rugby">Регбі</string>
-    <string name="quest_select_hint">Оберіть:</string>
+    <string name="quest_select_hint">Оберіть</string>
     <string name="quest_sport_manySports_confirmation_description">Цей майданчик призначений саме для цих видів спорту (є потрібне маркування і оснащення) чи є загальноцільовим для будь-яких активностей?</string>
     <string name="quest_manySports_confirmation_specific">Для цих видів спорту</string>
     <string name="quest_manySports_confirmation_generic">Загального призначення</string>
@@ -365,7 +365,6 @@
     <string name="quest_buildingType_answer_multiple_types">Має декілька призначень</string>
     <string name="quest_buildingType_answer_multiple_types_description">Виберіть основне призначення цього будинку.
 Тобто: якщо на першому поверсі житлового будинку розташований магазин, це все одно житловий будинок.</string>
-    <string name="quest_buildingType_answer_construction_site">Він все ще будується</string>
     <string name="quest_buildingType_residential">Жила оселя</string>
     <string name="quest_buildingType_residential_description">дім, в якому живуть люди</string>
     <string name="quest_buildingType_house">Дім</string>
@@ -588,7 +587,6 @@
     <string name="link_welcome_mat_description">Загальна інформація про OpenStreetMap та як працювати з OSM, якщо ви представляєте якусь організацію</string>
     <string name="link_mapillary_description">Служба та застосунок для обміну фотографіями вулиць силами спільноти, з явним дозволом використовувати їх для покращення OSM</string>
     <string name="link_openstreetcam_description">Служба та застосунок для обміну фотографіями вулиць силами спільноти, з явним дозволом використовувати їх для покращення OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Покрокова навігація для людей на візках</string>
     <string name="link_nominatim_description">Геокодер для даних OSM, що використовується багатьма іншими службами</string>
     <string name="link_city_roads_description">Рендер всіх доріг міста для друку на футболках, чашках,…</string>
     <string name="link_myosmatic_description">Створює друковані мапи міст у кілька простих кроків, за бажанням і з каталогом вулиць</string>
@@ -596,7 +594,6 @@
     <string name="link_show_me_the_way_description">Подивіться як OSM змінюється в режимі реального часу</string>
     <string name="link_osrm_description">Найшвидший засіб маршрутизації довкола</string>
     <string name="link_openrouteservice_description">Маршрут для різних транспортних засобів і піших, за уподобаннями. Також може показувати ізохрони (область, до якої можна дійти за X хвилин від початкової точки).</string>
-    <string name="link_osm_haiku_description">Використовує дані OSM для створення хайку (форми японської поезії)</string>
     <string name="link_openinframap_description">Мапа, що показує енергетичну, телекомунікаційну, газову та нафтову інфраструктуру</string>
     <string name="link_openorienteeringmap_description">Створює мапи для спортивного орієнтування</string>
     <string name="link_openstreetbrowser_description">Мапа для перегляду можливостей OpenStreetMap за категоріями</string>
@@ -709,13 +706,10 @@
     <string name="pref_title_sync2">Надсилати відповіді автоматично</string>
     <string name="open_url">Відкрити URL</string>
     <string name="quest_buildingType_silo">Силос</string>
-    <string name="quest_buildingType_historic">Історична</string>
-    <string name="quest_buildingType_historic_description">будівля, яка має історичне значення, зведена з невідомою, або незрозумілою метою</string>
     <string name="quest_buildingType_abandoned">Покинута</string>
     <string name="quest_buildingType_abandoned_description">будівля, що не використовується, первісна функція чи мета якої не відома</string>
     <string name="quest_buildingType_ruins">Руїни</string>
     <string name="quest_buildingType_ruins_description">занедбана, зруйнована будівля, яку неможливо визначити</string>
-    <string name="link_disaster_ninja_description">Мапа, що показує нещодавні природні катастрофи, цікава для гуманітарних картографів. Також вона показує багато цікавої статистики, завдяки якій можна проаналізувати як добре замаплене місце або наскільки свіжі дані.</string>
     <string name="quest_lanes_title">Скильки на цій дорозі смуг для авто?</string>
     <string name="quest_lanes_answer_noLanes">Немає розмічених смуг</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Він має подвійну смугу лівого повороту</string>
@@ -1529,4 +1523,14 @@
     <string name="quest_charging_station_other_socket">Інший тип розетки…</string>
     <string name="quest_charging_station_add_socket">Додати розетку</string>
     <string name="quest_parking_charge_answer_no_fee">Плата взагалі відсутня</string>
+    <string name="quest_lockable_title">Чи можна заблокувати це під час заряджання?</string>
+    <string name="quest_leave_new_note_description_disable">Також можна вимкнути всі квести цього типу. Це можна змінити знову в налаштуваннях.</string>
+    <string name="quest_leave_new_note_disable_quest">Вимкнути всі</string>
+    <string name="quest_disable_confirmation_title">Ви впевнені, що хочете вимкнути всі квести цього типу?</string>
+    <string name="zoom_buttons_show_default">На великих екранах</string>
+    <string name="zoom_buttons_show_always">Завжди</string>
+    <string name="zoom_buttons_show_never">Ніколи</string>
+    <string name="quest_cycleway_direction_title">Чи вказує тут якийсь знак на двосторонній рух велосипедів? Якщо ні, то в якому напрямку їдуть велосипедисти?</string>
+    <string name="default_disabled_msg_sign_at_next_intersection">Цей тип квестів за замовчуванням вимкнено, оскільки користувачеві, можливо, доведеться дійти до наступного перехрестя, щоб побачити цей знак, а це може бути далеко.</string>
+    <string name="quest_level_hint">Місця, що знаходяться на одному рівні, виділені; порівняйте їх із оточенням, щоб визначити правильний рівень. Перегляньте кілька рівнів — і ви зрозумієте принцип.</string>
 </resources>

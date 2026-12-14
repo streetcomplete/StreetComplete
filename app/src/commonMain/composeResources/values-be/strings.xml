@@ -159,7 +159,7 @@
     <string name="quest_sport_ice_hockey">Хакей з шайбай</string>
     <string name="quest_sport_netball">Нэтбол</string>
     <string name="quest_sport_rugby">Рэгбі</string>
-    <string name="quest_select_hint">Абраць:</string>
+    <string name="quest_select_hint">Абраць</string>
     <string name="quest_sport_manySports_confirmation_description">Гэта пляцоўка прызначана менавіта для гэтых відаў спорту (прысутнічаюць разметка і абсталяванне) альбо гэта пляцоўка агульнага прызначэння для ўсіх відаў спорту?</string>
     <string name="quest_manySports_confirmation_specific">Выключна гэтых</string>
     <string name="quest_manySports_confirmation_generic">Агульнага прызначэння</string>
@@ -364,7 +364,6 @@
     <string name="quest_generic_item_invalid_value">Калі ласка, абярыце больш канкрэтнае значэнне.</string>
     <string name="quest_buildingType_answer_multiple_types">Шматмэтавы будынак</string>
     <string name="quest_buildingType_answer_multiple_types_description">Проста абярыце асноўнае прызначэнне будынка. Напрыклад, калі ў хаце на першым паверсе ёсць крама, а вышэй размешчаны жылыя паверхі, то ўсё роўна гэта шматкватэрная хата.</string>
-    <string name="quest_buildingType_answer_construction_site">Ён усё яшчэ будуецца</string>
     <string name="quest_buildingType_residential">Жылы дом</string>
     <string name="quest_buildingType_residential_description">будынак, дзе жывуць людзі</string>
     <string name="quest_buildingType_house">Індывідуальны жылы дом</string>
@@ -589,7 +588,6 @@
     <string name="link_welcome_mat_description">Агульная інфармацыя аб OpenStreetMap і аб тым, як працаваць з арганізацыяй OSM</string>
     <string name="link_mapillary_description">Служба і праграма для сумеснага распаўсюджвання вулічных фатаздымкаў, з выразнай згодай на выкарыстанне ў OSM</string>
     <string name="link_openstreetcam_description">Служба і праграма для сумеснага распаўсюджвання вулічных фатаграфій, з выразнай згодай на выкарыстанне ў OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Пакрокавая рух для якія перасоўваюцца на інваліднай калясцы</string>
     <string name="link_nominatim_description">Геакодэр для даных OSM, які выкарыстоўваецца ў многіх іншых службах</string>
     <string name="link_city_roads_description">Адмалёўка схемы дарог горада для друку на футболках, куфлях і т.д.</string>
     <string name="link_myosmatic_description">Простая генерацыя карты горада для друку, у тым ліку з пералікам вуліц</string>
@@ -597,7 +595,6 @@
     <string name="link_show_me_the_way_description">Назірайце за праўкамі OSM у рэальным часе</string>
     <string name="link_osrm_description">Самы хуткi маршрутызатар</string>
     <string name="link_openrouteservice_description">Маршрутызацыя з тонкімі наладамі для пешаходаў і розных відаў транспарту. Таксама можа паказваць ізахроны (месцы, да якіх можна дабрацца з дадзенага пункту за X хвілін).</string>
-    <string name="link_osm_haiku_description">Стварэнне хайку (жанр японскай паэзіі) на аснове даных OSM</string>
     <string name="link_openinframap_description">Карта, якая паказвае інфраструктуру электразабеспячэння, тэлекамунікацый, газу і нафты</string>
     <string name="link_openorienteeringmap_description">Стварэнне папяровых карт для арыентавання на тэрыторыі</string>
     <string name="link_openstreetbrowser_description">Карта для прагляду функцый OpenStreetMap па катэгорыях</string>
@@ -714,13 +711,10 @@
     <string name="pref_title_sync2">Аўтаматычная адпраўка адказаў</string>
     <string name="open_url">Адкрыць URL</string>
     <string name="quest_buildingType_silo">Сiлас</string>
-    <string name="quest_buildingType_historic">Гiстарычны</string>
-    <string name="quest_buildingType_historic_description">будынак гістарычнай каштоўнасці, пабудаваны з невядомай ці невыразнай мэтай</string>
     <string name="quest_buildingType_abandoned">Закiнутае</string>
     <string name="quest_buildingType_abandoned_description">будынак, які не выкарыстоўваецца, першапачатковая функцыя або прызначэнне якога невядомыя</string>
     <string name="quest_buildingType_ruins">Руiна</string>
     <string name="quest_buildingType_ruins_description">закінуты, разбураны і неапазнаны будынак</string>
-    <string name="link_disaster_ninja_description">Карта якая паказвае нядаўнія стыхійныя бедствы, карысна для гуманітарных картографаў. Таксама адлюстроўвае шмат цікавай статыстыкі аб тым наколькі добра некаторыя месцы картаграфаваны.</string>
     <string name="quest_lanes_title">Колькі ў гэтай дарогі аўтамабільных палос?</string>
     <string name="quest_lanes_answer_noLanes">Няма размечаных палос руху</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Двухбаковая паласа левага павароту</string>
@@ -1480,4 +1474,48 @@
     <string name="link_gomap_description">Прасунуты рэдактар OSM для iOS</string>
     <string name="link_terraink_description">Стварайце прыгожыя дапасаваныя постары горада і наваколіц</string>
     <string name="quest_place_vacant_type_title">Гэтае месца пуставала. Што тут цяпер?</string>
+    <string name="about_title">Пра %1$s</string>
+    <string name="leave_note_quest_context_hint">Немагчыма адказаць «%1$s»:</string>
+    <string name="unchanged_tag_action_title">Пацверджана: %1$s</string>
+    <string name="camera_permission_description">Каб дадаць фота ў нататкі карты, патрабуецца дазвол да выкарыстання камеры.</string>
+    <string name="add">Дадаць</string>
+    <string name="quest_bothway_aerialway_confirm">Вы ўпэўненыя, што гэты ліфт можа перавозіць пасажыраў у абодва кірункі?</string>
+    <string name="quest_doctor_type_title">Якія ўрачы тут ёсць?</string>
+    <string name="quest_generalFee_title3">Ці трэба плаціць, каб спыніцца тут?</string>
+    <string name="unit_day">дзень</string>
+    <string name="unit_hour">гадзіна</string>
+    <string name="unit_minute">хвіліна</string>
+    <string name="quest_parking_charge_time_unit_label">за</string>
+    <string name="quest_generalAccess_title">Хто можа гэта выкарыстоўваць?</string>
+    <string name="quest_generalAccess_title2">Хто можа сюды ўваходзіць?</string>
+    <string name="quest_generalAccess_title3">Хто можа тут спыняцца?</string>
+    <string name="quest_selection_hint_message_open_settings">Адкрыць налады</string>
+    <string name="quest_charging_station_car_access">Ці можна тут зараджаць аўтамабілі?</string>
+    <string name="quest_charging_station_socket_type1">Тып 1 (J1772)</string>
+    <string name="quest_charging_station_socket_type1_combo">Комбінаваны тып 1 (CCS)</string>
+    <string name="quest_charging_station_socket_type2">Тып 2 (Mennekes), без кабелю</string>
+    <string name="quest_charging_station_socket_type2_cable">Тып 2 (Mennekes), з кабелем</string>
+    <string name="quest_charging_station_socket_type2_combo">Камбінаваны тып 2 (CCS)</string>
+    <string name="quest_charging_station_socket_type3a">Тып 3A (Scame)</string>
+    <string name="quest_charging_station_socket_type3c">Тып 3C (Scame)</string>
+    <string name="quest_charging_station_socket_chademo">CHAdeMO</string>
+    <string name="quest_charging_station_socket_chaoji">ChaoJi (CHAdeMO 3.0)</string>
+    <string name="quest_charging_station_socket_nacs">
+NACS (Tesla)
+</string>
+    <string name="quest_charging_station_socket_gb_ac">GB/T (Кітай) — AC</string>
+    <string name="quest_charging_station_socket_gb_dc">GB/T (Кітай) — DC</string>
+    <string name="quest_parking_charge_answer_no_fee">Тут увогуле няма аплат</string>
+    <string name="quest_leave_new_note_disable_quest">Выключыць усё</string>
+    <string name="zoom_buttons_show_default">На вялікіх экранах</string>
+    <string name="zoom_buttons_show_always">Заўсёды</string>
+    <string name="zoom_buttons_show_never">Ніколі</string>
+    <string name="quest_cycleway_direction_title">Ці ёсць тут знак, які паказвае язду ровараў у абодва бакі? Калі не, то ў які бок раварысты едуць?</string>
+    <string name="quest_buildingType_status">Стан</string>
+    <string name="unit_months">мес.</string>
+    <string name="unit_month">месяц</string>
+    <string name="quest_surface_value_metal_grid">Металічная сетка</string>
+    <string name="overlay_buildings_different_current_use2">Цяперашняе выкарыстанне адрозніваецца ад першапачатковага</string>
+    <string name="overlay_buildings_original_use">Пабудавана як…</string>
+    <string name="overlay_buildings_current_use">Цяпер…</string>
 </resources>

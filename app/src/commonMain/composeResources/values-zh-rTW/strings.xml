@@ -158,7 +158,7 @@
     <string name="quest_sport_ice_hockey">冰上曲棍球</string>
     <string name="quest_sport_netball">籃網球</string>
     <string name="quest_sport_rugby">橄欖球</string>
-    <string name="quest_select_hint">選取：</string>
+    <string name="quest_select_hint">選取</string>
     <string name="quest_sport_manySports_confirmation_description">這個場地是否專為這些運動而設（設有相關界線與設備），或是適合各種運動的通用場地？</string>
     <string name="quest_manySports_confirmation_specific">專屬場地</string>
     <string name="quest_manySports_confirmation_generic">通用場地</string>
@@ -363,7 +363,6 @@
     <string name="quest_generic_item_invalid_value">請選擇更精確的數值。</string>
     <string name="quest_buildingType_answer_multiple_types">這棟建築有多個用途</string>
     <string name="quest_buildingType_answer_multiple_types_description">簡單選擇這棟建築的主要用途。例如，如果一樓有店面，樓上是公寓，則這棟是公寓建築。</string>
-    <string name="quest_buildingType_answer_construction_site">仍然在施工中</string>
     <string name="quest_buildingType_residential">住宅建築</string>
     <string name="quest_buildingType_residential_description">有住人的建築</string>
     <string name="quest_buildingType_house">房屋</string>
@@ -588,7 +587,6 @@
     <string name="link_welcome_mat_description">有關於開放街圖的一般資訊和如何與OSM為組織般工作。</string>
     <string name="link_mapillary_description">一個用來分享群眾提供的街景應用程式和服務，包含可用來貢獻OSM的明顯授權。</string>
     <string name="link_openstreetcam_description">一個用來分享群眾提供的街景應用程式和服務，包含可用來貢獻OSM的明確授權。</string>
-    <string name="link_openrouteservice_wheelchair_description">給輪椅使用者的方向導引導航。</string>
     <string name="link_nominatim_description">用在其他服務上OSM的地理編碼</string>
     <string name="link_city_roads_description">成像所有城市的道路，印在T恤或是馬克杯上</string>
     <string name="link_myosmatic_description">產生可選擇地街道導引，只需幾個步驟就可列印的地圖。</string>
@@ -597,7 +595,6 @@
     <string name="link_osrm_description">目前最快的導航引擎</string>
     <string name="link_openrouteservice_description">可用不同的設定去導航多樣性的車輛和步行。
 也可顯示等時地圖（ Isochrones，從起點開始在X分鐘可到達的範圍）。</string>
-    <string name="link_osm_haiku_description">使用OSM資料產生俳句（日本詩的一種）</string>
     <string name="link_openinframap_description">顯示電力、通訊、瓦斯和原油設施的地圖</string>
     <string name="link_openorienteeringmap_description">產生可列印的地圖給定向運動</string>
     <string name="link_openstreetbrowser_description">藉由分類來瀏覽開放街圖的地圖</string>
@@ -710,13 +707,10 @@
     <string name="pref_title_sync2">自動上傳答案</string>
     <string name="open_url">開啟網址</string>
     <string name="quest_buildingType_silo">筒倉</string>
-    <string name="quest_buildingType_historic">歷史建築</string>
-    <string name="quest_buildingType_historic_description">有歷史文物價值的建築，建造原因不明或沒有特定目的</string>
     <string name="quest_buildingType_abandoned">廢棄的</string>
     <string name="quest_buildingType_abandoned_description">未使用的建築，原先使用目的不明或不知道特定目的 </string>
     <string name="quest_buildingType_ruins">廢墟</string>
     <string name="quest_buildingType_ruins_description">廢棄，廢墟和身份不明的建築</string>
-    <string name="link_disaster_ninja_description">人道救援圖客感興趣，呈現最近自然災害下更新的地圖。另外，也會顯示分析關於這一帶畫得多完善，或是地圖夠新等有趣的統計數據。</string>
     <string name="quest_lanes_title">這條路允行車輛通行的車道數多少？</string>
     <string name="quest_lanes_answer_noLanes">無標線車道</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">它有雙向左轉車道</string>
@@ -1503,4 +1497,29 @@
     <string name="quest_generalAccess_hint">忽略任何費用，如果需要付費則會另外再詢問。</string>
     <string name="quest_toiletsFee_fee_for_non_customers">只有非顧客才需要付費</string>
     <string name="quest_vending_machine_type">這是那哪類型的販賣機？</string>
+    <string name="quest_selection_hint_message_open_settings">開啟設定</string>
+    <string name="link_waymarked_description">顯示登山、單車、登山自行車、騎馬、滑雪以及冬季運動的標記路線。</string>
+    <string name="quest_buildingType_terraced_house">獨立的排屋</string>
+    <string name="quest_buildingType_terraced_house_description">在一排相似的房屋中的獨立房子</string>
+    <string name="quest_barrier_opening_not_wheelchair_accessible">不適合輪椅通行</string>
+    <string name="quest_charging_station_bicycles_hint2">有一些充電座可以用來為單車充電，檢查是否禁止為單單車充電，例如有指示牌或是只為汽車充電。</string>
+    <string name="quest_charging_station_car_access">汽車可以在這邊充電嗎？</string>
+    <string name="quest_charging_station_socket_title">這座充電站有多少個充電座？</string>
+    <string name="quest_charging_station_socket_type1">Type 1 (J1772)</string>
+    <string name="quest_charging_station_socket_type1_combo">Type 1 Combo (CCS)</string>
+    <string name="quest_charging_station_socket_type2">Type 2 (Mennekes)，沒有充電線</string>
+    <string name="quest_charging_station_socket_type2_cable">Type 2 (Mennekes)，有充電線</string>
+    <string name="quest_charging_station_socket_type2_combo">Type 2 Combo (CCS)</string>
+    <string name="quest_charging_station_socket_type3a">Type 3A (Scame)</string>
+    <string name="quest_charging_station_socket_type3c">Type 3C (Scame)</string>
+    <string name="quest_charging_station_socket_chademo">CHAdeMO</string>
+    <string name="quest_charging_station_socket_chaoji">ChaoJi (CHAdeMO 3.0)</string>
+    <string name="quest_charging_station_socket_nacs">NACS (特斯拉)</string>
+    <string name="quest_charging_station_socket_gb_ac">GB/T (中國) - AC</string>
+    <string name="quest_charging_station_socket_gb_dc">GB/T (中國) - DC</string>
+    <string name="quest_charging_station_socket_domestic">任何住家充電座</string>
+    <string name="quest_charging_station_other_socket">其他充電座…</string>
+    <string name="quest_charging_station_add_socket">新增充電座</string>
+    <string name="quest_parking_charge_answer_no_fee">不用付錢</string>
+    <string name="quest_lockable_title">你在充電時是否能上鎖？</string>
 </resources>

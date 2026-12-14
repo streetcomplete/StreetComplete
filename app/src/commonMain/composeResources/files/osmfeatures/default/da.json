@@ -1250,7 +1250,7 @@
         },
         "barrier/gate": {
           "name": "Led/låge",
-          "terms": ["led", "låge", "havelåge", "port", "åbning", "indgang", "udgang"]
+          "terms": ["led", "låge", "havelåge", "port", "åbning", "indgang", "udgang", "faldlåge", "klaplåge"]
         },
         "barrier/guard_rail": {
           "name": "Rækværk"
@@ -1294,8 +1294,8 @@
           "terms": ["kant", "sten", "rund", "afrundet", "valmet"]
         },
         "barrier/kissing_gate": {
-          "name": "Dyrefoldslåge",
-          "terms": ["dyrefoldsport", "låge", "dyr", "fold", "dyrefold"]
+          "name": "Sluselåge",
+          "terms": ["sluselåge", "dyrefoldslåge", "låge", "led", "port", "klaplåge", "faldlåge", "marklåge", "hegnslåge", "kissing gate"]
         },
         "barrier/lift_gate": {
           "name": "Løftebom",
@@ -1340,7 +1340,7 @@
         },
         "barrier/wicket_gate": {
           "name": "Portlåge",
-          "terms": ["portlåge", "portled", "låge", "port", "klaplåge"]
+          "terms": ["portlåge", "hegnslåge", "led", "portled", "låge", "port", "klaplåge", "faldlåge"]
         },
         "barrier/yes": {
           "name": "Barriere (uspecificeret type)"
@@ -1963,6 +1963,10 @@
           "name": "Sandbunker",
           "terms": ["sandbunker"]
         },
+        "golf/cartpath": {
+          "name": "Sti til golfbiler",
+          "terms": ["sti til golfbiler", "golfbilsti", "golfvognsti"]
+        },
         "golf/clubhouse": {
           "name": "Golfklubhus"
         },
@@ -2096,16 +2100,16 @@
           "name": "Uformel krydsning"
         },
         "highway/crossing/traffic_signals": {
-          "name": "Kryds med trafiklys",
-          "terms": ["kryds med trafiklys", "lyskryds", "gadekryds", "vejkryds", "lyskurv"]
+          "name": "Overgang med lyssignal",
+          "terms": ["overgang med lyssignal", "kryds med trafiklys", "lyskryds", "gadekryds", "vejkryds", "lyskurv", "lyssignal"]
         },
         "highway/crossing/uncontrolled": {
-          "name": "Markeret fodgængerovergang",
-          "terms": ["markeret", "markering", "mærket", "opmærket", "fodgængerovergang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
+          "name": "Afmærket overgang",
+          "terms": ["afmærket overgang", "markering", "mærket", "opmærket", "fodgængerovergang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
         },
         "highway/crossing/unmarked": {
-          "name": "Umarkeret fodgængerovergang",
-          "terms": ["umarkeret", "umærket", "fodgængerovergang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
+          "name": "Uafmærket overgang",
+          "terms": ["uafmærket overgang", "umærket", "fodgængerovergang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
         },
         "highway/cycleway": {
           "name": "Cykelsti",
@@ -2131,8 +2135,8 @@
           "terms": ["markeret cykelkryds", "markeret cykelovergang", "markeret cykelfelt", "cykelkryds", "cykelovergang", "cykelfelt", "markering", "markeret", "mærket", "opmærket"]
         },
         "highway/cycleway/crossing/unmarked": {
-          "name": "Umarkeret cykelkryds",
-          "terms": ["umarkeret cykelkryds", "felt", "overgang", "cykel", "cyklist", "passage", "umarkeret cykelovergang", "cykelkryds", "cykelovergang", "cykelfelt", "umarkeret", "umærket"]
+          "name": "Uafmærket cykelovergang",
+          "terms": ["uafmærket cykelkryds", "felt", "overgang", "cykel", "cyklist", "passage", "umarkeret cykelovergang", "cykelkryds", "cykelovergang", "cykelfelt", "umarkeret", "umærket"]
         },
         "highway/cyclist_waiting_aid": {
           "name": "Fodhviler til cyklister",
@@ -2176,12 +2180,12 @@
           "name": "Fodgængerovergang med lyssignal"
         },
         "highway/footway/crossing/uncontrolled": {
-          "name": "Markeret fodgængerovergang",
-          "terms": ["markeret", "markering", "mærket", "opmærket", "fodgængerovergang", "markeret overgang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
+          "name": "Afmærket overgang",
+          "terms": ["afmærket", "markeret", "markering", "mærket", "opmærket", "fodgængerovergang", "markeret overgang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
         },
         "highway/footway/crossing/unmarked": {
-          "name": "Umarkeret fodgængerovergang",
-          "terms": ["umarkeret", "umærket", "fodgængerovergang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
+          "name": "Uafmærket fodgængerovergang",
+          "terms": ["uafmærket fodgængerovergang", "umærket", "fodgængerovergang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
         },
         "highway/footway/informal": {
           "name": "Trampesti"
@@ -2245,7 +2249,7 @@
           "name": "Markeret cykel- og fodgængerovergang"
         },
         "highway/path/crossing/unmarked": {
-          "name": "Umarkeret cykel- og fodgængerovergang"
+          "name": "Uafmærket cykel- og fodgængerovergang"
         },
         "highway/path/informal": {
           "name": "Trampesti",
@@ -2806,7 +2810,7 @@
         },
         "leisure/horse_riding": {
           "name": "Ridecenter",
-          "terms": ["rideskole", "ridning", "hestehold", "hest"]
+          "terms": ["rideskole", "ridning", "hestehold", "hest", "ridecenter"]
         },
         "leisure/hot_tub": {
           "name": "Spabad",
@@ -2913,8 +2917,8 @@
           "terms": ["cricketbane"]
         },
         "leisure/pitch/equestrian": {
-          "name": "Ridning / Rodeo-arena",
-          "terms": ["ridning", "ridebane"]
+          "name": "Ridebane / Rodeo-arena",
+          "terms": ["ridebane", "ridning", "volte", "dressurbane", "rodeo"]
         },
         "leisure/pitch/futsal": {
           "name": "Futsal-bane"
@@ -3424,7 +3428,7 @@
         },
         "military/bunker": {
           "name": "Militærbunker",
-          "terms": ["militærbunker", "bunker"]
+          "terms": ["militærbunker", "bunker", "beskyttelsesrum", "betondækningsgrav"]
         },
         "military/checkpoint": {
           "name": "Militær kontrolpost",
@@ -4727,7 +4731,7 @@
         },
         "shop/music": {
           "name": "Musikbutik",
-          "terms": ["musikbutik", "musikforretning"]
+          "terms": ["musikbutik", "musikforretning", "pladebutik", "vinylplader"]
         },
         "shop/musical_instrument": {
           "name": "Musikinstrumentbutik",
@@ -5116,7 +5120,8 @@
           "name": "Safaripark"
         },
         "tourism/zoo/wildlife": {
-          "name": "Dyrepark"
+          "name": "Dyrepark",
+          "terms": ["dyrepark", "dyrehave", "zoo"]
         },
         "traffic_calming": {
           "name": "Trafikdæmpning",
@@ -5512,6 +5517,10 @@
           "name": "Vadested",
           "terms": ["vadested"]
         },
+        "type/route/aerialway": {},
+        "type/route/light_rail": {},
+        "type/route/monorail": {},
+        "type/route/trolleybus": {},
         "traffic_sign/maxspeed-US-CA-LR": {
           "name": "Hastighedsbegrænsningsskilt",
           "terms": ["hastighed", "fart", "skilt", "max", "maks"]
@@ -5535,6 +5544,10 @@
         "railway/station": {
           "name": "Togstation",
           "terms": ["togstation", "jernbanestation", "banegård", "hovedbanegård"]
+        },
+        "railway/stop": {
+          "name": "Togstoppested",
+          "terms": ["togstoppested", "togstop"]
         },
         "office/travel_agent": {
           "name": "Rejsebureau",
@@ -5616,24 +5629,24 @@
           "name": "Uformel krydsning"
         },
         "highway/footway/crossing/marked": {
-          "name": "Markeret fodgængerovergang",
-          "terms": ["markeret", "markering", "mærket", "opmærket", "fodgængerovergang", "markeret overgang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
+          "name": "Afmærket overgang",
+          "terms": ["afmærket", "markeret", "markering", "mærket", "opmærket", "fodgængerovergang", "markeret overgang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
         },
         "highway/footway/crossing/zebra": {
-          "name": "Markeret fodgængerovergang",
-          "terms": ["markeret", "markering", "mærket", "opmærket", "fodgængerovergang", "markeret overgang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
+          "name": "Afmærket overgang",
+          "terms": ["afmærket", "markeret", "markering", "mærket", "opmærket", "fodgængerovergang", "markeret overgang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
         },
         "highway/cycleway/crossing/marked": {
           "name": "Markeret cykelkryds",
           "terms": ["markeret cykelkryds", "markeret cykelovergang", "markeret cykelfelt", "cykelkryds", "cykelovergang", "cykelfelt", "markering", "markeret", "mærket", "opmærket"]
         },
         "highway/crossing/marked": {
-          "name": "Markeret fodgængerovergang",
-          "terms": ["markeret", "markering", "mærket", "opmærket", "fodgængerovergang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
+          "name": "Afmærket overgang",
+          "terms": ["afmærket overgang", "markering", "mærket", "opmærket", "fodgængerovergang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
         },
         "highway/crossing/zebra": {
-          "name": "Markeret fodgængerovergang",
-          "terms": ["markeret", "markering", "mærket", "opmærket", "fodgængerovergang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
+          "name": "Afmærket overgang",
+          "terms": ["afmærket overgang", "markering", "mærket", "opmærket", "fodgængerovergang", "overgang", "fodgænger", "felt", "fodgængerfelt", "fodgængeroverfelt", "gå", "spadsere", "gående", "spadserende"]
         },
         "craft/locksmith": {
           "name": "Låsesmed",

@@ -1,5 +1,5 @@
 # Do not edit. Data is from res/country/metadata and https://github.com/streetcomplete/countrymetadata
-atmOperators: [Bitcoin Well Inc., HoneyBadger, RBC, BMO, TD, CIBC, Scotiabank, Localcoin, Instacoin, Bitcoin Well, TD Canada Trust, PC Financial, BitNational, ATB Financial, Servus Credit Union, Bitcoin Depot]
+atmOperators: [Bitcoin Well Inc., HoneyBadger, RBC, TD, CIBC, BMO, Scotiabank, Localcoin, Instacoin, Bitcoin Well, TD Canada Trust, Servus Credit Union, PC Financial, BitNational, ATB Financial, Rapidcash, Bitcoin Depot]
 chargingStationOperators: [FLO, ChargePoint, Tesla, 'Tesla, Inc.', SureCharge, YYC Calgary International Airport, Swift, Shell Recharge, Shell]
 clothesContainerOperators: [Diabetes Canada]
 defaultSpeedLimitHasUrbanOrRural: true

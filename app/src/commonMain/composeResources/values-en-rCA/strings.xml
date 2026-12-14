@@ -158,7 +158,7 @@ The info you enter is directly added to OpenStreetMap in your name, without the 
     <string name="quest_sport_ice_hockey">Ice hockey</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Select:</string>
+    <string name="quest_select_hint">Select</string>
     <string name="quest_sport_manySports_confirmation_description">Is this sports field designed for exactly these sports specifically (markings and equipment are present) or as a general purpose sports field for all kinds of games?</string>
     <string name="quest_manySports_confirmation_specific">Specifically these</string>
     <string name="quest_manySports_confirmation_generic">General purpose</string>
@@ -363,7 +363,6 @@ Partially means that a wheelchair can enter and use the restroom, but no handrai
     <string name="quest_generic_item_invalid_value">Please select a more specific value.</string>
     <string name="quest_buildingType_answer_multiple_types">It has multiple purposes</string>
     <string name="quest_buildingType_answer_multiple_types_description">Simply select the main purpose of this building. E.g. if there is a shop on the ground floor with apartments above it, it is still mainly an apartment building.</string>
-    <string name="quest_buildingType_answer_construction_site">It is still being constructed</string>
     <string name="quest_buildingType_residential">Residential</string>
     <string name="quest_buildingType_residential_description">building where people live</string>
     <string name="quest_buildingType_house">House</string>

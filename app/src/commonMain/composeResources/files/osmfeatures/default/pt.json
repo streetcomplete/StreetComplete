@@ -4921,6 +4921,10 @@
           "name": "Aparelhagem de seccionamento",
           "terms": ["eletricidade", "elétrico", "elétrica", "voltagem", "corrente", "aparelho", "distribuição", "switchgear", "subestação"]
         },
+        "power/terminal": {
+          "name": "Terminal Elétrico",
+          "terms": ["edifício", "eletricidade", "alta-tensão", "baixa-tensão", "tensão", "electric", "potência", "serviço"]
+        },
         "power/tower": {
           "name": "Torre de alta tensão",
           "terms": ["high-voltage tower", "torre de alta-tensão", "poste de alta-tensão", "torre de eletricidade", "torre elétrica", "torre de electricidade", "torre eléctrica", "torre de distribuição de eletricidade", "torre de transmissão de eletricidade", "transmissão de eletricidade", "distribuição de eletricidade", "transmissão elétrica", "distribuição elétrica", "transmissão de electricidade", "distribuição de electricidade", "transmissão eléctrica", "distribuição eléctrica", "energia", "electricidade", "eléctrico", "eletricidade", "elétricos", "elétricas"]
@@ -6669,6 +6673,10 @@
         "railway/station": {
           "name": "Estação de comboios",
           "terms": ["estação ferroviária", "estação de comboios", "estação dos caminhos de ferro", "estação de caminhos de ferro", "estação de trem", "estação de trens", "estação férrea", "estação", "estações", "caminhos de ferro", "ferrovia", "comboio", "gare ferroviária", "gare de comboios", "gare", "terminal ferroviário", "terminal dos caminhos de ferro", "terminal de comboios", "estação terminal", "caminhos-de-ferro", "transportes", "ferroviárias"]
+        },
+        "railway/stop": {
+          "name": "Local de paragem de comboio",
+          "terms": ["comboio", "ferrovia", "caminhos-de-ferro", "caminhos de ferro", "carris", "trem", "transporte", "transportes públicos"]
         },
         "office/travel_agent": {
           "name": "Agência de viagens",

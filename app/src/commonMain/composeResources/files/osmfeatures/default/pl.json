@@ -1237,7 +1237,7 @@
         },
         "amenity/vending_machine/bottle_return": {
           "name": "Automat na butelki",
-          "terms": ["automat na butelki", "butelki zwrotne"]
+          "terms": ["automat na butelki", "butelki zwrotne", "recyklomat"]
         },
         "amenity/vending_machine/bread": {
           "name": "Automat z pieczywem",
@@ -5069,6 +5069,10 @@
           "name": "Aparatura rozdzielcza",
           "terms": ["aparatura rozdzielcza"]
         },
+        "power/terminal": {
+          "name": "Napowietrzny punkt przyłączenia",
+          "terms": ["napowietrzny punkt przyłączenia", "przyłącze napowietrzne"]
+        },
         "power/tower": {
           "name": "Słup wysokiego napięcia",
           "terms": ["słup wysokiego napięcia", "wieża wysokiego napięcia", "energetyka", "elektroenergetyka", "prąd"]
@@ -5198,6 +5202,14 @@
         },
         "public_transport/stop_area": {
           "name": "Zespół przystankowy",
+          "relation": {
+            "role_labels": {
+              "entrance": "Wejście",
+              "subway_entrance": "Wejście do metra",
+              "stop": "Miejsce zatrzymania",
+              "platform": "Przystanek"
+            }
+          },
           "terms": ["zespół przystankowy", "zespół przesiadkowy", "węzeł przesiadkowy", "transport publiczny", "transport", "przewozy"]
         },
         "public_transport/stop_position": {
@@ -6592,11 +6604,31 @@
         },
         "type/route": {
           "name": "Trasa / linia / relacja",
-          "terms": ["trasa", "linia", "relacja"]
+          "terms": ["trasa", "linia", "relacja"],
+          "relation": {
+            "role_labels": {
+              "": "Odcinek",
+              "forward": "Odcinek (do przodu)",
+              "backward": "Odcinek (do tyłu)"
+            }
+          }
         },
         "type/route/aerialway": {
           "name": "Trasa wyciągu / kolei linowej",
-          "terms": ["trasa wyciągu", "trasa kolei linowej", "kolej linowa"]
+          "terms": ["trasa wyciągu", "trasa kolei linowej", "kolej linowa"],
+          "relation": {
+            "role_labels": {
+              "": "Odcinek",
+              "backward": "Odcinek (do tyłu)",
+              "forward": "Odcinek (do przodu)",
+              "platform": "Przystanek",
+              "platform_entry_only": "Przystanek (dla wsiadających)",
+              "platform_exit_only": "Przystanek (dla wysiadających)",
+              "stop": "Miejsce zatrzymania",
+              "stop_entry_only": "Miejsce zatrzymania (dla wsiadających)",
+              "stop_exit_only": "Miejsce zatrzymania (dla wysiadających)"
+            }
+          }
         },
         "type/route/bicycle": {
           "name": "Trasa rowerowa",
@@ -6604,6 +6636,19 @@
         },
         "type/route/bus": {
           "name": "Linia autobusowa",
+          "relation": {
+            "role_labels": {
+              "": "Odcinek",
+              "backward": "Odcinek (do tyłu)",
+              "forward": "Odcinek (do przodu)",
+              "platform": "Przystanek",
+              "platform_entry_only": "Przystanek (dla wsiadających)",
+              "platform_exit_only": "Przystanek (dla wysiadających)",
+              "stop": "Miejsce zatrzymania",
+              "stop_entry_only": "Miejsce zatrzymania (dla wsiadających)",
+              "stop_exit_only": "Miejsce zatrzymania (dla wysiadających)"
+            }
+          },
           "terms": ["linia autobusowa", "trasa autobusowa", "autobusy"]
         },
         "type/route/climbing": {
@@ -6616,7 +6661,20 @@
         },
         "type/route/ferry": {
           "name": "Trasa promu",
-          "terms": ["trasa promu", "trasa promowa", "promy", "trasa morska"]
+          "terms": ["trasa promu", "trasa promowa", "promy", "trasa morska"],
+          "relation": {
+            "role_labels": {
+              "": "Odcinek",
+              "backward": "Odcinek (do tyłu)",
+              "forward": "Odcinek (do przodu)",
+              "platform": "Przystanek",
+              "platform_entry_only": "Przystanek (dla wsiadających)",
+              "platform_exit_only": "Przystanek (dla wysiadających)",
+              "stop": "Miejsce zatrzymania",
+              "stop_entry_only": "Miejsce zatrzymania (dla wsiadających)",
+              "stop_exit_only": "Miejsce zatrzymania (dla wysiadających)"
+            }
+          }
         },
         "type/route/foot": {
           "name": "Trasa piesza",
@@ -6632,11 +6690,37 @@
         },
         "type/route/light_rail": {
           "name": "Linia kolei miejskiej",
-          "terms": ["trasa kolei miejskiej", "kolej miejska"]
+          "terms": ["trasa kolei miejskiej", "kolej miejska"],
+          "relation": {
+            "role_labels": {
+              "": "Odcinek",
+              "backward": "Odcinek (do tyłu)",
+              "forward": "Odcinek (do przodu)",
+              "platform": "Przystanek",
+              "platform_entry_only": "Przystanek (dla wsiadających)",
+              "platform_exit_only": "Przystanek (dla wysiadających)",
+              "stop": "Miejsce zatrzymania",
+              "stop_entry_only": "Miejsce zatrzymania (dla wsiadających)",
+              "stop_exit_only": "Miejsce zatrzymania (dla wysiadających)"
+            }
+          }
         },
         "type/route/monorail": {
           "name": "Linia kolei jednoszynowej",
-          "terms": ["linia kolei jednoszynowej", "kolej jednoszynowa"]
+          "terms": ["linia kolei jednoszynowej", "kolej jednoszynowa"],
+          "relation": {
+            "role_labels": {
+              "": "Odcinek",
+              "backward": "Odcinek (do tyłu)",
+              "forward": "Odcinek (do przodu)",
+              "platform": "Przystanek",
+              "platform_entry_only": "Przystanek (dla wsiadających)",
+              "platform_exit_only": "Przystanek (dla wysiadających)",
+              "stop": "Miejsce zatrzymania",
+              "stop_entry_only": "Miejsce zatrzymania (dla wsiadających)",
+              "stop_exit_only": "Miejsce zatrzymania (dla wysiadających)"
+            }
+          }
         },
         "type/route/mtb": {
           "name": "Trasa dla rowerów górskich",
@@ -6660,19 +6744,71 @@
         },
         "type/route/subway": {
           "name": "Linia metra",
-          "terms": ["linia metra", "trasa metra", "metro"]
+          "terms": ["linia metra", "trasa metra", "metro"],
+          "relation": {
+            "role_labels": {
+              "": "Odcinek",
+              "backward": "Odcinek (do tyłu)",
+              "forward": "Odcinek (do przodu)",
+              "platform": "Przystanek",
+              "platform_entry_only": "Przystanek (dla wsiadających)",
+              "platform_exit_only": "Przystanek (dla wysiadających)",
+              "stop": "Miejsce zatrzymania",
+              "stop_entry_only": "Miejsce zatrzymania (dla wsiadających)",
+              "stop_exit_only": "Miejsce zatrzymania (dla wysiadających)"
+            }
+          }
         },
         "type/route/train": {
           "name": "Linia (relacja) kolejowa",
-          "terms": ["linia kolejowa", "trasa pociągu", "relacja kolejowa", "relacja pociągu", "pociągi"]
+          "terms": ["linia kolejowa", "trasa pociągu", "relacja kolejowa", "relacja pociągu", "pociągi"],
+          "relation": {
+            "role_labels": {
+              "": "Odcinek",
+              "backward": "Odcinek (do tyłu)",
+              "forward": "Odcinek (do przodu)",
+              "platform": "Przystanek",
+              "platform_entry_only": "Przystanek (dla wsiadających)",
+              "platform_exit_only": "Przystanek (dla wysiadających)",
+              "stop": "Miejsce zatrzymania",
+              "stop_entry_only": "Miejsce zatrzymania (dla wsiadających)",
+              "stop_exit_only": "Miejsce zatrzymania (dla wysiadających)"
+            }
+          }
         },
         "type/route/tram": {
           "name": "Linia tramwajowa",
-          "terms": ["linia tramwajowa", "trasa tramwajowa", "tramwaje"]
+          "terms": ["linia tramwajowa", "trasa tramwajowa", "tramwaje"],
+          "relation": {
+            "role_labels": {
+              "": "Odcinek",
+              "backward": "Odcinek (do tyłu)",
+              "forward": "Odcinek (do przodu)",
+              "platform": "Przystanek",
+              "platform_entry_only": "Przystanek (dla wsiadających)",
+              "platform_exit_only": "Przystanek (dla wysiadających)",
+              "stop": "Miejsce zatrzymania",
+              "stop_entry_only": "Miejsce zatrzymania (dla wsiadających)",
+              "stop_exit_only": "Miejsce zatrzymania (dla wysiadających)"
+            }
+          }
         },
         "type/route/trolleybus": {
           "name": "Linia trolejbusowa",
-          "terms": ["linia trolejbusowa", "trasa trolejbusowa", "trolejbusy"]
+          "terms": ["linia trolejbusowa", "trasa trolejbusowa", "trolejbusy"],
+          "relation": {
+            "role_labels": {
+              "": "Odcinek",
+              "backward": "Odcinek (do tyłu)",
+              "forward": "Odcinek (do przodu)",
+              "platform": "Przystanek",
+              "platform_entry_only": "Przystanek (dla wsiadających)",
+              "platform_exit_only": "Przystanek (dla wysiadających)",
+              "stop": "Miejsce zatrzymania",
+              "stop_entry_only": "Miejsce zatrzymania (dla wsiadających)",
+              "stop_exit_only": "Miejsce zatrzymania (dla wysiadających)"
+            }
+          }
         },
         "type/route_master": {
           "name": "Relacja grupująca trasy",
@@ -6820,6 +6956,10 @@
         "railway/station": {
           "name": "Stacja kolejowa (pasażerska)",
           "terms": ["stacja kolejowa pasażerska", "dworzec kolejowy"]
+        },
+        "railway/stop": {
+          "name": "Miejsce zatrzymania się pociągu",
+          "terms": ["miejsce zatrzymania się pociągu"]
         },
         "office/travel_agent": {
           "name": "Biuro podróży",

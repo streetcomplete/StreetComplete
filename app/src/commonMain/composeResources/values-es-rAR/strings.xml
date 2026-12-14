@@ -154,7 +154,7 @@ La información que agregues se sube directamente a OpenStreetMap con tu nombre,
     <string name="quest_sport_ice_hockey">Hockey sobre hielo</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Elegí una opción:</string>
+    <string name="quest_select_hint">Elegí una opción</string>
     <string name="quest_sport_manySports_confirmation_description">¿La cancha se diseñó para estos deportes (hay marcas en el suelo y equipamiento) o es una cancha de uso general para cualquier tipo de juego?</string>
     <string name="quest_manySports_confirmation_specific">Está claro, para esos deportes</string>
     <string name="quest_manySports_confirmation_generic">De uso general</string>
@@ -360,7 +360,6 @@ Parcial significa que se puede entrar con la silla y usar los baños, pero sin b
     <string name="quest_generic_item_invalid_value">Elegí un valor más específico.</string>
     <string name="quest_buildingType_answer_multiple_types">Tiene múltiples propósitos</string>
     <string name="quest_buildingType_answer_multiple_types_description">Elegí el propósito principal de este edificio. Por ejemplo; tené en cuenta que aunque haya una tienda en la planta baja sigue siendo un edificio de departamentos</string>
-    <string name="quest_buildingType_answer_construction_site">Todavía está en construcción</string>
     <string name="quest_buildingType_residential">Viviendas</string>
     <string name="quest_buildingType_residential_description">edificio donde vive gente</string>
     <string name="quest_buildingType_house">Casa</string>
@@ -583,7 +582,6 @@ Para terminar, tené cuidado: No te distraigas y mirá a tu alrededor. No entres
     <string name="link_welcome_mat_description">Información general sobre OpenStreetMap y cómo aportar a OSM como organización</string>
     <string name="link_mapillary_description">Un servicio y una aplicación entre usuarios «crowdsourcing» para compartir fotos callejeras, con permiso explícito para usarlas para mejorar OSM</string>
     <string name="link_openstreetcam_description">Un servicio y una aplicación entre usuarios «crowdsourcing» para compartir fotos callejeras, con permiso explícito para usarlas para mejorar OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Navegación paso a paso para usuarios en silla de ruedas</string>
     <string name="link_nominatim_description">El geocodificador para datos OSM, utilizado por muchos otros servicios</string>
     <string name="link_city_roads_description">Generá dibujos con los caminos de una ciudad, para imprimir en remeras, tazas, …</string>
     <string name="link_myosmatic_description">Generá mapas de ciudades imprimibles en pocos pasos, con un listado opcional de calles</string>
@@ -591,7 +589,6 @@ Para terminar, tené cuidado: No te distraigas y mirá a tu alrededor. No entres
     <string name="link_show_me_the_way_description">Mirá los cambios hechos en OSM al momento</string>
     <string name="link_osrm_description">El motor de enrutamiento más rápido</string>
     <string name="link_openrouteservice_description">Enrutamiento para una variedad de vehículos y a pie, cada uno con preferencias. También puede mostrar rutas isócronas (áreas accesibles de acá a X minutos desde un mismo punto de partida).</string>
-    <string name="link_osm_haiku_description">Usá datos OSM para generar un haiku (un tipo de poesía japonesa)</string>
     <string name="link_openinframap_description">Un mapa que muestra infraestructuras de energía, telecomunicaciones, gas y petróleo.</string>
     <string name="link_openorienteeringmap_description">Creá mapas imprimibles para el deporte de orientación</string>
     <string name="link_openstreetbrowser_description">Un mapa para explorar las distintas características de OpenStreetMap dividiéndolas por tipo y categoría</string>
@@ -705,13 +702,10 @@ Tené en cuenta que esta aplicación solo pide el número de puerta de un edific
     <string name="pref_title_sync2">Subir respuestas automáticamente</string>
     <string name="open_url">Abrir URL</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Histórico</string>
-    <string name="quest_buildingType_historic_description">edificio con valor histórico que no cumple funciones cívicas, religiosas o comerciales</string>
     <string name="quest_buildingType_abandoned">Abandonado</string>
     <string name="quest_buildingType_abandoned_description">edificio en desuso cuya función o propósito original se desconoce</string>
     <string name="quest_buildingType_ruins">Ruinas</string>
     <string name="quest_buildingType_ruins_description">edificio abandonado, en ruinas e irreconocible</string>
-    <string name="link_disaster_ninja_description">Mapa que muestra desastres naturales recientes, ideal para cartógrafos humanitarios. Además, muestra un montón de estadísticas interesantes para analizar la calidad y qué tan actualizados están los datos.</string>
     <string name="quest_lanes_title">¿Cuántos carriles para vehículos tiene este camino?</string>
     <string name="quest_lanes_answer_noLanes">Los carriles no están marcados</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Tiene un carril central de espera (de giro o almacenamiento) para ambas direcciones</string>

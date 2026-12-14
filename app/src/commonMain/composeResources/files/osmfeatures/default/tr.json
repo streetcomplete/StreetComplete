@@ -5442,6 +5442,10 @@
           "name": "Gar",
           "terms": ["tren i̇stasyonu"]
         },
+        "railway/stop": {
+          "name": "Tren Yolcu İndirme/Bindirme Noktası",
+          "terms": ["tren yol üstü i̇ndirme/bindirme noktası"]
+        },
         "office/travel_agent": {
           "name": "Turizm Acentası",
           "terms": ["turizm acentası"]

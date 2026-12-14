@@ -47,6 +47,9 @@
         "amenity/bench": {
           "name": "Лаўка"
         },
+        "amenity/bicycle_parking": {
+          "name": "Роварная стаянка"
+        },
         "amenity/bicycle_parking/building": {
           "name": "Роварны ґараж"
         },
@@ -122,14 +125,32 @@
         "amenity/mortuary": {
           "name": "Морґ"
         },
+        "amenity/motorcycle_parking": {
+          "name": "Стаянка для матацыклаў"
+        },
+        "amenity/motorcycle_rental": {
+          "name": "Арэнда матацыклаў"
+        },
         "amenity/nightclub": {
           "name": "Начны клюб"
+        },
+        "amenity/parking": {
+          "name": "Стаянка"
         },
         "amenity/parking/multi-storey": {
           "name": "Багатапавярховы ґараж"
         },
+        "amenity/parking/street-side": {
+          "name": "Стаянка абапал вуліцы"
+        },
+        "amenity/parking/underground": {
+          "name": "Падземная стаянка"
+        },
         "amenity/parking_entrance": {
-          "name": "Уезд і выезд з ґаражнага паркінґу"
+          "name": "Заезд і выезд з ґаражнай стаянкі"
+        },
+        "amenity/parking_space": {
+          "name": "Месца на стаянцы"
         },
         "amenity/payment_centre": {
           "name": "Цэнтр аплаты"
@@ -185,6 +206,9 @@
         },
         "amenity/studio": {
           "name": "Студыя"
+        },
+        "amenity/taxi/motorcycle_taxi": {
+          "name": "Стаянка мотатаксі"
         },
         "amenity/telephone": {
           "name": "Тэлефон"
@@ -251,6 +275,9 @@
         },
         "barrier/kerb": {
           "name": "Бардзюр"
+        },
+        "barrier/motorcycle_barrier": {
+          "name": "Матацыклетны бар'ер"
         },
         "barrier/stile": {
           "name": "Пералаз"
@@ -531,6 +558,12 @@
         "highway/motorway": {
           "name": "Аўтамагістраль"
         },
+        "highway/motorway_junction": {
+          "name": "Зьезд аўтамагістралі"
+        },
+        "highway/motorway_link": {
+          "name": "Заезд аўтамагістралі"
+        },
         "highway/path": {
           "name": "Сьцежка"
         },
@@ -539,6 +572,9 @@
         },
         "highway/primary": {
           "name": "Галоўная дарога"
+        },
+        "highway/raceway": {
+          "name": "Гонкавы мотатрэк"
         },
         "highway/residential": {
           "name": "Дарога жылога раёну"
@@ -563,6 +599,9 @@
         },
         "highway/service/driveway": {
           "name": "Пад’язная дарога"
+        },
+        "highway/service/parking_aisle": {
+          "name": "Праезд на стаянцы"
         },
         "highway/steps": {
           "name": "Сходы"
@@ -711,6 +750,9 @@
         "leisure/stadium": {
           "name": "Стадыён"
         },
+        "leisure/track": {
+          "name": "Гонкавы трэк (ня мота)"
+        },
         "line": {
           "name": "Лінія"
         },
@@ -803,6 +845,9 @@
         },
         "man_made/tower/pagoda": {
           "name": "Паґода"
+        },
+        "man_made/tunnel": {
+          "name": "Зона тунэлю"
         },
         "man_made/watermill": {
           "name": "Вадзяны млын"
@@ -1003,11 +1048,17 @@
         "playground/slide": {
           "name": "Горка"
         },
+        "playground/structure": {
+          "name": "Гульнявая канструкцыя"
+        },
         "playground/swing": {
           "name": "Гойданка"
         },
         "playground/trampoline": {
           "name": "Трамплін"
+        },
+        "playground/tunnel_tube": {
+          "name": "Гульнявы тунэль"
         },
         "point": {
           "name": "Пункт"
@@ -1018,8 +1069,42 @@
         "power/transformer": {
           "name": "Трансфарматар"
         },
+        "public_transport/platform/subway": {
+          "name": "Плятформа мэтро"
+        },
+        "public_transport/platform/subway_point": {
+          "name": "Прыпынак мэтро / Плятформа"
+        },
+        "public_transport/station_subway": {
+          "name": "Станцыя мэтро"
+        },
+        "public_transport/stop_area": {
+          "relation": {
+            "role_labels": {
+              "subway_entrance": "Уваход мэтро"
+            }
+          }
+        },
+        "public_transport/stop_position": {
+          "name": "Месца прыпынку"
+        },
+        "public_transport/stop_position_subway": {
+          "name": "Месца спыну цягніку"
+        },
+        "public_transport/stop_position_tram": {
+          "name": "Трамвайны прыпынак"
+        },
+        "public_transport/stop_position_trolleybus": {
+          "name": "Тралейбусны прыпынак"
+        },
         "railway/level_crossing": {
           "name": "Чыгуначны пераезд"
+        },
+        "railway/subway": {
+          "name": "Мэтрапалітэн"
+        },
+        "railway/subway_entrance": {
+          "name": "Уваход мэтро"
         },
         "relation": {
           "name": "Зьвязак"
@@ -1077,6 +1162,12 @@
         },
         "shop/mall": {
           "name": "Гандлёвы цэнтар"
+        },
+        "shop/motorcycle": {
+          "name": "Продаж матацыклаў"
+        },
+        "shop/motorcycle_repair": {
+          "name": "Рамонт матацыклаў"
         },
         "shop/newsagent": {
           "name": "Ґазэтны шапік"
@@ -1167,7 +1258,28 @@
           "name": "Абмежаваньне"
         },
         "type/route": {
-          "name": "Маршрут"
+          "name": "Кірунак"
+        },
+        "type/route/bicycle": {
+          "name": "Роварны кірунак"
+        },
+        "type/route/bus": {
+          "name": "Аўтобусны кірунак"
+        },
+        "type/route/road": {
+          "name": "Аўтамабільны кірунак"
+        },
+        "type/route/subway": {
+          "name": "Лінія мэтро"
+        },
+        "type/route/train": {
+          "name": "Чыгуначны кірунак"
+        },
+        "type/route/tram": {
+          "name": "Трамвайны кірунак"
+        },
+        "type/route/trolleybus": {
+          "name": "Тралейбусны кірунак"
         },
         "type/site": {
           "name": "Пляцоўка"
@@ -1211,17 +1323,28 @@
         "ford_line": {
           "name": "Брод"
         },
+        "type/route/aerialway": {},
+        "type/route/ferry": {},
+        "type/route/light_rail": {},
+        "type/route/monorail": {},
         "type/restriction/no_left_turn": {},
         "type/restriction/no_right_turn": {},
         "type/restriction/no_straight_on": {},
         "type/restriction/only_left_turn": {},
         "type/restriction/only_right_turn": {},
         "type/restriction/only_straight_on": {},
+        "route/ferry": {},
         "landuse/basin": {
           "name": "Тэхнічны басэйн"
         },
         "landuse/reservoir": {
           "name": "Вадасховішча"
+        },
+        "highway/raceway_unspecific": {
+          "name": "Гонкавы мотатрэк"
+        },
+        "highway/motorway_link-US-CA": {
+          "name": "Заезд аўтамагістралі"
         },
         "craft/locksmith": {
           "name": "Ключны майстар"

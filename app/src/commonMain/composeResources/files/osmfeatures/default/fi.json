@@ -180,11 +180,11 @@
           "terms": ["penkki", "tuoli", "istuin"]
         },
         "amenity/bicycle_parking": {
-          "name": "Pyöräpysäköinti",
+          "name": "Polkupyöräpysäköinti",
           "terms": ["pyöräpysäköinti", "pyöräparkki", "pyöräpaikka", "pyöräteline", "polkupyöräpysäköinti", "polkupyöräparkki", "polkupyöräpaikka", "polkupyöräteline", "lukkopaikka", "polkupyörä", "pyörä"]
         },
         "amenity/bicycle_parking/building": {
-          "name": "Pyöräpysäköintihalli",
+          "name": "Polkypyöräpysäköintihalli",
           "terms": ["pyöräpysäköinti", "pyörän pysäköinti", "pyöräteline", "pyörän säilytys"]
         },
         "amenity/bicycle_parking/lockers": {
@@ -300,6 +300,12 @@
         "amenity/community_centre/chitalishte_BG": {
           "name": "Chitalishte",
           "terms": ["yhteisökeskus"]
+        },
+        "amenity/community_centre/cultural_centre": {
+          "name": "Kulttuurikeskus"
+        },
+        "amenity/community_centre/family_centre": {
+          "name": "Perhekeskus"
         },
         "amenity/community_centre/lgbtq": {
           "name": "Seksuaalivähemmistöjen yhteisökeskus"
@@ -628,6 +634,9 @@
         "amenity/parcel_locker": {
           "name": "Pakettiautomaatti"
         },
+        "amenity/parking": {
+          "name": "Pysäköinti"
+        },
         "amenity/parking/multi-storey": {
           "name": "Pysäköintitalo",
           "terms": ["auto", "parkki", "parkkihalli", "pysäköintialue", "pysäköinti", "parkkipaikka", "parkkialue"]
@@ -636,7 +645,7 @@
           "name": "Liityntäpysäköintialue"
         },
         "amenity/parking/street-side": {
-          "name": "Katuun liitetty pysäköintialue",
+          "name": "Kadunvarsipysäköinti",
           "terms": ["pysäköinti", "auton pysäköinti", "parkki", "p-paikka", "katu", "kadun", "tien sivu", "ajoneuvon pysäköinti"]
         },
         "amenity/parking/underground": {
@@ -655,7 +664,7 @@
           "name": "Liikkumisesteisten pysäköintipaikka"
         },
         "amenity/parking_surface": {
-          "name": "Pintapysäköintialue"
+          "name": "Pysäköintikenttä"
         },
         "amenity/payment_centre": {
           "name": "Maksupalvelu"
@@ -697,6 +706,10 @@
         "amenity/place_of_worship/jewish": {
           "name": "Synagoga",
           "terms": ["juutalaisuus", "juutalainen"]
+        },
+        "amenity/place_of_worship/multifaith": {
+          "name": "Moniuskontoinen palvontapaikka",
+          "terms": ["rukoilu", "rukous", "palvonta", "moniuskonto", "uskonto", "ekumeeninen"]
         },
         "amenity/place_of_worship/muslim": {
           "name": "Moskeija",
@@ -894,6 +907,10 @@
         "amenity/shelter/public_transport": {
           "name": "Pysäkkikatos"
         },
+        "amenity/shelter/sun_shelter": {
+          "name": "Aurinkosuoja",
+          "terms": ["aurinkokatos", "katos", "aurinko"]
+        },
         "amenity/shower": {
           "name": "Suihku"
         },
@@ -1084,7 +1101,7 @@
           "name": "Lehtiautomaatti"
         },
         "amenity/vending_machine/parking_tickets": {
-          "name": "Pysäköintimaksuautomaatti",
+          "name": "Pysäköintilippuautomaatti",
           "terms": ["parkkiautomaatti", "automaatti", "maksu", "maksaa", "maksaminen", "pysäköinti", "parkki", "parkkimaksu", "pysäköintimaksu"]
         },
         "amenity/vending_machine/pizza": {
@@ -1144,6 +1161,12 @@
         },
         "area": {
           "name": "Alue",
+          "relation": {
+            "role_labels": {
+              "inner": "Sisäreuna",
+              "outer": "Ulkoreuna"
+            }
+          },
           "terms": ["alue", "polygoni", "monikulmio", "multipolygoni"]
         },
         "area/footway": {
@@ -2059,6 +2082,9 @@
           "name": "Verenluovutus",
           "terms": ["veri", "veripalvelu", "verenluovutus", "luovuttaa", "verta"]
         },
+        "healthcare/counselling": {
+          "name": "Terveysneuvonta"
+        },
         "healthcare/hospice": {
           "name": "Saattokoti",
           "terms": ["saattohoito", "terminaalihoito", "hoito", "sairaala", "kuolema", "eutanasia"]
@@ -2127,6 +2153,10 @@
         "highway/crossing/informal": {
           "name": "Epävirallinen ylityspaikka",
           "aliases": ["Ylityspaikka"]
+        },
+        "highway/crossing/traffic_signals": {
+          "name": "Valo-ohjattu suojatie",
+          "terms": ["suojatie", "ylityspaikka", "valo-ohjattu", "valot", "liikennevalo"]
         },
         "highway/crossing/uncontrolled": {
           "name": "Liikennemerkillä / tiemerkinnöillä merkitty suojatie"
@@ -4428,6 +4458,9 @@
         "railway/narrow_gauge": {
           "name": "Kapearaiteinen rata"
         },
+        "railway/platform_edge": {
+          "name": "Laiturin reuna"
+        },
         "railway/preserved": {
           "name": "Museorata"
         },
@@ -5402,13 +5435,22 @@
         },
         "type/boundary": {
           "name": "Raja",
-          "terms": ["raja", "raja-aita", "maaraja", "rajaviiva", "alueraja", "tontinraja"]
+          "terms": ["raja", "raja-aita", "maaraja", "rajaviiva", "alueraja", "tontinraja"],
+          "relation": {
+            "role_labels": {
+              "inner": "Sisäreuna",
+              "outer": "Ulkoreuna"
+            }
+          }
         },
         "type/boundary/administrative": {
           "name": "Hallinnollinen raja",
           "relation": {
             "role_labels": {
-              "label": "Nimike"
+              "admin_centre": "Pääkaupunki / hallintokeskus",
+              "label": "Nimike",
+              "inner": "Sisäreuna",
+              "outer": "Ulkoreuna"
             }
           },
           "terms": ["hallinnollinen raja", "alueraja", "rajaviiva", "kunnanraja", "valtion raja", "reuna"]
@@ -5422,7 +5464,15 @@
           "name": "Ajokaistajatkuvuus"
         },
         "type/destination_sign": {
-          "name": "Määränpääkyltti"
+          "name": "Määränpääkyltti",
+          "relation": {
+            "role_labels": {
+              "intersection": "Risteys",
+              "sign": "Fyysinen liikennemerkki",
+              "from": "Kohteesta",
+              "to": "Kohteeseen"
+            }
+          }
         },
         "type/enforcement": {
           "name": "Valvonta"
@@ -5431,40 +5481,129 @@
           "name": "Nopeuskamera"
         },
         "type/multipolygon": {
-          "name": "Multipolygoni"
+          "name": "Multipolygoni",
+          "relation": {
+            "role_labels": {
+              "inner": "Sisäreuna",
+              "outer": "Ulkoreuna"
+            }
+          }
         },
         "type/public_transport/stop_area_group": {
           "name": "Joukkoliikennealueiden ryhmä"
         },
         "type/restriction": {
           "name": "Rajoitus",
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          },
           "terms": ["rajoitus", "este", "kielto", "säännöstely", "rajoite"]
+        },
+        "type/restriction/no_entry": {
+          "name": "Ei sisäänpääsyä",
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          }
+        },
+        "type/restriction/no_exit": {
+          "name": "Ei uloskäyntiä",
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          }
         },
         "type/restriction/no_left_turn": {
           "name": "Ei saa kääntyä vasemmalle",
-          "terms": ["vasemmalle kääntyminen kielletty", "kääntymiskielto", "kielto", "rajoitus"]
+          "terms": ["vasemmalle kääntyminen kielletty", "kääntymiskielto", "kielto", "rajoitus"],
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          }
         },
         "type/restriction/no_right_turn": {
           "name": "Ei saa kääntyä oikealle",
-          "terms": ["oikealle kääntyminen kielletty", "kääntymiskielto", "kielto", "rajoitus"]
+          "terms": ["oikealle kääntyminen kielletty", "kääntymiskielto", "kielto", "rajoitus"],
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          }
         },
         "type/restriction/no_straight_on": {
-          "name": "Suoraan ajo kielletty"
+          "name": "Suoraan ajo kielletty",
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          }
         },
         "type/restriction/no_u_turn": {
-          "name": "U-käännös kielletty"
+          "name": "U-käännös kielletty",
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          }
         },
         "type/restriction/only_left_turn": {
-          "name": "Pakollinen kääntyminen vasemmalle"
+          "name": "Pakollinen kääntyminen vasemmalle",
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          }
         },
         "type/restriction/only_right_turn": {
-          "name": "Pakollinen kääntyminen oikealle"
+          "name": "Pakollinen kääntyminen oikealle",
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          }
         },
         "type/restriction/only_straight_on": {
-          "name": "Pakollinen ajosuunta suoraan"
+          "name": "Pakollinen ajosuunta suoraan",
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          }
         },
         "type/restriction/only_u_turn": {
-          "name": "Pakollinen u-käännös"
+          "name": "Pakollinen u-käännös",
+          "relation": {
+            "role_labels": {
+              "from": "Kohteesta",
+              "to": "Kohteeseen",
+              "via": "Kautta"
+            }
+          }
         },
         "type/route": {
           "name": "Reitti",
@@ -5547,7 +5686,15 @@
           "name": "Ryhmä"
         },
         "type/waterway": {
-          "name": "Vesireitti"
+          "name": "Vesireitti",
+          "relation": {
+            "role_labels": {
+              "main_stream": "Pääuoma",
+              "mouth": "Suu",
+              "side_stream": "Sivu-uoma",
+              "spring": "Lähde"
+            }
+          }
         },
         "waterway": {
           "name": "Vesireittikohde"
@@ -5659,6 +5806,10 @@
         },
         "railway/station": {
           "name": "Rautatieasema",
+          "terms": ["juna", "rautatie", "rata", "raide", "asema", "pysäkki"]
+        },
+        "railway/stop": {
+          "name": "Junan pysähtymiskohta",
           "terms": ["juna", "rautatie", "rata", "raide", "asema", "pysäkki"]
         },
         "office/travel_agent": {

@@ -155,7 +155,7 @@ Maelezo unayoweka huongezwa moja kwa moja kwenye OpenStreetMap kwa jina lako, bi
     <string name="quest_sport_ice_hockey">Mchezo wa magongo unaochezewa kwenye barafu</string>
     <string name="quest_sport_netball">mpira wa nyavu</string>
     <string name="quest_sport_rugby">mchezo wa raga</string>
-    <string name="quest_select_hint">Chagua:</string>
+    <string name="quest_select_hint">Chagua</string>
     <string name="quest_sport_manySports_confirmation_description">Je, uwanja huu wa michezo umeundwa kwa ajili ya michezo hii haswa (alama na vifaa vipo) au kama uwanja wa michezo wa madhumuni ya jumla kwa kila aina ya michezo?</string>
     <string name="quest_manySports_confirmation_specific">Hasa hizi</string>
     <string name="quest_manySports_confirmation_generic">Madhumuni ya jumla</string>
@@ -359,7 +359,6 @@ Ikiwa hakuna ishara kwenye barabara nzima zinazotumika kwa sehemu iliyoangaziwa,
     <string name="quest_generic_item_invalid_value">Tafadhali chagua thamani mahususi zaidi.</string>
     <string name="quest_buildingType_answer_multiple_types">Ina madhumuni mengi</string>
     <string name="quest_buildingType_answer_multiple_types_description">Chagua tu kusudi kuu la jengo hili. Kwa mfano, ikiwa kuna duka kwenye ghorofa ya chini na vyumba juu yake, bado ni jengo la ghorofa.</string>
-    <string name="quest_buildingType_answer_construction_site">Bado inajengwa</string>
     <string name="quest_buildingType_residential">Makazi</string>
     <string name="quest_buildingType_residential_description">kujenga mahali ambapo watu wanaishi</string>
     <string name="quest_buildingType_house">Nyumba</string>
@@ -578,7 +577,6 @@ Ikiwa hakuna ishara kwenye barabara nzima zinazotumika kwa sehemu iliyoangaziwa,
     <string name="link_welcome_mat_description">Maelezo ya jumla kuhusu OpenStreetMap na jinsi ya kufanya kazi na OSM kama shirika</string>
     <string name="link_mapillary_description">Huduma na programu ya kushiriki picha za kiwango cha barabarani zilizo na watu wengi, kwa ruhusa ya wazi kuzitumia kuchangia OSM.</string>
     <string name="link_openstreetcam_description">Huduma na programu ya kushiriki picha za kiwango cha barabarani zilizo na watu wengi, kwa ruhusa ya wazi kuzitumia kuchangia OSM.</string>
-    <string name="link_openrouteservice_wheelchair_description">Usafirishaji wa zamu kwa zamu kwa watumiaji wa viti vya magurudumu</string>
     <string name="link_nominatim_description">Kijiokoda ya taarifa ya OSM, inayotumiwa na huduma zingine nyingi</string>
     <string name="link_city_roads_description">Sambaza barabara zote za jiji, kwa kuchapishwa michoro kwenye flana na vikombe,...</string>
     <string name="link_myosmatic_description">Tengeneza ramani za jiji zinazoweza kuchapishwa kwa hatua chache rahisi, kwa kuonesha muelekeo ya mitaa.</string>
@@ -586,7 +584,6 @@ Ikiwa hakuna ishara kwenye barabara nzima zinazotumika kwa sehemu iliyoangaziwa,
     <string name="link_show_me_the_way_description">Tazama mabadiliko ya OSM yakifanyika kwa wakati halisi</string>
     <string name="link_osrm_description">Injini ya uelekezaji ya haraka zaidi kote</string>
     <string name="link_openrouteservice_description">Kuelekeza kwa aina mbalimbali za magari nawaenda kwa miguu, kila moja ikiwa na mapendeleo. Inaweza pia kuonyesha isokroni (eneo linaloweza kufikiwa baada ya dakika X kutoka mahali pa kuanzia).</string>
-    <string name="link_osm_haiku_description">Kutumia taarifa ya OSM kutengeneza haiku (aina ya ushairi wa Kijapani)</string>
     <string name="link_openinframap_description">Ramani inayoonyesha miundombinu ya nishati, mawasiliano ya simu, gesi na mafuta</string>
     <string name="link_openorienteeringmap_description">Unda ramani zinazoweza kuchapishwa za mchezo wa uelekezaji</string>
     <string name="link_openstreetbrowser_description">Ramani ya kuvinjari vipengele vya ramani ya OpenStreetMap kwa vipengele</string>
@@ -697,13 +694,10 @@ Ikiwa hakuna ishara kwenye barabara nzima zinazotumika kwa sehemu iliyoangaziwa,
     <string name="pref_title_sync2">Tuma majibu moja kwa moja</string>
     <string name="open_url">Fungua URL</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Kihistoria</string>
-    <string name="quest_buildingType_historic_description">jengo la thamani la kihistoria, lililojengwa kwa madhumuni yasiyojulikana au yasiyoeleweka</string>
     <string name="quest_buildingType_abandoned">Kutelekezwa</string>
     <string name="quest_buildingType_abandoned_description">jengo lisilotumika ambalo kazi yake ya awali au madhumuni yake hayajajuulikana</string>
     <string name="quest_buildingType_ruins">Magofu</string>
     <string name="quest_buildingType_ruins_description">jengo lililoharibika, lililotenggwa na lisilotambulika</string>
-    <string name="link_disaster_ninja_description">Ramani inayoonyesha majanga asilia ya hivi majuzi, ya kuvutia kwa wachora ramani wa kibinadamu. Pia, huonyesha takwimu nyingi za kuvutia za kuchanganua jinsi maeneo yalivyopangwa vizuri na kusasishwa.</string>
     <string name="quest_lanes_title">Je, barabara hii ina njia ngapi za magari?</string>
     <string name="quest_lanes_answer_noLanes">Hakuna vichochoro vilivyowekwa alama</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Ina njia mbili za upande wa kushoto</string>

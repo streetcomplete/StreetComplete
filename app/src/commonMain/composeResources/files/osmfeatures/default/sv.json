@@ -825,6 +825,10 @@
           "name": "Judisk synagoga",
           "terms": ["synagoga", "tempel", "gudshus", "bönehus", "böneplats", "missionshus", "dom", "katedral", "helgedom", "gudstjänstlokal", "tro", "religion", "jude", "judendom", "judisk", "tillbedjan", "predikan"]
         },
+        "amenity/place_of_worship/multifaith": {
+          "name": "Flerreligiös plats för religionsutövning",
+          "terms": ["flerreligiös", "plats för religionsutövning", "böneplats"]
+        },
         "amenity/place_of_worship/muslim": {
           "name": "Muslimsk moské",
           "terms": ["moské", "gudshus", "kyrkobyggnad", "bönehus", "böneplats", "helgedom", "gudstjänstlokal", "tro", "religion", "tillbedjan", "muslim", "muslimsk", "predikan", "minaret"]
@@ -1055,6 +1059,10 @@
         "amenity/shelter/public_transport": {
           "name": "Väderskydd för kollektivtrafik",
           "terms": ["väderskydd för kollektivtrafik", "busskur", "busshållplats", "väderskydd", "väntplats", "skydd", "spårvagnshållplats"]
+        },
+        "amenity/shelter/sun_shelter": {
+          "name": "Solskydd",
+          "terms": ["solskydd", "solskjul"]
         },
         "amenity/shower": {
           "name": "Dusch",
@@ -1354,6 +1362,12 @@
         },
         "area": {
           "name": "Yta",
+          "relation": {
+            "role_labels": {
+              "inner": "Inre kant",
+              "outer": "Yttre kant"
+            }
+          },
           "terms": ["yta", "areal", "område", "plan", "utrymme", "fällt", "mark"]
         },
         "area/footway": {
@@ -2497,6 +2511,10 @@
         },
         "highway/crossing/informal": {
           "name": "Informell korsning"
+        },
+        "highway/crossing/traffic_signals": {
+          "name": "Övergångsställe med trafiksignaler",
+          "terms": ["övergångsställe med trafiksignaler", "signalreglerat övergångsställe", "trafiksignal"]
         },
         "highway/crossing/uncontrolled": {
           "name": "Markerad korsning",
@@ -4983,6 +5001,10 @@
           "name": "Ställverk",
           "terms": ["ställverk", "brytarstation", "elställverk", "omkopplingsstation", "växlarutrustning", "elbrytare", "kraftställverk", "distributionsställverk", "omkopplingsutrustning", "strömställare"]
         },
+        "power/terminal": {
+          "name": "Kraftledningsfäste på byggnad",
+          "terms": ["kraftledningsfäste", "byggnadsfäste", "kraftledningsankare", "elanslutning"]
+        },
         "power/tower": {
           "name": "Högspänningsmast",
           "terms": ["högspänningsmast", "kraftledningsstolpe", "kraftledningsmast", "mast"]
@@ -5112,6 +5134,14 @@
         },
         "public_transport/stop_area": {
           "name": "Bytespunkt / knutpunkt",
+          "relation": {
+            "role_labels": {
+              "entrance": "Ingång",
+              "subway_entrance": "Tunnelbaneingång",
+              "stop": "Stopp",
+              "platform": "Plattform"
+            }
+          },
           "terms": ["bytespunkt", "transit", "resecenter", "station", "terminal", "byte", "kollektivtrafik", "linjetrafik", "transport", "hållplats", "knutpunkt"]
         },
         "public_transport/stop_position": {
@@ -5211,6 +5241,10 @@
         "railway/narrow_gauge": {
           "name": "Smalspårbana",
           "terms": ["smalspårbana", "smalspår", "smalspårig", "smalspårig bana", "smalspårig järnväg", "järnväg"]
+        },
+        "railway/platform_edge": {
+          "name": "Plattformskant",
+          "terms": ["plattformskant", "perrongkant"]
         },
         "railway/preserved": {
           "name": "Museijärnväg",
@@ -6315,13 +6349,22 @@
         },
         "type/boundary": {
           "name": "Gräns",
-          "terms": ["gräns", "gränslinje", "administrativ gräns"]
+          "terms": ["gräns", "gränslinje", "administrativ gräns"],
+          "relation": {
+            "role_labels": {
+              "inner": "Inre kant",
+              "outer": "Yttre kant"
+            }
+          }
         },
         "type/boundary/administrative": {
           "name": "Administrativ gräns",
           "relation": {
             "role_labels": {
-              "label": "Etikett"
+              "admin_centre": "Huvudort / säte",
+              "label": "Etikett",
+              "inner": "Inre kant",
+              "outer": "Yttre kant"
             }
           },
           "terms": ["administrativ gräns", "gräns", "stat", "territorium", "administrativ enhet"]
@@ -6336,6 +6379,14 @@
         },
         "type/destination_sign": {
           "name": "Destinationsskylt",
+          "relation": {
+            "role_labels": {
+              "intersection": "Korsning",
+              "sign": "Fysiskt tecken",
+              "from": "Från",
+              "to": "Till"
+            }
+          },
           "terms": ["destinationsskylt", "vägvisning", "vägvisare", "skylt", "destination", "vägskylt"]
         },
         "type/enforcement": {
@@ -6348,7 +6399,13 @@
         },
         "type/multipolygon": {
           "name": "Multipolygon",
-          "terms": ["multipolygon", "polygon", "komplex yta"]
+          "terms": ["multipolygon", "polygon", "komplex yta"],
+          "relation": {
+            "role_labels": {
+              "inner": "Inre kant",
+              "outer": "Yttre kant"
+            }
+          }
         },
         "type/public_transport/stop_area_group": {
           "name": "Grupp av stopp för kollektivtrafik",
@@ -6356,47 +6413,150 @@
         },
         "type/restriction": {
           "name": "Restriktion",
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          },
           "terms": ["restriktion", "inskränkning", "förbehåll", "begränsning"]
+        },
+        "type/restriction/no_entry": {
+          "name": "Infart förbjuden",
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          }
+        },
+        "type/restriction/no_exit": {
+          "name": "Utfart förbjuden",
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/no_left_turn": {
           "name": "Ingen vänstersväng",
-          "terms": ["ingen vänstersväng", "sväng ej vänster"]
+          "terms": ["ingen vänstersväng", "sväng ej vänster"],
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/no_right_turn": {
           "name": "Ingen högersväng",
-          "terms": ["ingen högersväng", "ej högersväng", "sväng ej höger"]
+          "terms": ["ingen högersväng", "ej högersväng", "sväng ej höger"],
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/no_straight_on": {
           "name": "Ej rakt fram",
-          "terms": ["fortsätt ej framåt", "ej rakt fram"]
+          "terms": ["fortsätt ej framåt", "ej rakt fram"],
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/no_u_turn": {
           "name": "Ingen U-sväng",
-          "terms": ["ingen u-sväng", "får ej vända", "vändförbud"]
+          "terms": ["ingen u-sväng", "får ej vända", "vändförbud"],
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/only_left_turn": {
           "name": "Enbart vänstersväng",
-          "terms": ["endast vänstersväng", "vänstersväng", "vänster", "sväng vänster"]
+          "terms": ["endast vänstersväng", "vänstersväng", "vänster", "sväng vänster"],
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/only_right_turn": {
           "name": "Enbart högersväng",
-          "terms": ["endast högersväng", "högersväng", "höger", "sväng höger"]
+          "terms": ["endast högersväng", "högersväng", "höger", "sväng höger"],
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/only_straight_on": {
           "name": "Enbart rakt fram",
-          "terms": ["enbart rakt fram", "fortsätt framåt", "får ej svänga"]
+          "terms": ["enbart rakt fram", "fortsätt framåt", "får ej svänga"],
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          }
         },
         "type/restriction/only_u_turn": {
           "name": "Enbart U-sväng",
-          "terms": ["enbart u-sväng", "måste vända", "u-sväng"]
+          "terms": ["enbart u-sväng", "måste vända", "u-sväng"],
+          "relation": {
+            "role_labels": {
+              "from": "Från",
+              "to": "Till",
+              "via": "Via"
+            }
+          }
         },
         "type/route": {
           "name": "Rutt",
-          "terms": ["rutt", "färdväg", "färdled"]
+          "terms": ["rutt", "färdväg", "färdled"],
+          "relation": {
+            "role_labels": {
+              "": "Ruttsegment",
+              "forward": "Ruttsegment (framåt)",
+              "backward": "Ruttsegment (bakåt)"
+            }
+          }
         },
         "type/route/aerialway": {
           "name": "Linbanerutt",
-          "terms": ["linbanerutt", "linbana", "rutt för linbana"]
+          "terms": ["linbanerutt", "linbana", "rutt för linbana"],
+          "relation": {
+            "role_labels": {
+              "": "Ruttsegment",
+              "backward": "Ruttsegment (bakåt)",
+              "forward": "Ruttsegment (framåt)",
+              "platform": "Plattform",
+              "platform_entry_only": "Plattform (endast påstigning)",
+              "platform_exit_only": "Plattform (endast avstigning)",
+              "stop": "Stopp",
+              "stop_entry_only": "Stopp (endast påstigning)",
+              "stop_exit_only": "Stopp (endast avstigning)"
+            }
+          }
         },
         "type/route/bicycle": {
           "name": "Cykelled",
@@ -6404,6 +6564,19 @@
         },
         "type/route/bus": {
           "name": "Busslinje",
+          "relation": {
+            "role_labels": {
+              "": "Ruttsegment",
+              "backward": "Ruttsegment (bakåt)",
+              "forward": "Ruttsegment (framåt)",
+              "platform": "Plattform",
+              "platform_entry_only": "Plattform (endast påstigning)",
+              "platform_exit_only": "Plattform (endast avstigning)",
+              "stop": "Stopp",
+              "stop_entry_only": "Stopp (endast påstigning)",
+              "stop_exit_only": "Stopp (endast avstigning)"
+            }
+          },
           "terms": ["bussrutt", "bussväg", "bussled", "busslinje"]
         },
         "type/route/climbing": {
@@ -6416,7 +6589,20 @@
         },
         "type/route/ferry": {
           "name": "Färjerutt",
-          "terms": ["färjerutt", "båtrutt", "båtlinjetrafik"]
+          "terms": ["färjerutt", "båtrutt", "båtlinjetrafik"],
+          "relation": {
+            "role_labels": {
+              "": "Ruttsegment",
+              "backward": "Ruttsegment (bakåt)",
+              "forward": "Ruttsegment (framåt)",
+              "platform": "Plattform",
+              "platform_entry_only": "Plattform (endast påstigning)",
+              "platform_exit_only": "Plattform (endast avstigning)",
+              "stop": "Stopp",
+              "stop_entry_only": "Stopp (endast påstigning)",
+              "stop_exit_only": "Stopp (endast avstigning)"
+            }
+          }
         },
         "type/route/foot": {
           "name": "Vandringsled",
@@ -6432,11 +6618,37 @@
         },
         "type/route/light_rail": {
           "name": "Rutt på snabbspårväg / stadsbana",
-          "terms": ["rutt på smalspårig järnväg", "smalspårig järnväg", "smalspår", "järnväg", "järnvägsrutt", "tågrutt", "tågnät", "järnvägsförbindelse", "snabbspårväg", "stadsbana", "rutt för snabbspårväg", "rutt för stadsbana"]
+          "terms": ["rutt på smalspårig järnväg", "smalspårig järnväg", "smalspår", "järnväg", "järnvägsrutt", "tågrutt", "tågnät", "järnvägsförbindelse", "snabbspårväg", "stadsbana", "rutt för snabbspårväg", "rutt för stadsbana"],
+          "relation": {
+            "role_labels": {
+              "": "Ruttsegment",
+              "backward": "Ruttsegment (bakåt)",
+              "forward": "Ruttsegment (framåt)",
+              "platform": "Plattform",
+              "platform_entry_only": "Plattform (endast påstigning)",
+              "platform_exit_only": "Plattform (endast avstigning)",
+              "stop": "Stopp",
+              "stop_entry_only": "Stopp (endast påstigning)",
+              "stop_exit_only": "Stopp (endast avstigning)"
+            }
+          }
         },
         "type/route/monorail": {
           "name": "Monorailrutt",
-          "terms": ["monorail", "enskensbana", "balkbana", "räls", "spår", "kollektivtrafik", "linjetrafik", "transport"]
+          "terms": ["monorail", "enskensbana", "balkbana", "räls", "spår", "kollektivtrafik", "linjetrafik", "transport"],
+          "relation": {
+            "role_labels": {
+              "": "Ruttsegment",
+              "backward": "Ruttsegment (bakåt)",
+              "forward": "Ruttsegment (framåt)",
+              "platform": "Plattform",
+              "platform_entry_only": "Plattform (endast påstigning)",
+              "platform_exit_only": "Plattform (endast avstigning)",
+              "stop": "Stopp",
+              "stop_entry_only": "Stopp (endast påstigning)",
+              "stop_exit_only": "Stopp (endast avstigning)"
+            }
+          }
         },
         "type/route/mtb": {
           "name": "Mountainbike-led",
@@ -6460,19 +6672,71 @@
         },
         "type/route/subway": {
           "name": "Tunnelbanerutt",
-          "terms": ["tunnelbanerutt", "tunnelbana"]
+          "terms": ["tunnelbanerutt", "tunnelbana"],
+          "relation": {
+            "role_labels": {
+              "": "Ruttsegment",
+              "backward": "Ruttsegment (bakåt)",
+              "forward": "Ruttsegment (framåt)",
+              "platform": "Plattform",
+              "platform_entry_only": "Plattform (endast påstigning)",
+              "platform_exit_only": "Plattform (endast avstigning)",
+              "stop": "Stopp",
+              "stop_entry_only": "Stopp (endast påstigning)",
+              "stop_exit_only": "Stopp (endast avstigning)"
+            }
+          }
         },
         "type/route/train": {
           "name": "Tågrutt",
-          "terms": ["tågrutt", "tågnät", "järnvägsrutt", "järnväg", "järnvägsförbindelse"]
+          "terms": ["tågrutt", "tågnät", "järnvägsrutt", "järnväg", "järnvägsförbindelse"],
+          "relation": {
+            "role_labels": {
+              "": "Ruttsegment",
+              "backward": "Ruttsegment (bakåt)",
+              "forward": "Ruttsegment (framåt)",
+              "platform": "Plattform",
+              "platform_entry_only": "Plattform (endast påstigning)",
+              "platform_exit_only": "Plattform (endast avstigning)",
+              "stop": "Stopp",
+              "stop_entry_only": "Stopp (endast påstigning)",
+              "stop_exit_only": "Stopp (endast avstigning)"
+            }
+          }
         },
         "type/route/tram": {
           "name": "Spårvagnsrutt",
-          "terms": ["spårvagnsrutt", "spårvagn", "spårvagnsnät", "spårvagnsräls", "spårvagnsförbindelse"]
+          "terms": ["spårvagnsrutt", "spårvagn", "spårvagnsnät", "spårvagnsräls", "spårvagnsförbindelse"],
+          "relation": {
+            "role_labels": {
+              "": "Ruttsegment",
+              "backward": "Ruttsegment (bakåt)",
+              "forward": "Ruttsegment (framåt)",
+              "platform": "Plattform",
+              "platform_entry_only": "Plattform (endast påstigning)",
+              "platform_exit_only": "Plattform (endast avstigning)",
+              "stop": "Stopp",
+              "stop_entry_only": "Stopp (endast påstigning)",
+              "stop_exit_only": "Stopp (endast avstigning)"
+            }
+          }
         },
         "type/route/trolleybus": {
           "name": "Trådbussrutt",
-          "terms": ["trådbussrutt", "trådbuss", "buss", "bussrutt", "kollektivtrafik", "spårlös", "spårvagn", "vag", "transit", "transport"]
+          "terms": ["trådbussrutt", "trådbuss", "buss", "bussrutt", "kollektivtrafik", "spårlös", "spårvagn", "vag", "transit", "transport"],
+          "relation": {
+            "role_labels": {
+              "": "Ruttsegment",
+              "backward": "Ruttsegment (bakåt)",
+              "forward": "Ruttsegment (framåt)",
+              "platform": "Plattform",
+              "platform_entry_only": "Plattform (endast påstigning)",
+              "platform_exit_only": "Plattform (endast avstigning)",
+              "stop": "Stopp",
+              "stop_entry_only": "Stopp (endast påstigning)",
+              "stop_exit_only": "Stopp (endast avstigning)"
+            }
+          }
         },
         "type/route_master": {
           "name": "Huvudrutt",
@@ -6492,6 +6756,14 @@
         },
         "type/waterway": {
           "name": "Vattenväg",
+          "relation": {
+            "role_labels": {
+              "main_stream": "Huvudfåra",
+              "mouth": "Mynning",
+              "side_stream": "Sidoflöde",
+              "spring": "Källa"
+            }
+          },
           "terms": ["vattenflöde", "vattendrag"]
         },
         "waterway": {
@@ -6612,6 +6884,10 @@
         "railway/station": {
           "name": "Järnvägsstation",
           "terms": ["järnvägsstation", "centralstation", "central", "huvudbangård", "tågstation", "järnvägshållplats", "tåghållplats", "trafikplats", "hållställe", "linjeplats", "hållplats"]
+        },
+        "railway/stop": {
+          "name": "Stopposition för tåg",
+          "terms": ["stopposition för tåg", "stopposition", "tåg", "kollektivtrafik", "linjetrafik", "transport", "hållplats", "tågstopp", "tågterminal", "tågstation", "järnvägsstopp", "järnvägsterminal", "järnvägsstation", "järnvägshållplats"]
         },
         "office/travel_agent": {
           "name": "Resebyrå",

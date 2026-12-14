@@ -4304,6 +4304,7 @@
           "name": "Vao",
           "terms": ["vao", "vado", "paso", "cruce", "cruzamento", "gual"]
         },
+        "type/route/aerialway": {},
         "type/restriction/no_straight_on": {},
         "type/restriction/only_left_turn": {},
         "type/restriction/only_right_turn": {},
@@ -4327,6 +4328,10 @@
         },
         "railway/station": {
           "name": "Estación de trens"
+        },
+        "railway/stop": {
+          "name": "Lugar de parada do tren",
+          "terms": ["punto detención", "transporte público", "tránsito", "transporte", "tren", "ferrocarril", "parada"]
         },
         "office/travel_agent": {
           "name": "Axencia de viaxes"

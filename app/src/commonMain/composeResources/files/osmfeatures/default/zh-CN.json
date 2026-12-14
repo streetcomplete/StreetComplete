@@ -338,6 +338,10 @@
           "name": "社区中心",
           "terms": ["社区", "街区", "居委", "社区交流中心", "社区活动中心", "中心", "活动", "会场", "会所", "文化", "娱乐"]
         },
+        "amenity/community_centre/cultural_centre": {
+          "name": "文化宫",
+          "terms": ["文化", "活动", "交流", "艺术", "美术", "书法", "文艺", "中心", "会所", "会场", "宫"]
+        },
         "amenity/community_centre/lgbtq": {
           "name": "性少数群体社区中心",
           "terms": ["lgb", "lgbt", "lgbtq", "同性恋", "双性恋", "双性", "跨性别", "酷儿", "同性恋活动", "同性恋大厅"]
@@ -383,7 +387,7 @@
           "terms": ["潜水中心", "潜水服务", "潜水"]
         },
         "amenity/doctors": {
-          "name": "私人诊所",
+          "name": "医院科室",
           "terms": ["医院", "医生", "医师", "护士", "科室", "医护", "医疗", "治疗", "办公室", "技师", "内科", "外科", "急诊科", "急诊", "五官科"]
         },
         "amenity/doctors/allergology": {
@@ -746,8 +750,8 @@
           "terms": ["p+r", "停车场", "转乘", "换乘", "停车"]
         },
         "amenity/parking/street-side": {
-          "name": "路边停车",
-          "terms": ["路边停车场"]
+          "name": "路边停车场",
+          "terms": ["停车场", "路边停车场"]
         },
         "amenity/parking/underground": {
           "name": "地下停车场",
@@ -767,7 +771,7 @@
         },
         "amenity/parking_surface": {
           "name": "地面停车场",
-          "terms": ["地面停车场", "露天停车场", "停车场"]
+          "terms": ["停车场", "地面停车场", "露天停车场"]
         },
         "amenity/payment_centre": {
           "name": "收银台",
@@ -897,8 +901,8 @@
           "terms": ["电器", "电子", "电子产品", "手机", "电脑", "平板", "计算器", "手表", "垃圾箱", "回收箱", "回收", "再利用"]
         },
         "amenity/recycling/container/green_waste": {
-          "name": "厨余垃圾箱",
-          "terms": ["厨余", "垃圾", "湿垃圾", "餐厨", "餐厨垃圾", "回收", "循环", "垃圾箱"]
+          "name": "绿化植物垃圾箱",
+          "terms": ["绿化", "绿化植物废弃物", "绿废", "花园垃圾", "园林垃圾", "垃圾", "湿垃圾", "回收", "循环", "垃圾箱"]
         },
         "amenity/recycling_centre": {
           "name": "回收站",
@@ -1254,7 +1258,7 @@
         },
         "amenity/vending_machine/feminine_hygiene": {
           "name": "女性卫生用品售货机",
-          "terms": ["女", "女性", "避孕套", "安全套", "月经", "棉条", "卫生巾", "卫生", "私人", "售货", "售卖", "自助", "自动", "付货", "零售", "贩卖", "售货机", "贩卖机"]
+          "terms": ["女", "女性", "避孕套", "安全套", "月经", "棉条", "卫生巾", "卫生", "售货", "售卖", "自助", "自动", "付货", "零售", "贩卖", "售货机", "贩卖机"]
         },
         "amenity/vending_machine/flowers": {
           "name": "花卉售货机",
@@ -1341,7 +1345,7 @@
           "terms": ["动物", "饮水", "水", "水源", "渴", "野生", "生命", "资源", "农业", "牧", "农"]
         },
         "amenity/weighbridge": {
-          "name": "汽车衡",
+          "name": "地磅",
           "terms": ["汽车衡", "地磅", "磅秤", "汽车", "货车"]
         },
         "animal/horse_walker": {
@@ -1359,7 +1363,7 @@
           "terms": ["区域", "面"]
         },
         "area/footway": {
-          "name": "步行区域",
+          "name": "步行道路区域",
           "terms": ["人行道区域"]
         },
         "area/highway": {
@@ -1730,7 +1734,7 @@
         },
         "building/garage": {
           "name": "独立车库",
-          "terms": ["车库", "私人车库", "独立车库"]
+          "terms": ["车库", "私人车库", "私有车库", "独立车库"]
         },
         "building/garages": {
           "name": "连排车库",
@@ -2499,6 +2503,10 @@
         "highway/crossing/informal": {
           "name": "非正式行人过街点"
         },
+        "highway/crossing/traffic_signals": {
+          "name": "有交通信号人行横道",
+          "terms": ["交通信号灯", "人行横道", "斑马线", "红绿灯"]
+        },
         "highway/crossing/uncontrolled": {
           "name": "有标线人行横道",
           "terms": ["标线", "人行横道", "斑马线", "划线"]
@@ -2739,7 +2747,7 @@
         },
         "highway/service/driveway": {
           "name": "车道",
-          "terms": ["车道;私家;私人;车库"]
+          "terms": ["车道", "行车"]
         },
         "highway/service/emergency_access": {
           "name": "消防通道",
@@ -3982,7 +3990,7 @@
         },
         "man_made/street_cabinet/waste": {
           "name": "私人垃圾回收箱",
-          "terms": ["私家", "私人", "垃圾收集箱", "垃圾回收箱", "垃圾运转箱"]
+          "terms": ["私家", "私人", "私有", "垃圾收集箱", "垃圾回收箱", "垃圾运转箱"]
         },
         "man_made/surveillance": {
           "name": "监视器",
@@ -4560,7 +4568,7 @@
         },
         "office/private_investigator": {
           "name": "私家侦探事务所",
-          "terms": ["侦探", "私家", "私家侦探", "私人", "侦查", "侦察", "民商", "调查", "推理", "行踪", "诈骗", "取证", "警察", "警官"]
+          "terms": ["侦探", "私家", "私家侦探", "私人", "私有", "侦查", "侦察", "民商", "调查", "推理", "行踪", "诈骗", "取证", "警察", "警官"]
         },
         "office/property_management": {
           "name": "物业管理/租赁",
@@ -5273,7 +5281,7 @@
         },
         "railway/turntable": {
           "name": "铁路转车盘",
-          "terms": ["铁路转车台", "铁路调车转盘"]
+          "terms": ["转车盘", "转车台", "调车转盘", "铁路转车台", "铁路调车转盘"]
         },
         "railway/yard": {
           "name": "铁路车场",
@@ -6333,7 +6341,7 @@
           "relation": {
             "role_labels": {
               "admin_centre": "治所",
-              "label": "标签",
+              "label": "地名标签",
               "inner": "内部边界",
               "outer": "外部边界"
             }
@@ -6350,13 +6358,15 @@
         },
         "type/destination_sign": {
           "name": "目的地标识",
-          "terms": ["目的地标识", "目的地标志", "出口目的地标识", "出口目的地标志"],
           "relation": {
             "role_labels": {
+              "intersection": "岔路口",
+              "sign": "标识牌",
               "from": "起点",
               "to": "终点"
             }
-          }
+          },
+          "terms": ["目的地标识", "目的地标志", "出口目的地标识", "出口目的地标志"]
         },
         "type/enforcement": {
           "name": "执行措施",
@@ -6504,8 +6514,8 @@
           "terms": ["路线", "路径"]
         },
         "type/route/aerialway": {
-          "name": "飞机航路",
-          "terms": ["飞机航路", "航路", "空中航线", "飞机航线"]
+          "name": "索道线路",
+          "terms": ["索道", "缆车", "飞索", "索道线路"]
         },
         "type/route/bicycle": {
           "name": "自行车线路",
@@ -6525,7 +6535,7 @@
         },
         "type/route/ferry": {
           "name": "渡轮航线",
-          "terms": ["渡轮航线", "轮渡航线"]
+          "terms": ["水路", "航线", "航路", "轮船", "渡轮航线", "轮渡航线"]
         },
         "type/route/foot": {
           "name": "步行路线",
@@ -6601,6 +6611,14 @@
         },
         "type/waterway": {
           "name": "水路",
+          "relation": {
+            "role_labels": {
+              "main_stream": "主要溪流",
+              "mouth": "河口",
+              "side_stream": "次要溪流",
+              "spring": "泉眼"
+            }
+          },
           "terms": ["水路", "水系", "水道", "航道", "水沟", "河道", "河流", "流域", "水体", "水域"]
         },
         "waterway": {
@@ -6608,7 +6626,7 @@
         },
         "waterway/access_point": {
           "name": "水域通行点",
-          "terms": ["水域", "水道", "通行", "点"]
+          "terms": ["水域", "水道", "通行", "点", "下水点", "入水点", "下船点"]
         },
         "waterway/boatyard": {
           "name": "船舶库",
@@ -6623,8 +6641,8 @@
           "terms": ["船闸", "水闸", "运河", "闸室", "航道", "闸门"]
         },
         "waterway/dam": {
-          "name": "水坝",
-          "terms": ["水坝", "大坝"]
+          "name": "坝",
+          "terms": ["坝", "水坝", "大坝", "坝体"]
         },
         "waterway/ditch": {
           "name": "水沟",
@@ -6708,7 +6726,7 @@
         },
         "route/ferry": {
           "name": "渡轮航线",
-          "terms": ["渡轮航线", "轮渡航线"]
+          "terms": ["水路", "航线", "航路", "轮船", "渡轮航线", "轮渡航线"]
         },
         "railway/halt": {
           "name": "乘降所",
@@ -6721,6 +6739,10 @@
         "railway/station": {
           "name": "列车站",
           "terms": ["列车", "火车", "火车站", "城际", "动车", "高铁", "铁路", "车站"]
+        },
+        "railway/stop": {
+          "name": "列车停车点",
+          "terms": ["列车", "火车", "动车", "高铁", "停车处", "停车点"]
         },
         "office/travel_agent": {
           "name": "旅行社",

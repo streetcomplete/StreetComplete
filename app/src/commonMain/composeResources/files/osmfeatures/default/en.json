@@ -292,10 +292,22 @@
           }
         },
         "type/route": {
-          "name": "Route"
+          "name": "Route",
+          "relation": {
+            "role_labels": {
+              "": "Route Segment",
+              "forward": "Route Segment (Forward)",
+              "backward": "Route Segment (Backward)"
+            }
+          }
         },
         "type/route_master": {
-          "name": "Route Master"
+          "name": "Route Master",
+          "relation": {
+            "role_labels": {
+              "": ""
+            }
+          }
         },
         "type/site": {
           "name": "Site"
@@ -332,13 +344,39 @@
         },
         "type/route/aerialway": {
           "name": "Aerial Route",
-          "terms": ["aerialway"]
+          "terms": ["aerialway"],
+          "relation": {
+            "role_labels": {
+              "stop": "Stop",
+              "stop_exit_only": "Stop (Drop-Off Only)",
+              "stop_entry_only": "Stop (Pick-Up Only)",
+              "platform": "Platform",
+              "platform_exit_only": "Platform (Drop-Off Only)",
+              "platform_entry_only": "Platform (Pick-Up Only)",
+              "": "Route Segment",
+              "forward": "Route Segment (Forward)",
+              "backward": "Route Segment (Backward)"
+            }
+          }
         },
         "type/route/bicycle": {
           "name": "Bicycle Route"
         },
         "type/route/bus": {
-          "name": "Bus Route"
+          "name": "Bus Route",
+          "relation": {
+            "role_labels": {
+              "stop": "Stop",
+              "stop_exit_only": "Stop (Drop-Off Only)",
+              "stop_entry_only": "Stop (Pick-Up Only)",
+              "platform": "Platform",
+              "platform_exit_only": "Platform (Drop-Off Only)",
+              "platform_entry_only": "Platform (Pick-Up Only)",
+              "": "Route Segment",
+              "forward": "Route Segment (Forward)",
+              "backward": "Route Segment (Backward)"
+            }
+          }
         },
         "type/route/climbing": {
           "name": "Climbing Route",
@@ -350,7 +388,20 @@
         },
         "type/route/ferry": {
           "name": "Ferry Route",
-          "terms": ["boat", "merchant vessel", "ship", "water bus", "water shuttle", "water taxi"]
+          "terms": ["boat", "merchant vessel", "ship", "water bus", "water shuttle", "water taxi"],
+          "relation": {
+            "role_labels": {
+              "stop": "Stop",
+              "stop_exit_only": "Stop (Drop-Off Only)",
+              "stop_entry_only": "Stop (Pick-Up Only)",
+              "platform": "Platform",
+              "platform_exit_only": "Platform (Drop-Off Only)",
+              "platform_entry_only": "Platform (Pick-Up Only)",
+              "": "Route Segment",
+              "forward": "Route Segment (Forward)",
+              "backward": "Route Segment (Backward)"
+            }
+          }
         },
         "type/route/foot": {
           "name": "Walking Route"
@@ -363,10 +414,36 @@
           "terms": ["horse riding route", "horse trail", "riding route", "trail riding"]
         },
         "type/route/light_rail": {
-          "name": "Light Rail Route"
+          "name": "Light Rail Route",
+          "relation": {
+            "role_labels": {
+              "stop": "Stop",
+              "stop_exit_only": "Stop (Drop-Off Only)",
+              "stop_entry_only": "Stop (Pick-Up Only)",
+              "platform": "Platform",
+              "platform_exit_only": "Platform (Drop-Off Only)",
+              "platform_entry_only": "Platform (Pick-Up Only)",
+              "": "Route Segment",
+              "forward": "Route Segment (Forward)",
+              "backward": "Route Segment (Backward)"
+            }
+          }
         },
         "type/route/monorail": {
-          "name": "Monorail Route"
+          "name": "Monorail Route",
+          "relation": {
+            "role_labels": {
+              "stop": "Stop",
+              "stop_exit_only": "Stop (Drop-Off Only)",
+              "stop_entry_only": "Stop (Pick-Up Only)",
+              "platform": "Platform",
+              "platform_exit_only": "Platform (Drop-Off Only)",
+              "platform_entry_only": "Platform (Pick-Up Only)",
+              "": "Route Segment",
+              "forward": "Route Segment (Forward)",
+              "backward": "Route Segment (Backward)"
+            }
+          }
         },
         "type/route/mtb": {
           "name": "Mountain Biking Route",
@@ -385,16 +462,68 @@
           "name": "Road Route"
         },
         "type/route/subway": {
-          "name": "Subway Route"
+          "name": "Subway Route",
+          "relation": {
+            "role_labels": {
+              "stop": "Stop",
+              "stop_exit_only": "Stop (Drop-Off Only)",
+              "stop_entry_only": "Stop (Pick-Up Only)",
+              "platform": "Platform",
+              "platform_exit_only": "Platform (Drop-Off Only)",
+              "platform_entry_only": "Platform (Pick-Up Only)",
+              "": "Route Segment",
+              "forward": "Route Segment (Forward)",
+              "backward": "Route Segment (Backward)"
+            }
+          }
         },
         "type/route/train": {
-          "name": "Train Route"
+          "name": "Train Route",
+          "relation": {
+            "role_labels": {
+              "stop": "Stop",
+              "stop_exit_only": "Stop (Drop-Off Only)",
+              "stop_entry_only": "Stop (Pick-Up Only)",
+              "platform": "Platform",
+              "platform_exit_only": "Platform (Drop-Off Only)",
+              "platform_entry_only": "Platform (Pick-Up Only)",
+              "": "Route Segment",
+              "forward": "Route Segment (Forward)",
+              "backward": "Route Segment (Backward)"
+            }
+          }
         },
         "type/route/tram": {
-          "name": "Tram Route"
+          "name": "Tram Route",
+          "relation": {
+            "role_labels": {
+              "stop": "Stop",
+              "stop_exit_only": "Stop (Drop-Off Only)",
+              "stop_entry_only": "Stop (Pick-Up Only)",
+              "platform": "Platform",
+              "platform_exit_only": "Platform (Drop-Off Only)",
+              "platform_entry_only": "Platform (Pick-Up Only)",
+              "": "Route Segment",
+              "forward": "Route Segment (Forward)",
+              "backward": "Route Segment (Backward)"
+            }
+          }
         },
         "type/route/trolleybus": {
-          "name": "Trolleybus Route"
+          "name": "Trolleybus Route",
+          "relation": {
+            "role_labels": {
+              "stop": "Stop",
+              "stop_exit_only": "Stop (Drop-Off Only)",
+              "stop_entry_only": "Stop (Pick-Up Only)",
+              "platform": "Platform",
+              "platform_exit_only": "Platform (Drop-Off Only)",
+              "platform_entry_only": "Platform (Pick-Up Only)",
+              "": "Route Segment",
+              "forward": "Route Segment (Forward)",
+              "backward": "Route Segment (Backward)"
+            }
+          }
         },
         "type/restriction/no_entry": {
           "name": "No Entry",
@@ -497,7 +626,12 @@
           }
         },
         "type/public_transport/stop_area_group": {
-          "name": "Transit Stop Area Group"
+          "name": "Transit Stop Area Group",
+          "relation": {
+            "role_labels": {
+              "": ""
+            }
+          }
         },
         "type/enforcement/maxspeed": {
           "name": "Speed Limit Enforcement",
@@ -1330,7 +1464,7 @@
         },
         "shop/shoes": {
           "name": "Shoe Store",
-          "terms": ["boots", "cleats", "clogs", "footwear", "heels", "loafers", "oxfords", "sandals", "slippers", "sneakers"]
+          "terms": ["boots", "cleats", "clogs", "footwear", "heels", "loafers", "oxfords", "sandals", "shoes", "slippers", "sneakers"]
         },
         "shop/spices": {
           "name": "Spice Shop",
@@ -1553,6 +1687,10 @@
           "name": "Train Station",
           "terms": ["public transit", "public transportation", "rail", "railway station", "station", "terminal", "track", "train", "transit", "transportation"]
         },
+        "railway/stop": {
+          "name": "Train Stopping Location",
+          "terms": ["public transit", "public transportation", "rail", "track", "train", "transit", "transportation"]
+        },
         "railway/tram_stop": {
           "name": "Tram Stopping Position"
         },
@@ -1729,7 +1867,16 @@
           "terms": ["bus", "electric", "public transit", "public transportation", "station", "streetcar", "terminal", "trackless", "tram", "transit", "transportation", "trolley"]
         },
         "public_transport/stop_area": {
-          "name": "Transit Stop Area"
+          "name": "Transit Stop Area",
+          "relation": {
+            "role_labels": {
+              "entrance": "Entrance",
+              "subway_entrance": "Subway Entrance",
+              "": "",
+              "stop": "Stop",
+              "platform": "Platform"
+            }
+          }
         },
         "public_transport/stop_position_aerialway": {
           "name": "Aerialway Stopping Location",
@@ -1875,6 +2022,10 @@
         "power/switchgear": {
           "name": "Switchgear"
         },
+        "power/terminal": {
+          "name": "Building Power Anchor",
+          "terms": ["attachment", "connection", "electric terminal", "electrical terminal", "power line attachment", "service entrance"]
+        },
         "power/tower": {
           "name": "High-Voltage Tower",
           "terms": ["electric", "power", "power tower", "pylon", "transmission tower"]
@@ -1963,6 +2114,10 @@
           "name": "Hanging Spinner",
           "aliases": ["Aerial Rotator", "Aerial Spinner", "Hanging Roundabout"]
         },
+        "playground/baby_swing": {
+          "name": "Baby Swing",
+          "terms": ["swing"]
+        },
         "playground/balancebeam": {
           "name": "Play Balance Beam"
         },
@@ -1996,8 +2151,14 @@
           "name": "Play Horizontal Bar",
           "terms": ["chin-up bar", "high bar", "pull-up bar"]
         },
+        "playground/ladder": {
+          "name": "Play Ladder"
+        },
         "playground/map": {
           "name": "Painted Playground Map"
+        },
+        "playground/platform": {
+          "name": "Play Platform"
         },
         "playground/playhouse": {
           "name": "Play House",
@@ -2006,6 +2167,9 @@
         },
         "playground/pump": {
           "name": "Play Water Pump"
+        },
+        "playground/rope_traverse": {
+          "name": "Play Rope Traverse"
         },
         "playground/roundabout": {
           "name": "Play Roundabout",
@@ -2055,6 +2219,9 @@
         },
         "playground/water": {
           "name": "Play Water Device (unspecified)"
+        },
+        "playground/wobble_bridge": {
+          "name": "Play Wobble Bridge"
         },
         "playground/zipwire": {
           "name": "Play Zip Line",
@@ -3958,7 +4125,7 @@
         },
         "highway/cycleway": {
           "name": "Cycle Path",
-          "terms": ["bicycle path", "bike path", "cycling path"]
+          "terms": ["bicycle path", "bike path", "bikeway", "cycling path"]
         },
         "highway/cyclist_waiting_aid": {
           "name": "Cyclist Waiting Aid",
@@ -6419,7 +6586,7 @@
         },
         "amenity/fast_food/fish_and_chips": {
           "name": "Fish & Chips Fast Food",
-          "terms": ["breakfast", "cafe", "café", "dine", "dining", "dinner", "drive-in", "eat", "french fries", "grill", "lunch", "table"]
+          "terms": ["breakfast", "cafe", "café", "dine", "dining", "dinner", "drive-in", "eat", "fish and chips", "french fries", "grill", "lunch", "table"]
         },
         "amenity/fast_food/hot_dog": {
           "name": "Hot Dog Fast Food",

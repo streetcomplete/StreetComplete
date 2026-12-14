@@ -3745,6 +3745,9 @@
         "railway/station": {
           "name": "Togstasjon"
         },
+        "railway/stop": {
+          "name": "Stoppested for tog"
+        },
         "office/travel_agent": {
           "name": "Reisebyrå"
         },

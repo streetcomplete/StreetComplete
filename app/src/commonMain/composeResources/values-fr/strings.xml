@@ -158,7 +158,7 @@ Les informations que vous saisissez sont ensuite directement ajoutées à OpenSt
     <string name="quest_sport_ice_hockey">Hockey sur glace</string>
     <string name="quest_sport_netball">Netball</string>
     <string name="quest_sport_rugby">Rugby</string>
-    <string name="quest_select_hint">Choisissez :</string>
+    <string name="quest_select_hint">Choisissez </string>
     <string name="quest_sport_manySports_confirmation_description">Ce terrain est-il conçu spécifiquement pour ces sports en particulier (les marquages et les équipements sont présents) ou comme un terrain neutre, pour tous types d’activités sportives ?</string>
     <string name="quest_manySports_confirmation_specific">Ces sports en particulier</string>
     <string name="quest_manySports_confirmation_generic">Tous types d’activités</string>
@@ -363,7 +363,6 @@ S’il n’y a pas de panneau applicable à ce tronçon le long de la voie, les 
     <string name="quest_generic_item_invalid_value">Sélectionnez une valeur plus précise.</string>
     <string name="quest_buildingType_answer_multiple_types">Plusieurs usages</string>
     <string name="quest_buildingType_answer_multiple_types_description">Indiquez l’usage principal du bâtiment. Par exemple : s’il y a un magasin au rez-de-chaussée et des appartements au-dessus, il s’agit d’un immeuble résidentiel.</string>
-    <string name="quest_buildingType_answer_construction_site">En construction</string>
     <string name="quest_buildingType_residential">Résidentiel</string>
     <string name="quest_buildingType_residential_description">logement</string>
     <string name="quest_buildingType_house">Maison</string>
@@ -588,7 +587,6 @@ Enfin, n’oubliez pas de rester prudent : soyez attentifs à votre environnemen
     <string name="link_welcome_mat_description">Informations générales sur OpenStreetMap et sur la façon de travailler avec OSM en tant qu’organisation</string>
     <string name="link_mapillary_description">Application et service de partage de photos géolocalisées de rues et de routes. Celles-ci peuvent être utilisées pour contribuer à OSM (autorisation explicite des auteurs nécessaire). Service proposé par l’entreprise Mapillary.</string>
     <string name="link_openstreetcam_description">Application et service de partage de photos géolocalisées de rues et de routes. Celles-ci peuvent être utilisées pour contribuer à OSM (autorisation explicite des auteurs nécessaire). Service proposé par l’entreprise Telenav.</string>
-    <string name="link_openrouteservice_wheelchair_description">Assistant de navigation pour personnes en fauteuil roulant</string>
     <string name="link_nominatim_description">Outil permettant de chercher des données OSM par leur nom, leur adresse ou leurs position, utilisé par de nombreux autres services</string>
     <string name="link_city_roads_description">Permet de reproduire toutes les routes d’une ville, pour impression sur T-Shirts, mugs, …</string>
     <string name="link_myosmatic_description">Génère des plans de ville imprimables en quelques étapes simples, avec en option un index des rues</string>
@@ -596,7 +594,6 @@ Enfin, n’oubliez pas de rester prudent : soyez attentifs à votre environnemen
     <string name="link_show_me_the_way_description">Visualisez les modifications d’OSM en temps réel</string>
     <string name="link_osrm_description">Le service de calcul d’itinéraires le plus rapide</string>
     <string name="link_openrouteservice_description">Calcul d’itinéraires pour différents types de véhicules et à pied, chacun ayant ses options. Peut également indiquer les isochrones (zone accessible en X minutes à partir d’un point de départ donné).</string>
-    <string name="link_osm_haiku_description">Utilisation des données d’OSM pour générer des haïku (une forme de poésie japonaise)</string>
     <string name="link_openinframap_description">Une carte affichant les infrastructures : électricité, télécommunication, gaz et hydrocarbures</string>
     <string name="link_openorienteeringmap_description">Créer des cartes imprimables pour les sports d’orientation</string>
     <string name="link_openstreetbrowser_description">Une carte pour parcourir les données OpenStreetMap par catégorie</string>
@@ -713,13 +710,10 @@ accomplis</string>
     <string name="pref_title_sync2">Envoyer les réponses automatiquement</string>
     <string name="open_url">Ouvrir l’URL</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Historique</string>
-    <string name="quest_buildingType_historic_description">bâtiment à valeur historique, construit dans un but inconnu ou vague</string>
     <string name="quest_buildingType_abandoned">Abandonné</string>
     <string name="quest_buildingType_abandoned_description">bâtiment inutilisé dont la fonction originelle est inconnue</string>
     <string name="quest_buildingType_ruins">Ruines</string>
     <string name="quest_buildingType_ruins_description">bâtiment abandonné, en ruines et non identifiable</string>
-    <string name="link_disaster_ninja_description">Carte montrant les catastrophes naturelles récentes, d’intérêt pour les cartographes humanitaires, ainsi que plusieurs statistiques intéressantes pour analyser l’état de la cartographie (récence, avancement, …)</string>
     <string name="quest_lanes_title">Combien y a-t-il de voies pour voitures sur cette route ?</string>
     <string name="quest_lanes_answer_noLanes">Pas de voies peintes</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Il y a une voie à double sens pour le tourne-à-gauche</string>
@@ -880,7 +874,7 @@ Si vous êtes submergé par le nombre de quêtes, vous pouvez choisir quelles qu
     <string name="restore_confirmation">Restaurer</string>
     <string name="restore_dialog_message">Restaurer toutes les quêtes cachées auparavant ?</string>
     <string name="quest_parking_access_title2">Qui a le droit de stationner ici ? Peut être gratuit ou payant.</string>
-    <string name="quest_access_yes">Tout le monde</string>
+    <string name="quest_access_yes">Tout membre du grand public</string>
     <string name="quest_access_customers">Toute personne visitant un endroit spécifique (ex. clients uniquement)</string>
     <string name="quest_access_private">Seulement les personnes autorisées</string>
     <string name="quest_bicycle_barrier_type_title">Quel type de barrière à vélos est-ce ?</string>
@@ -1533,4 +1527,5 @@ Sinon, vous pouvez télécharger un autre clavier depuis le magasin d’applicat
     <string name="quest_charging_station_other_socket">Autre prise…</string>
     <string name="quest_charging_station_add_socket">Ajouter une prise</string>
     <string name="quest_parking_charge_answer_no_fee">Il n’y a absolument aucun frais</string>
+    <string name="quest_lockable_title">Peut-on y sécuriser le chargeur ?</string>
 </resources>

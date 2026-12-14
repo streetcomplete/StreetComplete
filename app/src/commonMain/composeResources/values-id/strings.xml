@@ -159,7 +159,7 @@ Informasi yang dimasukkan langsung ditambahkan ke OpenStreetMap atas namamu, tan
     <string name="quest_sport_ice_hockey">Hoki es</string>
     <string name="quest_sport_netball">Bola jaring</string>
     <string name="quest_sport_rugby">Rugbi</string>
-    <string name="quest_select_hint">Pilih:</string>
+    <string name="quest_select_hint">Pilih</string>
     <string name="quest_sport_manySports_confirmation_description">Apakah lapangan olahraga ini dirancang khusus untuk olahraga ini (garis-garis dan peralatan khusus) atau sebagai lapangan olahraga umum apa pun?</string>
     <string name="quest_manySports_confirmation_specific">Dikhususkan hanya untuk ini</string>
     <string name="quest_manySports_confirmation_generic">Fungsi umum</string>
@@ -364,7 +364,6 @@ Sebagian berarti kursi roda dapat masuk dan menggunakannya, tapi tidak ada pegan
     <string name="quest_generic_item_invalid_value">Harap isi nilai yang lebih spesifik.</string>
     <string name="quest_buildingType_answer_multiple_types">Punya banyak fungsi</string>
     <string name="quest_buildingType_answer_multiple_types_description">Cukup pilih fungsi utama bangunan ini. Mis: jika ada toko di lantai dasar dengan apartemen di atasnya, maka fungsi utamanya tetap bangunan apartemen.</string>
-    <string name="quest_buildingType_answer_construction_site">Ini masih dibangun</string>
     <string name="quest_buildingType_residential">Penduduk</string>
     <string name="quest_buildingType_residential_description">Bangunan di mana orang tinggal</string>
     <string name="quest_buildingType_house">Rumah</string>
@@ -588,7 +587,6 @@ Jangan lupa hati-hati: Sadar terhadap lingkungan sekitar dan jangan masuk proper
     <string name="link_welcome_mat_description">Informasi umum tentang OpenStreetMap dan bagaimana bekerja dengan OSM sebagai organisasi</string>
     <string name="link_mapillary_description">Jasa dan aplikasi untuk berbagi foto jalanan urun daya, dengan permintaan eksplisit untuk menggunakannya untuk berkontribusi ke OSM</string>
     <string name="link_openstreetcam_description">Jasa dan aplikasi untuk berbagi foto jalanan urun daya, dengan permintaan eksplisit untuk menggunakannya untuk berkontribusi ke OSM</string>
-    <string name="link_openrouteservice_wheelchair_description">Navigasi belokan demi belokan untuk pengguna kursi roda</string>
     <string name="link_nominatim_description">Geokoder untuk data OSM, digunakan oleh banyak layanan lain</string>
     <string name="link_city_roads_description">Render seluruh jalan di kota, untuk dicetak di kaos, cangkir, …</string>
     <string name="link_myosmatic_description">Buat peta kota cetak dengan mudah, bahkan dengan direktori jalan</string>
@@ -597,7 +595,6 @@ Jangan lupa hati-hati: Sadar terhadap lingkungan sekitar dan jangan masuk proper
     <string name="link_osrm_description">Mesin perute tercepat</string>
     <string name="link_openrouteservice_description">Rute untuk berbagai kendaraan dan pejalan kaki, masing-masing dengan pilihan.
 Juga bisa menampilkan isokron (area yang dapat dijangkau dalam X menit dari titik awal).</string>
-    <string name="link_osm_haiku_description">Menggunakan data OSM untuk membuat haiku (bentuk puisi sastra Jepang)</string>
     <string name="link_openinframap_description">Peta yang menampilkan infrastruktur daya, telekom, gas, dan minyak</string>
     <string name="link_openorienteeringmap_description">Buat peta cetak untuk olahraga orienteering</string>
     <string name="link_openstreetbrowser_description">Peta untuk menelusuri fitur OSM menurut kategori</string>
@@ -709,13 +706,10 @@ Data ini tidak hanya berguna untuk pengirim pos tapi juga untuk sistem navigasi 
     <string name="pref_title_sync2">Unggah jawaban secara otomatis</string>
     <string name="open_url">Buka URL</string>
     <string name="quest_buildingType_silo">Silo</string>
-    <string name="quest_buildingType_historic">Bersejarah</string>
-    <string name="quest_buildingType_historic_description">bangunan dengan nilai bersejarah, dibangun dengan fungsi yang tidak diketahui atau tidak jelas</string>
     <string name="quest_buildingType_abandoned">Ditinggalkan</string>
     <string name="quest_buildingType_abandoned_description">bangunan yang tidak digunakan yang fungsi awalnya tidak diketahui</string>
     <string name="quest_buildingType_ruins">Runtuhan</string>
     <string name="quest_buildingType_ruins_description">Bangunan rusak, atau terlantar</string>
-    <string name="link_disaster_ninja_description">Peta yang menunjukkan bencana alam baru-baru ini, menarik bagi para pembuat peta kemanusiaan. Juga, tunjukkan banyak statistik menarik untuk menganalisis seberapa baik tempat yang dipetakan dan terkini.</string>
     <string name="quest_lanes_title">Ada berapa lajur mobil pada jalan ini?</string>
     <string name="quest_lanes_answer_noLanes">Jalur tak ditandai</string>
     <string name="quest_lanes_answer_lanes_center_left_turn_lane">Ada lajur belok kiri dua arah</string>

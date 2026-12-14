@@ -18,8 +18,8 @@ android {
         applicationId = "de.westnordost.streetcomplete"
         minSdk = 25
         targetSdk = 37
-        versionCode = 6406
-        versionName = "64.1"
+        versionCode = 6500
+        versionName = "65.0"
 
         // no x86: the MapLibre Compose runtime has no x86 build, and other native libraries must
         // not make the app installable where the map cannot run

@@ -808,7 +808,7 @@
           "terms": ["behindertenparkstand", "behindertenparkplatz", "rollstuhlparkstand", "rollstuhlparkplatz", "rolliparkplatz", "behindertenstellplatz"]
         },
         "amenity/parking_surface": {
-          "name": "Parkplatz im Freien",
+          "name": "Parkplatz",
           "terms": ["parkplätze auf straßenebene", "parkplätze im erdgeschoss", "freiluftparkplätze", "parkplatz", "oberirdischer parkplatz", "oberirdisches parkgelände"]
         },
         "amenity/payment_centre": {
@@ -5071,6 +5071,10 @@
           "name": "Schaltanlage",
           "terms": ["stromschaltanlage"]
         },
+        "power/terminal": {
+          "name": "Anschlusspunkt an Gebäude",
+          "terms": ["verbindungspunkt", "terminal"]
+        },
         "power/tower": {
           "name": "Hochspannungsmast",
           "terms": ["hauptstrommast", "freileitungsmast"]
@@ -5200,6 +5204,14 @@
         },
         "public_transport/stop_area": {
           "name": "Haltestellen-Relation",
+          "relation": {
+            "role_labels": {
+              "entrance": "Eingang",
+              "subway_entrance": "U-Bahn-Eingang",
+              "stop": "Bus-Haltepunkt",
+              "platform": "Passagier-Wartestelle"
+            }
+          },
           "terms": ["haltestellen-relation"]
         },
         "public_transport/stop_position": {
@@ -6592,11 +6604,31 @@
         },
         "type/route": {
           "name": "Route",
-          "terms": ["strecke", "weg", "reiseroute"]
+          "terms": ["strecke", "weg", "reiseroute"],
+          "relation": {
+            "role_labels": {
+              "": "Wegsegment",
+              "forward": "Wegsegment (Vorwärts)",
+              "backward": "Wegsegment (Rückwärts)"
+            }
+          }
         },
         "type/route/aerialway": {
           "name": "Seilbahnroute",
-          "terms": ["seilbahnroute"]
+          "terms": ["seilbahnroute"],
+          "relation": {
+            "role_labels": {
+              "": "Wegsegment",
+              "backward": "Wegsegment (Rückwärts)",
+              "forward": "Wegsegment (Vorwärts)",
+              "platform": "Passagier-Wartestelle",
+              "platform_entry_only": "Passagier-Wartestelle (nur Einstieg)",
+              "platform_exit_only": "Passagier-Wartestelle (nur Ausstieg)",
+              "stop": "Bus-Haltepunkt",
+              "stop_entry_only": "Bus-Haltepunkt (nur Einstieg)",
+              "stop_exit_only": "Bus-Haltepunkt (nur Ausstieg)"
+            }
+          }
         },
         "type/route/bicycle": {
           "name": "Radroute",
@@ -6604,6 +6636,19 @@
         },
         "type/route/bus": {
           "name": "Buslinie",
+          "relation": {
+            "role_labels": {
+              "": "Wegsegment",
+              "backward": "Wegsegment (Rückwärts)",
+              "forward": "Wegsegment (Vorwärts)",
+              "platform": "Passagier-Wartestelle",
+              "platform_entry_only": "Passagier-Wartestelle (nur Einstieg)",
+              "platform_exit_only": "Passagier-Wartestelle (nur Ausstieg)",
+              "stop": "Bus-Haltepunkt",
+              "stop_entry_only": "Bus-Haltepunkt (nur Einstieg)",
+              "stop_exit_only": "Bus-Haltepunkt (nur Ausstieg)"
+            }
+          },
           "terms": ["buslinie", "stadtbuslinie", "regionalbuslinie", "expressbuslinie", "fernbuslinie"]
         },
         "type/route/climbing": {
@@ -6616,7 +6661,20 @@
         },
         "type/route/ferry": {
           "name": "Fährstrecke",
-          "terms": ["fährlinie"]
+          "terms": ["fährlinie"],
+          "relation": {
+            "role_labels": {
+              "": "Wegsegment",
+              "backward": "Wegsegment (Rückwärts)",
+              "forward": "Wegsegment (Vorwärts)",
+              "platform": "Passagier-Wartestelle",
+              "platform_entry_only": "Passagier-Wartestelle (nur Einstieg)",
+              "platform_exit_only": "Passagier-Wartestelle (nur Ausstieg)",
+              "stop": "Bus-Haltepunkt",
+              "stop_entry_only": "Bus-Haltepunkt (nur Einstieg)",
+              "stop_exit_only": "Bus-Haltepunkt (nur Ausstieg)"
+            }
+          }
         },
         "type/route/foot": {
           "name": "Fußwegroute",
@@ -6632,11 +6690,37 @@
         },
         "type/route/light_rail": {
           "name": "Stadtbahnlinie",
-          "terms": ["stadtbahnlinie"]
+          "terms": ["stadtbahnlinie"],
+          "relation": {
+            "role_labels": {
+              "": "Wegsegment",
+              "backward": "Wegsegment (Rückwärts)",
+              "forward": "Wegsegment (Vorwärts)",
+              "platform": "Passagier-Wartestelle",
+              "platform_entry_only": "Passagier-Wartestelle (nur Einstieg)",
+              "platform_exit_only": "Passagier-Wartestelle (nur Ausstieg)",
+              "stop": "Bus-Haltepunkt",
+              "stop_entry_only": "Bus-Haltepunkt (nur Einstieg)",
+              "stop_exit_only": "Bus-Haltepunkt (nur Ausstieg)"
+            }
+          }
         },
         "type/route/monorail": {
           "name": "Einschienenbahn-Linie",
-          "terms": ["monorail route"]
+          "terms": ["monorail route"],
+          "relation": {
+            "role_labels": {
+              "": "Wegsegment",
+              "backward": "Wegsegment (Rückwärts)",
+              "forward": "Wegsegment (Vorwärts)",
+              "platform": "Passagier-Wartestelle",
+              "platform_entry_only": "Passagier-Wartestelle (nur Einstieg)",
+              "platform_exit_only": "Passagier-Wartestelle (nur Ausstieg)",
+              "stop": "Bus-Haltepunkt",
+              "stop_entry_only": "Bus-Haltepunkt (nur Einstieg)",
+              "stop_exit_only": "Bus-Haltepunkt (nur Ausstieg)"
+            }
+          }
         },
         "type/route/mtb": {
           "name": "Mountain Biking Route",
@@ -6660,19 +6744,71 @@
         },
         "type/route/subway": {
           "name": "U-Bahnlinie",
-          "terms": ["u-bahnlinie"]
+          "terms": ["u-bahnlinie"],
+          "relation": {
+            "role_labels": {
+              "": "Wegsegment",
+              "backward": "Wegsegment (Rückwärts)",
+              "forward": "Wegsegment (Vorwärts)",
+              "platform": "Passagier-Wartestelle",
+              "platform_entry_only": "Passagier-Wartestelle (nur Einstieg)",
+              "platform_exit_only": "Passagier-Wartestelle (nur Ausstieg)",
+              "stop": "Bus-Haltepunkt",
+              "stop_entry_only": "Bus-Haltepunkt (nur Einstieg)",
+              "stop_exit_only": "Bus-Haltepunkt (nur Ausstieg)"
+            }
+          }
         },
         "type/route/train": {
           "name": "Bahnlinie",
-          "terms": ["eisenbahn-linie"]
+          "terms": ["eisenbahn-linie"],
+          "relation": {
+            "role_labels": {
+              "": "Wegsegment",
+              "backward": "Wegsegment (Rückwärts)",
+              "forward": "Wegsegment (Vorwärts)",
+              "platform": "Passagier-Wartestelle",
+              "platform_entry_only": "Passagier-Wartestelle (nur Einstieg)",
+              "platform_exit_only": "Passagier-Wartestelle (nur Ausstieg)",
+              "stop": "Bus-Haltepunkt",
+              "stop_entry_only": "Bus-Haltepunkt (nur Einstieg)",
+              "stop_exit_only": "Bus-Haltepunkt (nur Ausstieg)"
+            }
+          }
         },
         "type/route/tram": {
           "name": "Straßenbahnlinie",
-          "terms": ["straßenbahnlinie", "trambahnlinie", "bimlinie", "tramlinie"]
+          "terms": ["straßenbahnlinie", "trambahnlinie", "bimlinie", "tramlinie"],
+          "relation": {
+            "role_labels": {
+              "": "Wegsegment",
+              "backward": "Wegsegment (Rückwärts)",
+              "forward": "Wegsegment (Vorwärts)",
+              "platform": "Passagier-Wartestelle",
+              "platform_entry_only": "Passagier-Wartestelle (nur Einstieg)",
+              "platform_exit_only": "Passagier-Wartestelle (nur Ausstieg)",
+              "stop": "Bus-Haltepunkt",
+              "stop_entry_only": "Bus-Haltepunkt (nur Einstieg)",
+              "stop_exit_only": "Bus-Haltepunkt (nur Ausstieg)"
+            }
+          }
         },
         "type/route/trolleybus": {
           "name": "Obuslinie",
-          "terms": ["oberleitungsbuslinie", "obuslinie"]
+          "terms": ["oberleitungsbuslinie", "obuslinie"],
+          "relation": {
+            "role_labels": {
+              "": "Wegsegment",
+              "backward": "Wegsegment (Rückwärts)",
+              "forward": "Wegsegment (Vorwärts)",
+              "platform": "Passagier-Wartestelle",
+              "platform_entry_only": "Passagier-Wartestelle (nur Einstieg)",
+              "platform_exit_only": "Passagier-Wartestelle (nur Ausstieg)",
+              "stop": "Bus-Haltepunkt",
+              "stop_entry_only": "Bus-Haltepunkt (nur Einstieg)",
+              "stop_exit_only": "Bus-Haltepunkt (nur Ausstieg)"
+            }
+          }
         },
         "type/route_master": {
           "name": "Hauptroute",
@@ -6820,6 +6956,10 @@
         "railway/station": {
           "name": "Eisenbahn-Station",
           "terms": ["eisenbahn-station"]
+        },
+        "railway/stop": {
+          "name": "Eisenbahn-Halteplatz",
+          "terms": ["eisenbahn-halteplatz"]
         },
         "office/travel_agent": {
           "name": "Reisebüro",

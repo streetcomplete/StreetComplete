@@ -6,34 +6,35 @@ AE:
 AR:
   - Municipalidad de Posadas # 2
 AT:
-  - Humana # 155
+  - Humana # 152
   - Caritas # 57
   - Kolping # 54
   - Holding Graz # 26
-  - MA 48 # 16
-  - Öpula # 14
-  - Volkshilfe # 12
+  - MA 48 # 17
+  - Öpula # 15
+  - Volkshilfe # 13
   - Rotes Kreuz # 12
   - Wiener Rotes Kreuz # 11
-  - Verein Humana # 10
+  - Verein Humana # 11
   - TAO # 10
-  - MA48 # 10
   - Wams # 9
   - TEXAID Austria # 9
+  - MA48 # 9
   - HUMANA # 8
   - Verein Wams # 6
   - WAMS # 5
   - Linz AG Abfall # 5
   - Graz Holding # 5
   - Carla # 5
+  - ÖPULA # 4
   - Textil Verwertung GmbH # 4
   - GABL # 4
-  - ÖPULA # 3
+  - FCC Textil2Use GmbH # 4
   - Pro Umwelt Tirol # 3
   - Pongauer ArbeitsProjekt # 3
   - GVU Melk # 3
-  - FCC Textil2Use GmbH # 3
   - Österreichisches Rotes Kreuz # 2
+  - carla # 2
   - Verein WAMS # 2
   - Stadtbetriebe Steyr # 2
   - Stadt Graz # 2
@@ -54,22 +55,22 @@ AU-VIC:
   - Paravin # 4
   - SCRgroup # 2
 BE-BRU:
-  - Les Petits Riens - Spullenhulp # 100
+  - Les Petits Riens - Spullenhulp # 99
   - Terre # 21
   - Oxfam # 17
   - Solid'R # 2
 BE-VLG:
   - Vlaams Inzamel Centrum Textiel # 83
-  - Wereld Missie Hulp # 61
-  - De Kringwinkel # 40
+  - Wereld Missie Hulp # 58
+  - Vlaams Inzamelcentrum Textiel # 39
   - Limburg.net # 39
-  - Vlaams Inzamelcentrum Textiel # 38
+  - De Kringwinkel # 39
   - Limburg.Net # 33
   - Vlaams Internationaal Centrum # 25
   - Kringwinkel # 22
-  - Curitas n.v. # 18
   - Curitas # 18
-  - V.H.S. Europ # 17
+  - Curitas n.v. # 17
+  - V.H.S. Europ # 16
   - IVIO # 11
   - IVAREM # 9
   - WMH # 7
@@ -101,26 +102,27 @@ BE-VLG:
   - De Bremberg # 2
   - Curitas N.V. # 2
 BE-WAL:
-  - Terre # 101
-  - Terre ASBL # 36
-  - IDELUX-Environnement # 34
+  - Terre # 102
+  - Terre ASBL # 39
+  - IDELUX-Environnement # 33
   - Les Petits Riens - Spullenhulp # 21
   - Oxfam-Solidarité # 12
-  - Oxfam # 12
   - ASBL Terre # 12
+  - Oxfam # 11
   - Les Petits Riens # 9
-  - Terre asbl # 7
-  - IDELUX Environnement # 7
+  - IDELUX Environnement # 8
   - Curitas S.A. # 7
+  - Terre asbl # 6
   - Caritas n.v. # 5
+  - Les Petits Rien # 3
   - A.S.B.L. La Chaîne du Cœur # 3
   - Curitas # 2
   - ASBL la chaîne du cœur # 2
 BG:
-  - TexCycle # 127
-  - БЧК # 45
+  - TexCycle # 130
+  - БЧК # 46
+  - M-Texx # 30
   - TEXAID Bulgaria # 27
-  - M-Texx # 27
   - Булекопак # 3
 BR:
   - Humana # 2
@@ -129,38 +131,41 @@ BY:
 CA-AB:
   - Diabetes Canada # 8
 CA-BC:
+  - Green Inspiration BC # 4
   - Developmental Disabilities Association # 4
-  - Green Inspiration BC # 2
+  - Township of Langley Firefighters Charities # 3
+  - Vancouver Firefighter Charities # 2
   - Canadian Diabetes Association # 2
   - Big Brothers of Greater Vancouver Clothing Donation # 2
 CA-NS:
   - Big Brothers Big Sisters of the Annapolis Valley # 2
 CA-ON:
+  - Recycling Rewards # 4
   - City of Markham # 3
   - Canadian Diabetes Association # 2
   - Canadian Diabetes # 2
 CA-QC:
   - Centre d'Action Bénévole de la MRC de Coaticook # 3
 CH:
-  - Texaid # 173
-  - Tell-Tex # 37
-  - ERZ # 35
-  - Contex # 19
+  - Texaid # 171
+  - Tell-Tex # 39
+  - ERZ # 36
+  - Contex # 20
   - ZAKU # 18
   - TEXAID # 18
-  - Coop # 14
-  - Ville de Geneve # 12
+  - Coop # 16
+  - Ville de Genève # 9
+  - Ville de Geneve # 8
   - Stadt Dietikon # 6
   - coop # 5
   - SOLIDAY Schweiz # 5
   - Coordination Textile Genevoise # 5
   - Caritas # 5
-  - Ville de Genève # 4
-  - Schweizerisches Rotes Kreuz # 4
   - Schweizerischer Blindenbund # 4
   - Schweizer Berghilfe # 4
   - Lidl # 4
   - Einwohnergemeinde Küttigen # 4
+  - Schweizerisches Rotes Kreuz # 3
   - Croix-Rouge fribourgeoise # 3
   - Commune de Lutry # 3
   - Commune d'Ayent # 3
@@ -186,28 +191,27 @@ CY:
   - anakyklos.com # 2
   - PASYKAF # 2
 CZ:
-  - KlokTex # 90
-  - Coretex CZ # 22
-  - Diakonie Broumov # 19
-  - Potex # 18
-  - Textileco # 13
-  - TextilEco a.s. # 8
-  - TextilEco # 8
+  - KlokTex # 88
+  - Coretex CZ # 29
+  - Potex # 19
+  - Diakonie Broumov # 17
+  - TextilEco # 13
+  - Služby města Český Krumlov # 8
   - Dimatex CS spol. s r.o. # 8
-  - Služby města Český Krumlov # 7
   - SAKO # 7
-  - POTEX # 7
   - recyklujemetextil.cz # 6
+  - Textileco # 6
+  - POTEX # 6
   - Sova # 5
   - Klokánek FOD # 5
   - Helptex # 5
   - Charita Česká republika # 5
+  - TextilEco a.s. # 4
   - Obec Tuchlovice # 4
   - Obec Kamenný Přívoz # 4
   - EKOR # 4
   - Charita # 4
   - Čistá Plzeň s.r.o. # 3
-  - Český červený kříž # 3
   - Obec Drnovice # 3
   - Marius Pedersen # 3
   - Klokánek # 3
@@ -215,87 +219,91 @@ CZ:
   - Diecezni charita Plzen # 3
   - Diecezni charita Brno # 3
   - Diecezni charita # 3
-  - Textil Eco # 2
+  - Český červený kříž # 2
   - Technické služby Havířov # 2
   - TS Zlín # 2
+  - Oděvní banka # 2
   - Město Veltrusy # 2
   - Dětské krizové centrum # 2
   - Diakonie Broumov, sociální družstvo # 2
 DE:
-  - Deutsches Rotes Kreuz # 1209
-  - Malteser # 456
-  - Loop # 330
-  - DRK # 266
-  - Aktion Hoffnung # 230
-  - Kolping # 193
-  - Humana # 186
-  - Bayerisches Rotes Kreuz # 155
+  - Deutsches Rotes Kreuz # 1207
+  - Malteser # 459
+  - Loop # 286
+  - DRK # 274
+  - Aktion Hoffnung # 229
+  - Kolping # 196
+  - Humana # 176
+  - AWISTA # 162
+  - Bayerisches Rotes Kreuz # 159
   - Abfallwirtschaftsgesellschaft Wuppertal # 154
-  - AWISTA # 154
   - TEXAID Deutschland # 137
-  - Eurocycle GmbH # 127
-  - Deutsches Rotes Kreuz e.V. # 124
-  - ALBA Braunschweig GmbH # 120
-  - S.K.C. Textilrecycling KG # 119
-  - Baliz Textilrecycling # 105
-  - Malteser Hilfsdienst e.V. # 103
-  - REMONDIS # 101
-  - Abfallwirtschaftsbetriebe Köln # 100
-  - Baliz Textilwerke # 93
-  - TEXAID Collection GmbH # 91
+  - Deutsches Rotes Kreuz e.V. # 123
+  - ALBA Braunschweig GmbH # 118
+  - S.K.C. Textilrecycling KG # 117
+  - Baliz Textilrecycling # 103
+  - REMONDIS # 102
+  - Malteser Hilfsdienst e.V. # 101
+  - Eurocycle GmbH # 99
+  - Abfallwirtschaftsbetriebe Köln # 99
+  - TEXAID Collection GmbH # 93
+  - Baliz Textilwerke # 92
   - Göttinger Entsorgungsbetriebe # 90
-  - Abfallwirtschaftsbetrieb München # 87
-  - Malteser Hilfsdienst # 82
-  - Lorenz Wittmann GmbH # 82
+  - Wirtschaftsbetriebe Duisburg # 83
+  - Abfallwirtschaftsbetrieb München # 83
+  - Malteser Hilfsdienst # 81
+  - Lorenz Wittmann GmbH # 79
   - AWO # 77
   - USB Bochum # 75
-  - SOEX Recycling Germany GmbH # 70
+  - SOEX Recycling Germany GmbH # 72
+  - SOEX # 67
   - HUMANA Kleidersammlung GmbH # 66
-  - Rhenus Logistics # 64
-  - Stadt Karlsruhe # 62
-  - GSAK # 61
+  - GSAK # 62
+  - FWS # 62
   - AHE;Deutsches Rotes Kreuz # 61
-  - FWS # 60
-  - TEXAID # 58
-  - SOEX # 58
-  - ZKE # 54
+  - Rhenus Logistics # 57
+  - Stadt Karlsruhe # 56
+  - ZKE # 55
   - FWS Altkleider Container Service # 54
-  - HUMANA # 52
+  - TEXAID # 53
+  - HUMANA # 53
+  - Däsa Wiederverwertungs GmbH # 52
   - Wittmann # 51
+  - Hamacher & Zimmermann GmbH / Entsorgungsbetriebe Essen GmbH # 51
   - Zweckverband für Abfallwirtschaft Kempten # 49
-  - Wirtschaftsbetriebe Duisburg # 49
-  - Däsa Wiederverwertungs GmbH # 49
   - Landkreis Prignitz # 46
-  - Arbeiter-Samariter-Bund # 46
-  - bonnorange # 45
+  - AHE # 46
   - East-West Textilrecycling Kursun # 45
-  - AHE # 44
+  - Arbeiter-Samariter-Bund # 45
+  - bonnorange # 44
   - Texaid # 42
+  - GAK Textilrecycling # 42
   - Technische Betriebe Velbert AöR # 41
-  - GAK Textilrecycling # 41
-  - CityGreenPoint # 41
+  - CityGreenPoint # 39
   - Deutsches Rotes Kreuz Kreisverband Saarbrücken e.V. # 36
   - hoelp # 35
-  - RSAG # 34
+  - RSAG # 35
   - Kolpingwerk # 33
   - SP Textilverwertung # 30
   - BreEnt GmbH # 30
+  - Stadtreinigung Leipzig # 29
   - RegioEntsorgung AöR # 29
   - ABV Kreis Viersen # 29
-  - Profittex GmbH # 28
-  - Stadtreinigung Leipzig # 26
-  - Stadtentsorgung Potsdam # 26
-  - Stadt Karlsruhe Amt für Abfallwirtschaft # 26
-  - Kolping Recycling GmbH # 26
-  - Evren Textil # 26
+  - Team Sauberes Karlsruhe # 28
+  - Profittex GmbH # 27
+  - Kolping Recycling GmbH # 27
+  - Evren Textil # 27
+  - ASB # 27
   - AWS Augsburg # 26
-  - ASB # 26
-  - Diakonie # 25
+  - Stadtentsorgung Potsdam # 25
+  - aktion hoffnung # 24
+  - Stadt Karlsruhe Amt für Abfallwirtschaft # 24
+  - Diakonie # 24
   - Darbo Recycling # 24
   - Abfallwirtschaft Fürth # 24
-  - aktion hoffnung # 23
   - Textilrecycling Nord # 23
   - Diakonie Nord Nord Ost # 23
+  - Bethel # 23
   - BRK # 23
   - AWG # 23
   - Zweckverband Abfallwirtschaft Straubing Stadt und Land # 22
@@ -303,69 +311,66 @@ DE:
   - Knettenbrech + Gurdulic Rhein-Neckar GmbH # 22
   - GEB # 22
   - Stadt Kamp-Lintfort # 21
-  - Handels- und Organisations GmbH Reinhard Juraschek # 21
-  - Die Johanniter # 21
-  - Bethel # 21
   - AWS Stuttgart # 21
   - Zweckverband Abfallwirtschaft Region Trier # 20
   - GOA # 20
   - Fa. A. Hahn # 20
+  - EAD # 20
   - DESWOS # 20
   - S.K.C. # 19
   - KuB GmbH # 19
   - K+K Textilrecycling GmbH # 19
+  - Johanniter-Unfall-Hilfe # 19
   - Eurocycle # 19
-  - EAD # 19
-  - Cavtex # 19
+  - Die Johanniter # 19
   - Aksöz Textilwerk # 19
   - Toruntex GmbH # 18
-  - Team Sauberes Karlsruhe # 18
   - Diakoniewerk Essen # 18
-  - Johanniter-Unfall-Hilfe # 17
-  - Grotex Recycling GmbH # 17
-  - Deutsche Lebens-Rettungs-Gesellschaft # 17
-  - Baliz # 17
+  - Baliz # 18
+  - diakonia # 17
+  - Handels- und Organisations GmbH Reinhard Juraschek # 17
+  - Faircollect # 17
+  - Cavtex # 17
+  - Blonk Recycling # 17
+  - Awista # 17
   - Versero GmbH # 16
   - Rotes Kreuz # 16
   - Profittex # 16
   - Humana Kleidersammlung GmbH # 16
   - HeDi # 16
-  - Faircollect # 16
-  - Blonk Recycling # 16
+  - Grotex Recycling GmbH # 16
+  - Deutsche Lebens-Rettungs-Gesellschaft # 16
   - BTV Lohsa # 16
-  - diakonia # 15
+  - APR GmbH # 16
   - Veolia # 15
   - K + K Textilrecycling GmbH # 15
-  - Awista # 15
   - unknown # 14
   - Zweckverband Abfallwirtschaft Region Hannover # 14
   - Gemeinde Bedburg-Hau # 14
-  - Caritas # 14
-  - AWO;Deutsches Rotes Kreuz;Saarländische Krebsgesellschaft e.V.;ZKE # 14
-  - APR GmbH # 14
   - Technische Betriebe Remscheid;AWISTA LOGISTIK # 13
-  - Sammelbüro Uetze # 13
-  - Keine Angabe # 13
   - Hezex Textilverwertung GmbH # 13
   - City Green Point Deutschland GmbH # 13
+  - Caritas # 13
   - Brunner # 13
   - AWS # 13
+  - AWO;Deutsches Rotes Kreuz;Saarländische Krebsgesellschaft e.V.;ZKE # 13
   - Volkssolidarität # 12
   - Stadtwerke Brühl # 12
+  - Sammelbüro Uetze # 12
   - Kaufland # 12
   - Grotex # 12
   - Deutsches Rotes Kreuz Kreisverband Chemnitz e.V. # 12
   - DRK Kreisverband Bonn e.V. # 12
   - ABV Kreis Viersen, Stadt Viersen # 12
 DK:
-  - Dansk Røde Kors # 69
-  - Kredsløb # 27
+  - Dansk Røde Kors # 71
+  - Kredsløb # 29
+  - Red Barnet # 18
   - Frelsens Hær # 17
-  - Red Barnet # 16
   - Københavns Kommune # 15
   - Trasborg # 9
   - UFF # 8
-  - Røde Kors # 8
+  - Røde Kors # 7
   - Folkekirkens Nødhjælp # 7
   - Blå Kors # 6
   - Kirkens Korshær # 5
@@ -381,8 +386,9 @@ EE:
   - Riidepunkt MTÜ # 3
   - TJT # 2
   - Riidepunkt # 2
+  - ETO # 2
 ES-AN:
-  - Limasam # 149
+  - Limasam # 150
   - Cáritas # 14
   - East-West # 11
   - Madre Coraje # 7
@@ -393,6 +399,7 @@ ES-AR:
   - aRopa2 # 5
   - Cáritas # 5
   - Caritas # 2
+  - A Todo Trapo Zaragoza # 2
 ES-AS:
   - Cáritas # 4
   - Humana # 3
@@ -407,12 +414,12 @@ ES-CL:
   - Por Siete # 2
 ES-CM:
   - Ayuntamiento de Albacete # 18
-  - Reciclaje de ropa de Cáritas # 16
+  - Reciclaje de ropa de Cáritas # 17
   - Cáritas # 9
 ES-CT:
-  - Càritas # 38
-  - Roba Amiga # 24
-  - Humana # 11
+  - Càritas # 39
+  - Roba Amiga # 26
+  - Humana # 12
   - roba amiga # 10
   - Cáritas # 3
   - Ropa Amiga # 2
@@ -428,10 +435,10 @@ ES-MD:
   - Ayuntamiento de Madrid # 13
   - Humana # 4
   - Fundación Pueblo para Pueblo # 4
+  - Ayuntamiento de Majadahonda # 3
   - jóvenesunidos # 2
   - HUMANA # 2
   - Cáritas # 2
-  - Ayuntamiento de Majadahonda # 2
 ES-PV:
   - Koopera # 7
   - UROLA ERDIKO MANKOMUNITATEA # 4
@@ -440,19 +447,20 @@ ES-PV:
   - koopera # 2
   - Cáritas Bizkaia # 2
 ES-VC:
-  - Cáritas # 10
+  - Cáritas # 11
   - Fovasa # 9
   - Urbarser # 4
   - Proyecto Lázaro # 2
 FI:
-  - UFF # 67
-  - Suomen Pakkauskierrätys Rinki # 58
+  - UFF # 69
+  - Suomen Pakkauskierrätys Rinki # 59
   - Helsingin seudun ympäristöpalvelut # 12
-  - Fida # 9
+  - Fida # 10
   - Suomen Pakkauskierrätys RINKI Oy # 7
-  - Recci # 7
   - Rinki # 6
+  - Recci # 6
   - Auringonnousu # 5
+  - Suomen Tekstiilikierrätys # 2
   - Suomen Pakkauskierrätys Rinki Oy # 2
   - Rosk'n roll # 2
   - Rinkiin # 2
@@ -460,53 +468,53 @@ FI:
   - Pelastusarmeija # 2
   - Emmy # 2
 FR:
-  - Le Relais # 2023
-  - Toulouse Métropole # 186
+  - Le Relais # 2081
+  - Toulouse Métropole # 188
   - Grand Besançon Métropole # 95
-  - La Chiffo # 70
-  - Le relais # 58
-  - Le Foyer Notre-Dame des Sans-Abri # 57
-  - Chrysalide # 45
-  - Apivet # 34
-  - écotextile # 33
+  - La Chiffo # 71
+  - Le relais # 59
+  - Le Foyer Notre-Dame des Sans-Abri # 52
+  - Chrysalide # 46
+  - Apivet # 36
   - AMOS # 31
+  - écotextile # 30
   - Écotextile # 30
+  - Solidarité Textiles # 27
+  - Emmaüs # 27
   - Actifrip # 27
-  - Solidarité Textiles # 25
-  - Emmaüs # 25
   - Ecotextile # 23
   - C3R # 23
   - SITCOM - Côte sud des Landes # 22
   - Tremplin # 21
   - www.lerelais.org # 20
-  - Refashion # 19
+  - Refashion # 20
+  - Le Relais Est # 19
+  - le relais # 17
   - Le Relais Atlantique # 17
-  - le relais # 16
-  - Le Relais Est # 16
   - Mairie de Paris # 15
-  - Bordeaux Métropole # 15
+  - Bordeaux Métropole # 14
   - Sitcom du Marsan # 13
   - Sitcom Côte sud des Landes # 13
+  - Vetis # 12
   - Next Textiles Association # 12
+  - Montélimar Agglomération # 12
+  - Emmaüs France # 12
   - BACER # 12
-  - Montélimar Agglomération # 11
-  - Emmaüs France # 11
   - Eco-Emballages # 11
   - Croix Rouge Française # 11
   - Tisseco # 10
   - SIVOM # 10
+  - Relais # 10
   - Philtex # 10
   - Métropole de Lyon # 10
   - CCPRO # 10
-  - Vetis # 9
   - SEMOCTOM # 9
-  - Relais # 9
   - Fil & Terre # 9
+  - Emmaus # 9
   - éco textile # 7
   - Le Relais 75 # 7
   - Inser-vêt # 7
-  - Emmaüs 63 # 7
-  - Emmaus # 7
+  - Croix-Rouge française # 7
   - Croix-Rouge # 7
   - Croix Rouge # 7
   - A.F.E.R.E # 7
@@ -514,10 +522,10 @@ FR:
   - Rennes Métropole # 6
   - Limoges Métropole # 6
   - Le Relai # 6
-  - Le Paris Antigaspi # 6
   - Le Foyer # 6
   - Inser-vet # 6
   - Humana # 6
+  - Emmaüs 63 # 6
   - Au Fil des Chemins # 6
   - la Redingote # 5
   - ecotextile # 5
@@ -525,6 +533,7 @@ FR:
   - Tri-Vallées # 5
   - SMICVAL # 5
   - SICTOM du Marsan # 5
+  - Le Paris Antigaspi # 5
   - La Remise # 5
   - La Croix Rouge # 5
   - Fringuette # 5
@@ -540,7 +549,6 @@ FR:
   - KFB # 4
   - Horizon Amitié # 4
   - Gre'Sy # 4
-  - Croix-Rouge française # 4
   - Croix rouge # 4
   - Communauté de Communes du Pays de Redon # 4
   - Communauté de Communes du Pays de L'Arbresle (CCPA) # 4
@@ -548,22 +556,23 @@ FR:
   - Association d'aide aux enfants atteints de leucémie # 4
   - 3ACER # 4
 GB-ENG:
-  - The Salvation Army # 128
-  - Salvation Army # 66
+  - The Salvation Army # 124
+  - Salvation Army # 68
   - TRAID # 51
-  - The Fire Fighters Charity # 41
-  - British Heart Foundation # 36
+  - The Fire Fighters Charity # 46
+  - British Heart Foundation # 37
   - Scope # 24
-  - Oxfam # 22
-  - Brighton and Hove City Council # 18
-  - Morrisons Foundation # 10
+  - Oxfam # 24
+  - Brighton and Hove City Council # 19
+  - Morrisons Foundation # 11
   - Isle of Wight Council # 10
   - Islamic Relief # 8
   - College for International Co-operation and Development # 8
   - Pink Elephant Group # 7
   - Cystic Fibrosis Trust # 7
-  - The Firefighters Charity # 6
+  - Planet Aid # 6
   - Green World Recycling # 6
+  - The Firefighters Charity # 5
   - Textile Recycling Association # 5
   - South Norfolk Council # 5
   - Rushcliffe Borough Council # 5
@@ -572,21 +581,24 @@ GB-ENG:
   - Wiltshire Air Ambulance # 4
   - Tesco # 4
   - Surrey Heath Borough Council # 4
-  - Planet Aid # 4
   - Green Global Recycling # 4
   - Yorkshire Air Ambulance # 3
   - Wilcox # 3
+  - The Air Ambulance Service # 3
   - Thames Valley Air Ambulance # 3
   - Textile Recycling International # 3
   - Sainsbury's # 3
   - Rother District Council # 3
   - Planet Aid UK # 3
+  - Pink Elephant Group Ltd # 3
   - People Unite # 3
   - Nottingham City Council # 3
+  - North Norfolk District Council # 3
+  - Leukaemia & Myeloma Research # 3
   - Human Aid # 3
+  - Hampshire and Isle of Wight Air Ambulance # 3
   - Children's Air Ambulance # 3
   - Child & Teenage Cancer & Leukaemia Foundation # 3
-  - The Air Ambulance Service # 2
   - Teignbridge Council # 2
   - Star Foundation # 2
   - South Norfolk District Council # 2
@@ -594,15 +606,12 @@ GB-ENG:
   - Recycle Devon # 2
   - Ragcycle # 2
   - Rag Bag # 2
-  - Pink Elephant Group Ltd # 2
-  - North Norfolk District Council # 2
+  - London Borough of Islington # 2
   - Liv Recycling # 2
-  - Leukaemia & Myeloma Research # 2
   - Lawrence M Barry & Co # 2
   - John Lewis # 2
   - Islamic Help # 2
   - Indigo Recycling # 2
-  - Hampshire and Isle of Wight Air Ambulance # 2
   - Gedling Borough Council # 2
   - Dragonfly Cancer Trust # 2
   - Christian Life Church Trust # 2
@@ -619,11 +628,11 @@ GB-NIR:
 GB-SCT:
   - The Salvation Army # 16
   - Salvation Army # 8
+  - Nathan's wastesavers # 6
   - The Fire Fighters Charity # 5
-  - Nathan's wastesavers # 5
-  - cash for kids # 3
   - British Heart Foundation # 3
   - Asda Stores Ltd # 3
+  - cash for kids # 2
   - Magical Smiles # 2
   - Fife Council # 2
   - Edinburgh children's hospital charity # 2
@@ -636,9 +645,9 @@ GE:
   - Emmaus Geo # 5
   - Caritas Georgia # 5
 GP:
-  - Recyclerie Solidaire # 10
+  - Recyclerie Solidaire # 11
 GR:
-  - Recycom # 166
+  - Recycom # 175
   - RECYCOM # 25
   - Δήμος Ηλιούπολης # 19
   - Δήμος Αθηναίων # 9
@@ -647,15 +656,16 @@ GR:
   - Δήμος Ζωγράφου # 6
   - East-West Greece # 3
   - ΙΝ Αγίας Μαύρας # 2
+  - Δήμος Χαλανδρίου # 2
   - Δήμος Γαλατσίου # 2
 HR:
   - Čistoća Rijeka # 51
   - Čistoća # 2
 HU:
-  - Textrade Kft. # 11
+  - Textrade Kft. # 13
   - MOHU MOL Hulladékgazdálkodási Zrt. # 5
 IE:
-  - Clothes Pod # 8
+  - Clothes Pod # 9
   - Cancer Fund for Children # 5
   - Cork County Council # 4
   - St. James Camino Network # 3
@@ -674,29 +684,30 @@ IS:
   - Sorpa # 42
   - Rauði krossinn # 2
 IT:
-  - Humana # 160
-  - Caritas Ambrosiana # 56
+  - Humana # 164
+  - Caritas Ambrosiana # 57
   - SEA # 35
-  - HERA # 28
+  - HERA # 29
   - Veritas # 22
   - Caritas # 20
-  - Cooperativa Lavoro e Solidarietà (Amiat S.p.a.) # 17
-  - AMA # 17
+  - AMA # 18
   - Cooperativa Sociale Centro di Lavoro San Giovanni Calabria # 16
+  - Cooperativa Lavoro e Solidarietà (Amiat S.p.a.) # 16
   - UIC # 15
   - AMIU # 9
   - Cooperativa Lavoro e Solidarietà (Amiat S.p.a) # 8
   - Amsa # 8
-  - Aamps # 8
   - Consac # 7
+  - Aamps # 7
   - Dona Valore # 6
   - Cooperativa Sociale Lavoro e Solidarietà # 6
   - HUMANA # 5
-  - COSMARI # 5
   - Umanitaria Padana onlus # 4
   - Hera # 4
   - Exodus # 4
   - Cannone srl # 4
+  - COSMARI # 4
+  - Silea # 3
   - Profiltek # 3
   - www.tessutosociale.it # 2
   - geovest # 2
@@ -712,8 +723,8 @@ IT:
   - Caritas di Concordia - Pordenone # 2
   - Caritas Diocesana di Tortona # 2
   - CONAU – Consorzio Nazionale Abiti e Accessori Usati # 2
-  - Ama # 2
   - Acea Pinerolo # 2
+  - AAMPS # 2
 IT-36:
   - Caritas Diocesana # 7
   - Caritas # 2
@@ -738,36 +749,36 @@ LV:
   - Jumis # 3
   - Dari labu # 2
 NL:
-  - Avalex # 103
-  - Leger des Heils # 68
+  - Avalex # 104
+  - Leger des Heils # 74
   - Sympany # 39
+  - Gemeente Amsterdam # 34
   - Gemeente Zoetermeer # 33
-  - Gemeente Amsterdam # 33
-  - Leger des Heils ReShare # 19
-  - ROVA # 16
-  - Den Haag # 16
+  - Leger des Heils ReShare # 20
+  - ROVA # 18
+  - Den Haag # 17
   - Meerlanden # 14
   - Irado # 14
   - Gemeente Katwijk # 11
   - Curitas # 11
   - Stichting Sympany # 10
-  - HVC # 10
+  - Regain # 9
+  - HVC # 9
+  - Gemeente Rotterdam # 9
   - dar # 8
-  - Regain # 8
-  - Gemeente Rotterdam # 8
-  - Restore kringloop # 7
+  - Restore kringloop # 8
+  - ReShare # 7
   - RAD # 7
   - Twente Milieu # 6
   - Restore # 6
-  - ReShare # 6
   - Opnieuw & Co # 6
   - GAD # 6
   - Cure # 6
   - Circulus # 6
   - Twiddus # 5
+  - Stichting Kringloop Alphen # 5
   - RD4 # 5
   - Avri # 5
-  - Stichting Kringloop Alphen # 4
   - RMN # 4
   - Noppes kringloopwinkel # 4
   - Gemeente Leiden # 4
@@ -778,6 +789,7 @@ NL:
   - Omrin # 3
   - Noppes # 3
   - Gemeente Tilburg # 3
+  - Bim Bam # 3
   - Afvalstoffendienst # 3
   - Waardlanden # 2
   - Vrienden van de Thuiszorg # 2
@@ -798,16 +810,15 @@ NL:
   - Gemeente Groningen # 2
   - Dar # 2
   - DAR nv # 2
-  - Bim Bam # 2
 NO:
   - Fretex # 92
   - Fredrikstad kommune # 38
   - UFF # 28
-  - Kirkens Bymisjon # 21
+  - Kirkens Bymisjon # 22
   - Røde Kors # 11
+  - Norges Røde Kors # 11
   - Norge Gir # 11
-  - Frelsesarmeen # 11
-  - Norges Røde Kors # 10
+  - Frelsesarmeen # 10
   - Idrettsinnsamlingen # 7
   - Frelsesarméen # 7
   - Aktiv Barnehjelp # 6
@@ -821,12 +832,12 @@ NO:
 NZ:
   - Child Cancer Foundation # 2
 PL:
-  - Polski Czerwony Krzyż # 535
+  - Polski Czerwony Krzyż # 530
   - Fundacja z Sercem # 41
   - Fundacja Eco Textil # 33
+  - Fundacja Podaruj Pomoc # 30
   - Obywatelska Fundacja Pomocy Dzieciom # 28
   - Fundacja Pomocy Dzieciom DAR # 26
-  - Fundacja Podaruj Pomoc # 26
   - Fundacja Uśmiechu # 18
   - Fundacja Pomocy Dzieciom Dar # 15
   - Zachodniopomorskie Towarzystwo Przyjaciół Dzieci # 12
@@ -863,11 +874,11 @@ PL:
   - Fundacja Pociecha # 2
   - Fundacja ECO TEXTIL # 2
 PT:
-  - Ultriplo # 32
-  - Humana Portugal # 16
+  - Ultriplo # 34
+  - Humana Portugal # 17
   - wippytex # 11
   - Ultriplo Lda # 7
-  - Wippytex # 6
+  - Wippytex # 5
   - Projeto Amigo # 5
   - H Sarah Trading # 4
   - Utriplo # 3
@@ -886,7 +897,7 @@ PT:
   - Cáritas Diocesana de Setúbal # 2
 RO:
   - Containere Textile # 25
-  - Caritas # 8
+  - Caritas # 7
   - SC Transal Urbis SRL # 3
   - TexCycle # 2
   - RER Group Romania # 2
@@ -895,19 +906,19 @@ RU:
   - Лѣпта # 13
   - Группа компаний «ЛидерТекс» # 12
   - Спасибо! # 8
+  - ЛидерТекс # 8
+  - Второе дыхание # 8
   - Перемолка # 7
-  - ЛидерТекс # 7
-  - Второе дыхание # 7
   - Лепта # 4
   - ООО "ЛАУТ РЕСАЙКЛИНГ" # 3
   - Восход # 3
+  - leader-t.ru # 3
   - ТехЛидер # 2
   - Спасибо # 2
-  - leader-t.ru # 2
   - AJ International # 2
 SE:
-  - Göteborgs Stad # 18
-  - Human Bridge # 16
+  - Göteborgs Stad # 19
+  - Human Bridge # 17
   - Myrorna # 7
   - HumanBridge # 7
   - Humanbridge # 6
@@ -915,20 +926,20 @@ SE:
   - Svensk Textilåtervinning AB # 3
   - Återkläder # 2
   - björk & frihet # 2
+  - PMU # 2
   - Emmaus # 2
 SI:
   - Humana # 9
   - Komunala Idrija # 2
 SK:
-  - Ekocharita # 70
-  - HUMANA # 19
-  - Humana # 17
-  - EKOCHARITA # 17
+  - Ekocharita # 78
+  - Humana # 28
+  - HUMANA # 13
+  - EKOCHARITA # 11
   - KOSIT, a.s. # 10
   - Nadácia ECO # 6
   - TextilEco # 5
-  - Marius Pedersen,a.s. # 3
-  - Marius Pedersen # 3
+  - Marius Pedersen # 5
   - ECO textil # 3
   - T+T, a. s. # 2
   - Ekotextil # 2
@@ -938,10 +949,11 @@ TR:
   - Etimesgut Belediyesi # 11
   - Maltepe Belediyesi # 7
   - Sivas Belediyesi # 5
+  - Nilüfer Belediyesi # 5
+  - Ortaca Belediyesi # 4
+  - Ataşehir Belediyesi # 4
   - Ümraniye Belediyesi # 3
   - Yenimahalle Belediyesi # 3
-  - Ortaca Belediyesi # 3
-  - Ataşehir Belediyesi # 3
   - Çerkezköy Belediyesi # 2
   - Suluova Belediyesi # 2
   - Kızılay # 2
@@ -981,7 +993,7 @@ US-MD:
   - Glade Valley Community Services # 2
   - Better World Recycling # 2
 US-NH:
-  - Apparel Impact # 7
+  - Apparel Impact # 9
   - Helpsy # 3
   - Ecosmith Recycling # 3
   - Planet Aid # 2

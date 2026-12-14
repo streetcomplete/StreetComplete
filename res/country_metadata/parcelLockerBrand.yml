@@ -7,90 +7,95 @@ AM:
   - Onex # 7
   - OmniCDEK # 2
 AT:
-  - Post Abholstation # 153
-  - Myflexbox # 143
-  - Tamburi # 94
-  - Amazon Hub # 85
-  - myflexbox # 65
+  - Post Abholstation # 162
+  - Myflexbox # 127
+  - Tamburi # 108
+  - myflexbox # 92
+  - Amazon Hub # 83
   - Amazon Locker # 24
-  - Österreichische Post # 10
-  - Post # 8
-  - MYFLEXBOX # 7
-  - tamburi # 6
+  - Post # 11
+  - tamburi # 9
+  - MYFLEXBOX # 9
+  - Österreichische Post # 8
   - AlzaBox # 5
   - DHL Packstation # 4
   - DHL # 3
   - Amazon # 3
   - Post Ag # 2
   - GLS # 2
-  - A1 # 2
 AU-ACT:
   - Australia Post # 9
 AU-NSW:
-  - Australia Post # 49
+  - Australia Post # 54
   - Amazon Hub # 4
   - Amazon Locker # 3
 AU-QLD:
   - Australia Post # 40
-  - Amazon Hub # 4
+  - Amazon Hub # 3
 AU-SA:
   - Australia Post # 7
 AU-TAS:
   - Australia Post # 6
   - Amazon Hub # 2
 AU-VIC:
-  - Australia Post # 72
+  - Australia Post # 73
   - Amazon Hub # 6
   - Amazon Locker # 2
 AU-WA:
-  - Australia Post # 17
+  - Australia Post # 18
 AX:
   - Åland Post # 4
 BE-BRU:
-  - bpost # 11
+  - bpost # 13
 BE-VLG:
-  - bpost # 332
+  - bpost # 357
   - Mondial Relay # 17
   - Bpost # 6
   - bpost Pakjesautomaat # 2
   - DPD Pickup Station # 2
 BE-WAL:
-  - bpost # 79
-  - Mondial Relay # 30
-  - bbox # 6
-  - Bpost # 2
+  - bpost # 88
+  - Mondial Relay # 31
+  - bbox # 5
+  - Bpost # 3
+  - BPost # 3
 BG:
-  - easybox # 163
-  - Box Now # 145
-  - Speedy # 122
-  - Еконт # 35
-  - BoxNow # 15
+  - easybox # 170
+  - Box Now # 161
+  - Speedy # 137
+  - Еконт # 38
+  - BoxNow # 14
   - Pigeon Express # 7
   - Sameday # 6
-  - Express One # 4
+  - Express One # 5
+BR:
+  - Mercado Livre # 2
 BY:
   - Белпошта # 12
   - Lamoda # 2
   - CityPost # 2
 CA-AB:
-  - Canada Post # 12
-  - Amazon Hub # 5
+  - Canada Post # 14
+  - Amazon Hub # 6
   - Amazon Locker # 2
 CA-BC:
-  - Amazon Locker # 16
+  - Amazon Locker # 17
   - Amazon Hub # 14
 CA-ON:
   - Amazon Hub # 10
-  - Amazon Locker # 6
+  - Amazon Locker # 7
   - Locker InPost # 5
 CH:
-  - My Post 24 # 94
+  - My Post 24 # 97
   - PickMup # 3
+  - La Poste # 2
   - DHL Packstation # 2
 CN-BJ:
-  - 丰巢 # 21
+  - 丰巢 # 22
+CN-FJ:
+  - 菜鸟驿站 # 3
 CN-GD:
-  - 丰巢 # 67
+  - 丰巢 # 70
   - 京东 # 4
   - 菜鸟驿站 # 2
   - 极兔 # 2
@@ -113,74 +118,77 @@ CN-SH:
 CN-SN:
   - 丰巢 # 3
 CN-YN:
-  - 丰巢 # 7
+  - 丰巢 # 8
   - 喵柜 # 2
 CN-ZJ:
   - 丰巢 # 9
+  - 菜鸟驿站 # 2
 CY:
   - Box Now # 12
-  - ACS Courier # 5
+  - ACS Courier # 6
 CZ:
-  - Z-Box # 6837
-  - AlzaBox # 2125
-  - PPL Parcelbox # 733
-  - One Box # 600
-  - GLS Parcel Box # 542
-  - DPD Pickup Box # 201
-  - Penguin Box # 172
-  - OX Point # 92
-  - Dr. Max Box # 29
+  - Z-Box # 7014
+  - AlzaBox # 2256
+  - PPL Parcelbox # 825
+  - One Box # 799
+  - GLS Parcel Box # 649
+  - DPD Pickup Box # 238
+  - Penguin Box # 183
+  - OX Point # 113
+  - Dr. Max Box # 36
+  - FLEUR automatické květinářství 24H # 22
   - ybox24 # 14
 DE:
-  - DHL Packstation # 10258
-  - Amazon Locker # 752
-  - Amazon Hub # 580
-  - DeinFach # 244
-  - DHL Poststation # 179
-  - myflexbox # 138
-  - DHL # 124
-  - Myflexbox # 123
-  - Paketbox # 77
-  - Packstation # 66
-  - Amazon Hub Locker # 51
-  - Amazon # 32
-  - Deutsche Post # 25
-  - DHL Packstation; Smart City DB # 22
-  - Dein Fach # 17
+  - DHL Packstation # 10466
+  - Amazon Locker # 775
+  - Amazon Hub # 591
+  - DeinFach # 326
+  - myflexbox # 238
+  - DHL Poststation # 209
+  - DHL # 128
+  - Myflexbox # 110
+  - Paketbox # 73
+  - Packstation # 65
+  - Amazon Hub Locker # 49
+  - Amazon # 30
+  - Deutsche Post # 28
+  - Dein Fach # 27
+  - DHL Packstation; Smart City DB # 21
+  - DHL Paketbox # 16
   - GLS # 14
 DK:
-  - Pakkeboksen # 47
+  - Pakkeboksen # 51
   - Homerunner # 46
-  - Instabox # 24
-  - PostNord # 20
+  - Instabox # 25
   - Nærboks # 20
+  - PostNord # 19
   - PostNord Nærboks # 8
   - postnord # 3
   - bring # 2
   - UPS # 2
   - Postnord # 2
 EE:
-  - Omniva # 154
-  - DPD Pickup Station # 66
-  - Venipak # 41
+  - Omniva # 170
+  - DPD Pickup Station # 71
+  - Venipak # 49
+  - SmartPosti # 42
   - DPD # 27
-  - SmartPosti # 23
-  - Smartpost # 22
-  - Unisend # 15
+  - Smartpost # 20
+  - Unisend # 16
   - DHL # 11
-  - Smartpost Itella # 8
-  - UPS # 7
+  - Smartpost Itella # 7
+  - UPS # 6
   - uDrop # 5
 ES-AN:
   - Amazon Locker # 32
-  - InPost # 26
+  - InPost # 29
   - Amazon Hub # 14
   - Amazon Hub Locker # 8
   - GLS # 3
   - CityPaq # 3
   - Correos # 2
 ES-AR:
-  - Amazon Hub # 4
+  - Amazon Hub # 5
   - InPost # 2
   - Amazon Locker # 2
 ES-AS:
@@ -190,27 +198,30 @@ ES-AS:
   - InPost # 2
 ES-CB:
   - Amazon Hub # 4
-ES-CL:
-  - InPost # 12
-  - Amazon Locker # 8
-  - Amazon Hub # 8
-  - Amazon # 3
-ES-CM:
-  - Amazon Hub # 4
-  - Amazon Locker # 3
   - InPost # 2
+ES-CL:
+  - InPost # 14
+  - Amazon Locker # 9
+  - Amazon Hub # 9
+  - Amazon # 3
+  - Seur # 2
+  - GLS # 2
+ES-CM:
+  - InPost # 4
+  - Amazon Locker # 3
+  - Amazon Hub # 3
   - GLS # 2
 ES-CT:
-  - Amazon Locker # 34
-  - InPost # 27
-  - Amazon Hub # 27
-  - CityPaq # 9
+  - Amazon Locker # 36
+  - InPost # 33
+  - Amazon Hub # 28
+  - CityPaq # 11
   - GLS # 6
   - BonÀrea # 3
 ES-GA:
-  - InPost # 12
+  - InPost # 14
+  - Amazon Locker # 8
   - Amazon Hub # 8
-  - Amazon Locker # 7
   - Amazon Hub Locker # 3
   - CityPaq # 2
 ES-IB:
@@ -218,98 +229,101 @@ ES-IB:
 ES-MC:
   - Amazon Hub # 4
 ES-MD:
-  - Amazon Locker # 32
+  - Amazon Locker # 33
   - Amazon Hub # 13
-  - CityPaq # 5
+  - CityPaq # 7
   - InPost # 4
   - Amazon # 3
   - Amazon Hub Locker # 2
 ES-NC:
-  - Amazon Locker # 6
+  - Amazon Locker # 7
 ES-PV:
   - CityPaq # 14
   - Amazon Locker # 9
   - Amazon Hub # 9
-  - InPost # 6
+  - InPost # 7
 ES-VC:
   - InPost # 17
   - Amazon Locker # 16
   - Amazon Hub # 10
-  - CityPaq # 7
+  - CityPaq # 8
   - pudo # 5
   - Leroy Merlin # 3
 FI:
-  - Posti # 73
+  - Posti # 78
   - Budbee # 42
-  - Postin automaatti # 28
+  - Postin automaatti # 29
   - Smartpost # 25
-  - PostNord # 13
-  - Pakettipiste # 13
+  - Pakettipiste # 15
+  - PostNord # 14
   - Matkahuolto # 8
+  - Lähiboksi # 3
   - iBoxen # 2
   - Prisma # 2
-  - Lähiboksi # 2
   - DHL # 2
   - Agora # 2
 FR:
-  - Mondial Relay # 1639
-  - Amazon Locker # 626
-  - Pickup Station # 616
-  - Amazon Hub # 575
-  - Vinted Go # 234
-  - Pickup # 107
-  - La Poste # 67
-  - Amazon # 43
-  - Mondial Relay Locker # 42
-  - Vinted # 29
-  - Parcel Pending # 24
-  - Decathlon # 19
+  - Mondial Relay # 1793
+  - Pickup Station # 671
+  - Amazon Locker # 657
+  - Amazon Hub # 588
+  - Vinted Go # 258
+  - Pickup # 116
+  - La Poste # 68
+  - Mondial Relay Locker # 49
+  - Amazon # 44
+  - Vinted # 32
+  - Parcel Pending # 28
+  - Decathlon # 23
   - VintedGo # 14
-  - Amazon Hub Locker # 10
+  - Amazon Hub Locker # 11
   - InPost # 9
   - Leroy Merlin # 8
-  - Chronopost # 7
-  - MondialRelay # 6
+  - Chronopost # 8
+  - GLS # 7
 GB-ENG:
-  - InPost # 1541
-  - Amazon Locker # 459
-  - Amazon Hub # 414
-  - Yeep # 151
-  - Royal Mail # 138
-  - Parcel Pending # 59
-  - Evri # 59
-  - Amazon Hub Locker # 59
-  - Locker InPost # 47
-  - DPD Pickup Station # 35
-  - Yeep! # 13
-  - YEEP! # 7
-  - DPD # 5
+  - InPost # 1738
+  - Amazon Locker # 476
+  - Amazon Hub # 425
+  - Yeep # 186
+  - Royal Mail # 174
+  - Parcel Pending # 117
+  - Evri # 71
+  - Amazon Hub Locker # 56
+  - Locker InPost # 46
+  - DPD Pickup Station # 39
+  - Yeep! # 12
+  - YEEP! # 9
+  - DPD # 9
 GB-NIR:
-  - Amazon Locker # 2
+  - InPost # 6
+  - Amazon Locker # 3
 GB-SCT:
-  - InPost # 192
-  - Amazon Locker # 48
+  - InPost # 213
+  - Amazon Locker # 50
   - Amazon Hub # 44
-  - Royal Mail # 23
-  - Yeep # 15
+  - Royal Mail # 29
+  - Yeep # 18
   - Parcel Pending # 7
   - Evri # 3
   - DPD Pickup Station # 3
   - DPD # 2
 GB-WLS:
-  - InPost # 40
+  - InPost # 43
   - Amazon Locker # 21
   - Amazon Hub # 5
-  - Yeep # 3
+  - Yeep # 4
+  - Parcel Pending # 4
+  - Royal Mail # 2
   - DPD Pickup Station # 2
 GE:
   - Locker.ge # 6
 GR:
-  - Box Now # 620
-  - Skroutz Point # 80
-  - Skroutz # 27
+  - Box Now # 635
+  - Skroutz Point # 90
+  - ACS SmartPoint # 30
+  - Skroutz # 28
   - ACS # 24
-  - ACS SmartPoint # 23
   - ACS Smartpoint # 10
   - ACS Smart point # 8
   - BoxNow # 4
@@ -318,37 +332,38 @@ HK:
   - 順豐速運 SF Express # 6
   - 香港郵政 Hongkong Post # 2
 HR:
-  - Paket24 # 92
-  - Box Now # 83
+  - Paket24 # 97
+  - Box Now # 89
   - GLS # 72
-  - GLS Paketomat # 43
-  - DPD Pickup Station # 26
-  - BoxNow # 7
-  - Overseas Express Paketomat # 3
+  - GLS Paketomat # 47
+  - DPD Pickup Station # 27
+  - BoxNow # 6
+  - Overseas Express Paketomat # 4
   - City Express # 3
   - Paketomat # 2
   - Overseas express # 2
   - Overseas # 2
   - DHL # 2
 HU:
-  - GLS # 3018
-  - Foxpost # 1199
-  - easybox # 837
-  - Packeta # 437
-  - MPL # 356
-  - AlzaBox # 273
-  - Express One # 92
-  - Z-Box # 52
-  - DPD Pickup Station # 31
-  - DPD # 19
+  - GLS # 3025
+  - Foxpost # 1231
+  - easybox # 807
+  - Packeta # 424
+  - MPL # 361
+  - AlzaBox # 283
+  - Express One # 108
+  - Z-Box # 60
+  - DPD Pickup Station # 32
+  - DPD # 20
   - DHL # 19
   - dpd # 14
 ID-JW:
   - Paxel # 5
   - PopBox # 4
 IE:
-  - OOHPod # 5
+  - OOHPod # 6
 IL:
+  - Done # 3
   - שלאגר # 2
   - E-post # 2
   - DONE # 2
@@ -360,43 +375,44 @@ IS:
   - Eimskip # 6
   - Íslandspóstur # 2
 IT:
-  - Amazon Locker # 350
-  - InPost # 326
+  - InPost # 386
+  - Amazon Locker # 371
   - Amazon Hub # 223
-  - Amazon Hub Locker # 25
-  - PuntoPoste # 23
-  - Lockeritalia # 11
+  - PuntoPoste # 28
+  - Amazon Hub Locker # 24
+  - Lockeritalia # 13
+  - LockerItalia # 8
   - Locker InPost # 8
-  - Amazon # 7
+  - Amazon # 8
+  - BRT # 7
+  - GLS # 6
   - Esselunga # 6
-  - LockerItalia # 5
-  - BRT # 5
-  - Poste Italiane;DHL # 3
-  - GLS # 3
-  - brt # 2
+  - Poste Italiane;DHL # 4
+  - brt # 3
+  - inPost # 2
   - Inpost # 2
   - Conad # 2
 IT-32:
+  - Amazon Locker # 6
   - Amazon Hub # 6
-  - Amazon Locker # 5
 IT-36:
-  - InPost # 21
-  - Amazon Locker # 20
+  - InPost # 26
+  - Amazon Locker # 21
   - Amazon Hub # 7
   - Lockeritalia # 3
   - Amazon # 2
 IT-82:
-  - InPost # 120
+  - InPost # 119
   - Amazon Hub # 67
-  - Amazon Locker # 8
+  - Amazon Locker # 9
 IT-88:
   - Amazon Locker # 5
 JP:
-  - Amazon Hub ロッカー # 219
-  - プドー # 203
+  - Amazon Hub ロッカー # 227
+  - プドー # 220
   - はこぽす # 28
   - Amazon Locker # 17
-  - PUDOステーション # 12
+  - PUDOステーション # 13
   - PUDO # 9
   - Amazon # 5
   - Tajimingo # 3
@@ -410,128 +426,124 @@ KZ:
   - kaspi.kz # 4
   - Kaspi # 2
 LT:
-  - Omniva # 163
-  - LP Express # 92
-  - Venipak # 82
-  - DPD Pickup Station # 48
-  - DPD # 39
-  - SmartPosti # 33
-  - uDrop # 17
+  - Omniva # 177
+  - LP Express # 102
+  - Venipak # 89
+  - DPD Pickup Station # 49
+  - DPD # 41
+  - SmartPosti # 34
+  - uDrop # 22
   - Lpexpress # 3
   - ShareFreeze # 2
 LU:
-  - POST Luxembourg # 63
-  - PackUp # 2
+  - POST Luxembourg # 200
 LV:
-  - Omniva # 256
-  - DPD # 223
-  - Latvijas Pasts # 211
-  - Venipak # 99
-  - SmartPosti # 80
-  - Unisend # 32
+  - Omniva # 258
+  - DPD # 229
+  - Latvijas Pasts # 216
+  - Venipak # 102
+  - SmartPosti # 81
+  - Unisend # 34
   - DPD Pickup Station # 19
   - Udrop # 3
 MD:
-  - Nova Post # 7
-  - Nova Poshta # 7
+  - Nova Post # 8
+  - Nova Poshta # 8
 MT:
   - DHL # 2
 MX:
   - Amazon Hub # 5
-  - Amazon Locker # 2
+  - Amazon Locker # 3
 NL:
-  - PostNL # 247
-  - DHL # 196
-  - Budbee # 99
-  - de Buren # 38
-  - Vinted Go # 6
-  - DPD Pickup Station # 6
-  - De Buren # 5
-  - DPD # 5
-  - DHL Packstation # 5
+  - PostNL # 261
+  - DHL # 234
+  - Budbee # 101
+  - de Buren # 42
+  - DPD Pickup Station # 11
+  - Vinted Go # 9
+  - De Buren # 8
+  - Mondial Relay # 6
+  - DPD # 6
   - PostNL;GLS;FedEx # 4
   - Hub # 3
+  - DHL Parcelstation # 3
+  - DHL Packstation # 3
   - Service Apotheek # 2
-  - Mondial Relay # 2
-  - DHL; DHL Express; DPD; UPS # 2
-  - DHL Parcelstation # 2
 NO:
-  - Posten # 48
+  - Posten # 50
   - PostNord # 19
   - Instabox # 9
   - Postnord # 5
   - Post Nord # 3
   - Pakkeboks # 3
 PL:
-  - Paczkomat InPost # 19174
-  - Allegro One Box # 2499
-  - Appkomat InPost # 2438
-  - Orlen Paczka # 2188
-  - DPD Pickup Station # 2050
-  - DHL BOX 24/7 # 1779
-  - Pocztex # 429
-  - DPD # 119
-  - DHL # 86
-  - Allegro # 49
-  - InPost # 44
+  - Paczkomat InPost # 19495
+  - Allegro One Box # 2621
+  - Appkomat InPost # 2598
+  - Orlen Paczka # 2289
+  - DPD Pickup Station # 2142
+  - DHL BOX 24/7 # 1871
+  - Pocztex # 459
+  - DPD # 137
+  - DHL # 101
+  - Allegro # 56
+  - InPost # 46
   - Lodówkomat InPost # 34
 PT:
-  - Locky # 22
-  - Locky CTT # 14
+  - Locky # 37
+  - Locky CTT # 10
+  - DPD # 10
   - InPost # 9
-  - DPD # 9
   - DPD Pickup Station # 7
   - Amazon Locker # 7
   - Amazon # 7
   - Amazon Hub # 4
   - LockyCTT # 2
-  - CTT # 2
 PT-30:
   - Locky.pt # 3
 RO:
-  - easybox # 1047
-  - FANbox # 252
-  - GLS # 113
-  - Ship & Go # 32
-  - Sameday Easybox # 26
-  - DPD Pickup Station # 26
-  - DPD # 5
+  - easybox # 1135
+  - FANbox # 281
+  - GLS # 127
+  - Ship & Go # 33
+  - DPD Pickup Station # 31
+  - Sameday Easybox # 28
+  - DPD # 7
+  - Z-Box # 4
   - Packeta # 4
-  - Z-Box # 3
   - SAMEDAY # 3
-  - Sameday # 2
-  - EasyBox # 2
   - Cargus # 2
 RS:
   - Поштин пакетомат # 26
-  - DExpress # 14
+  - DExpress # 17
+  - Dexpress # 2
 RS-VO:
-  - Поштин пакетомат # 28
+  - Поштин пакетомат # 29
   - Dexpress paketomat # 4
   - DExpress # 4
 RU:
-  - Ozon Box # 167
-  - PickPoint # 97
-  - 5post # 92
-  - Почта России # 72
-  - ОмниСДЭК # 57
-  - Cainiao # 57
-  - Яндекс.Маркет # 53
-  - Ozon box # 53
-  - Халва # 43
-  - Ozon # 32
-  - СДЭК # 26
+  - Ozon Box # 174
+  - PickPoint # 101
+  - 5post # 93
+  - Почта России # 78
+  - Яндекс.Маркет # 59
+  - ОмниСДЭК # 58
+  - Cainiao # 56
+  - Ozon box # 52
+  - Халва # 42
+  - Ozon # 30
+  - СДЭК # 27
+  - Цайняо # 19
   - СберЛогистика # 19
-  - Цайняо # 14
   - 5Post # 10
   - Яндекс Маркет # 5
   - Утконос # 5
   - Wildberries # 5
   - OZON # 4
+  - AliExpress # 4
+  - Московский постамат # 3
   - fivepost.ru # 3
-  - AliExpress # 3
   - магнитмаркет # 2
-  - Московский постамат # 2
   - InPost # 2
   - Aliexpress # 2
 RU-AD:
@@ -542,33 +554,31 @@ RU-CU:
   - Ozon Box # 2
 RU-KGD:
   - Ozon Box # 2
-RU-KR:
-  - Ozon Box # 2
 RU-ME:
   - Ozon # 2
 RU-MO:
   - Fivepost # 3
 RU-TA:
-  - Ozon Box # 50
+  - Ozon Box # 51
   - Ozon box # 44
-  - Яндекс.Маркет # 29
-  - Cainiao # 28
+  - Cainiao # 29
+  - Яндекс.Маркет # 28
   - Почта России # 25
-  - Сберлогистика # 15
   - 5post # 15
+  - Сберлогистика # 14
   - Халва # 11
   - Fivepost # 9
-  - СДЭК # 4
-  - ОмниСДЭК # 4
+  - ОмниСДЭК # 5
+  - СДЭК # 3
   - СберЛогистика # 2
   - PickPoint # 2
   - Five post # 2
 SE:
-  - PostNord # 206
-  - Instabox # 156
-  - Bring # 34
-  - Budbee # 33
-  - Postnord # 20
+  - PostNord # 220
+  - Instabox # 162
+  - Bring # 35
+  - Budbee # 32
+  - Postnord # 19
   - iBoxen # 17
   - PostNord Paketbox # 9
   - Instabee # 7
@@ -578,56 +588,55 @@ SE:
   - Paketbox # 3
   - DHL # 3
 SG:
-  - Pick # 30
+  - Pick # 31
   - POPStation # 7
 SI:
-  - PS Paketomat # 306
-  - GLS Paketomat # 221
-  - GLS # 119
-  - DPD Pickup Station # 59
-  - BoxNow # 37
+  - PS Paketomat # 342
+  - GLS Paketomat # 253
+  - GLS # 117
+  - BoxNow # 72
+  - DPD Pickup Station # 65
   - DPD # 10
-  - Express one # 3
-  - Pošta Slovenije # 2
-  - Paket24 # 2
+  - Express one # 5
+  - Pošta Slovenije # 3
   - OneExpress # 2
 SK:
-  - Z-Box # 863
-  - AlzaBox # 558
-  - Packeta # 249
-  - balíkovo box # 244
-  - GLS Balíkomat # 225
-  - BalíkoBOX # 133
-  - DPD Pickup Station # 42
-  - GLS # 35
-  - balíkovo # 27
-  - GymBeam Box # 10
-  - tamburi # 9
-  - Balíkovo # 9
-  - DPD Pickup Box # 8
+  - Z-Box # 2237
+  - AlzaBox # 595
+  - GLS Balíkomat # 251
+  - balíkovo box # 239
+  - Packeta # 155
+  - BalíkoBOX # 140
+  - balíkovo # 54
+  - DPD Pickup Station # 45
+  - GLS # 27
+  - GymBeam Box # 11
+  - Balíkovo # 11
+  - tamburi # 10
+  - DPD Pickup Box # 7
   - dpd # 5
   - Penguin Box # 4
-  - Dr. Max # 4
   - DPD # 4
-  - Pilulka Box # 3
 TR:
-  - PUDO # 9
+  - PUDO # 14
   - PTT Kargomat # 5
   - Trendyol # 3
+  - Ptt Kargomat # 3
   - PTT # 2
 TW:
-  - i郵箱 # 2400
-  - 蝦皮店到店 # 140
+  - i郵箱 # 2399
+  - 蝦皮店到店 # 143
 UA:
-  - Нова Пошта # 1460
-  - Епіцентр К # 112
-  - Rozetka # 34
-  - Нова пошта # 33
-  - Meest # 32
+  - Нова Пошта # 1560
+  - Епіцентр К # 124
+  - Нова пошта # 72
+  - Rozetka # 35
+  - Meest # 35
   - Nova poshta # 26
-  - Epitzentr # 15
-  - Nova Poshta # 14
+  - Nova Poshta # 17
+  - Epitzentr # 16
   - nova poshta # 8
+  - Епіцентр # 3
   - ukrposhta # 3
   - Epizentr # 3
   - epizentr # 2
@@ -642,8 +651,8 @@ US-AZ:
   - Amazon Locker # 12
   - Amazon Hub # 9
 US-CA:
-  - Amazon Hub # 43
-  - Amazon Locker # 41
+  - Amazon Locker # 43
+  - Amazon Hub # 42
   - Parcel Pending # 12
   - USPS # 5
   - Costco # 3
@@ -652,7 +661,7 @@ US-CO:
   - Amazon Locker # 10
   - Amazon Hub # 6
   - Parcel Pending # 5
-  - USPS # 2
+  - USPS # 3
 US-DC:
   - Amazon Hub # 2
 US-FL:
@@ -667,7 +676,7 @@ US-ID:
   - Amazon Locker # 2
 US-IL:
   - Amazon Hub # 16
-  - Amazon Locker # 11
+  - Amazon Locker # 12
   - Parcel Pending # 2
 US-IN:
   - Amazon Locker # 4
@@ -675,12 +684,13 @@ US-IN:
 US-KY:
   - Amazon Locker # 4
 US-MA:
-  - Amazon Hub # 7
-  - Amazon Locker # 5
+  - Amazon Hub # 9
+  - Amazon Locker # 7
 US-MD:
-  - Amazon Locker # 16
+  - Amazon Locker # 17
   - Amazon Hub # 14
 US-MI:
+  - Florence Corporation # 5
   - Amazon Locker # 4
 US-MO:
   - Amazon Locker # 6
@@ -702,48 +712,49 @@ US-NY:
   - Amazon Hub Locker # 4
   - Go Locker # 3
 US-OH:
-  - Amazon Locker # 9
+  - Amazon Locker # 10
   - Amazon Hub # 6
   - Parcel Pending # 3
 US-OK:
   - Amazon Locker # 3
   - Amazon Hub # 3
 US-OR:
-  - Amazon Hub # 23
+  - Amazon Hub # 22
   - Amazon Locker # 4
   - Costco # 2
 US-PA:
-  - Amazon Locker # 24
-  - Amazon Hub # 23
+  - Amazon Locker # 23
+  - Amazon Hub # 22
   - Amazon Hub Locker # 4
 US-SC:
-  - Amazon Hub # 5
-  - Amazon Locker # 4
+  - Amazon Locker # 6
+  - Amazon Hub # 6
 US-TN:
   - Amazon Locker # 2
 US-TX:
   - Amazon Locker # 38
+  - Amazon Hub # 21
   - Parcel Pending # 20
-  - Amazon Hub # 19
   - Amazon Hub Locker # 11
 US-UT:
   - Parcel Pending # 3
 US-VA:
+  - Amazon Locker # 12
   - Amazon Hub # 12
-  - Amazon Locker # 11
 US-WA:
-  - Amazon Hub # 39
-  - Amazon Locker # 20
-  - Amazon # 4
-  - Parcel Pending # 3
+  - Amazon Hub # 40
+  - Amazon Locker # 19
+  - Parcel Pending # 4
+  - Amazon # 3
   - USPS # 2
 US-WI:
   - Amazon Hub # 3
+  - Amazon Locker # 2
 UZ:
   - LockerPost # 220
 UZ-QR:
   - LockerPost # 16
 ZA:
   - pudo # 6
-  - The Courier Guy # 2
+  - The Courier Guy # 5
   - Bob Box # 2

@@ -280,7 +280,7 @@
           "terms": ["도박장", "도박", "노름", "크랩스", "포커", "블랙잭"]
         },
         "amenity/charging_station": {
-          "name": "충전소",
+          "name": "전기차 충전소",
           "terms": ["전기차"]
         },
         "amenity/charging_station/charging_station_bicycle": {
@@ -723,6 +723,10 @@
         "amenity/parking_space/disabled": {
           "name": "장애인 전용 주차 구역",
           "terms": ["장애인 전용 주차 구역"]
+        },
+        "amenity/parking_surface": {
+          "name": "지상 주차장",
+          "terms": ["지상주차장", "옥외주차장", "야외주차장"]
         },
         "amenity/payment_centre": {
           "name": "지불 센터",
@@ -1483,6 +1487,9 @@
         "barrier/kissing_gate": {
           "name": "목장 문",
           "terms": ["좁게 열리는 문"]
+        },
+        "barrier/lift_gate": {
+          "name": "차단기"
         },
         "barrier/log": {
           "name": "쓰러진 나무",
@@ -2386,6 +2393,9 @@
         "highway/crossing/informal": {
           "name": "비공식적인 횡단보도"
         },
+        "highway/crossing/traffic_signals": {
+          "name": "신호등이 있는 횡단보도"
+        },
         "highway/crossing/uncontrolled": {
           "name": "표시가 있는 횡단보도",
           "terms": ["표시가 있는 횡단보도"]
@@ -2462,7 +2472,7 @@
           "terms": ["보도", "보행로"]
         },
         "highway/footway/access_aisle": {
-          "name": "주차장 출입 통로",
+          "name": "주차장 안 보행자 통행로",
           "terms": ["주차장 출입 통로", "주차장 보행자 통로", "주차장 접근 통로"]
         },
         "highway/footway/conveying": {
@@ -4325,8 +4335,8 @@
           "terms": ["관공서", "정부 청사"]
         },
         "office/government/prosecutor": {
-          "name": "검찰청",
-          "terms": ["검찰청", "검찰"]
+          "name": "공소기관",
+          "terms": ["공소청", "공소", "검찰청", "검찰", "지방공소청", "지방검찰청", "고등공소청", "고등검찰청"]
         },
         "office/government/register_office": {
           "name": "호적 등기소",
@@ -4808,7 +4818,7 @@
           "terms": ["버스 정류소", "버스 정류장", "버스 정거장"]
         },
         "public_transport/platform/bus_tram_point": {
-          "name": "트램 & 버스 정류소",
+          "name": "트램 및 버스 정류소",
           "terms": ["트램", "버스", "노면전차"]
         },
         "public_transport/platform/ferry": {
@@ -4901,8 +4911,8 @@
           "terms": ["request stop", "하차 요청", "선택 정차"]
         },
         "public_transport/station_tram": {
-          "name": "트램 정거장",
-          "terms": ["트램", "전기", "대중교통", "철도", "선로", "역", "터미널", "전차", "트롤리", "노면전차"]
+          "name": "큰 트램 정거장",
+          "terms": ["트램", "전기", "대중교통", "철도", "선로", "역", "터미널", "전차", "트롤리", "노면전차", "환승센터"]
         },
         "public_transport/station_trolleybus": {
           "name": "트롤리버스 터미널",
@@ -5009,6 +5019,9 @@
         "railway/narrow_gauge": {
           "name": "협궤 선로",
           "terms": ["협궤 선로"]
+        },
+        "railway/platform_edge": {
+          "name": "승강장 끝부분"
         },
         "railway/preserved": {
           "name": "역사적 선로",
@@ -6197,7 +6210,7 @@
           "terms": ["승마 노선", "승마 경로"]
         },
         "type/route/light_rail": {
-          "name": "경전철 운행 경로",
+          "name": "경전철 노선",
           "terms": ["경전철 노선", "경전철 경로"]
         },
         "type/route/monorail": {
@@ -6224,15 +6237,15 @@
           "terms": ["도로 노선", "도로 경로"]
         },
         "type/route/subway": {
-          "name": "지하철 (도시철도) 운행 경로",
+          "name": "지하철 (도시철도) 노선",
           "terms": ["지하철 노선", "지하철 경로", "도시철도"]
         },
         "type/route/train": {
-          "name": "열차 운행 경로",
+          "name": "열차 노선",
           "terms": ["기차 노선", "기차 경로"]
         },
         "type/route/tram": {
-          "name": "트램 운행 경로",
+          "name": "트램 노선",
           "terms": ["트램 노선", "트램 경로"]
         },
         "type/route/trolleybus": {
@@ -6365,6 +6378,10 @@
         "railway/station": {
           "name": "기차역",
           "terms": ["대중교통", "철도", "선로", "역", "터미널", "기차"]
+        },
+        "railway/stop": {
+          "name": "기차 정차 위치",
+          "terms": ["대중교통", "철도", "선로", "기차"]
         },
         "office/travel_agent": {
           "name": "여행사",

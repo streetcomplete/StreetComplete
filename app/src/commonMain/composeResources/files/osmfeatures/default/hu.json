@@ -272,6 +272,12 @@
           "name": "Elektromos töltőállomás",
           "terms": ["villanyautó töltő", "elektromos autó töltőállomás", "elektromos töltőállomás", "töltőoszlop"]
         },
+        "amenity/charging_station/charging_station_bicycle": {
+          "name": "Elektromos kerékpár töltőállomás"
+        },
+        "amenity/childcare": {
+          "name": "Bölcsőde"
+        },
         "amenity/cinema": {
           "name": "Mozi",
           "terms": ["filmszínház", "mozgókép", "multiplex", "mozi"]
@@ -373,6 +379,39 @@
           "name": "Háziorvos",
           "terms": ["orvosi alapellátás"]
         },
+        "amenity/doctors/neurology": {
+          "name": "Neurológus"
+        },
+        "amenity/doctors/neurosurgery": {
+          "name": "Idegsebész"
+        },
+        "amenity/doctors/oncology": {
+          "name": "Onkológus"
+        },
+        "amenity/doctors/plastic_surgery": {
+          "name": "Plasztikai sebész"
+        },
+        "amenity/doctors/proctology": {
+          "name": "Vastagbél sebész"
+        },
+        "amenity/doctors/psychiatrist": {
+          "name": "Pszichiáter"
+        },
+        "amenity/doctors/radiology": {
+          "name": "Radiológus"
+        },
+        "amenity/doctors/rheumatology": {
+          "name": "Reumatológus"
+        },
+        "amenity/doctors/surgery": {
+          "name": "Általános sebész"
+        },
+        "amenity/doctors/trauma": {
+          "name": "Baleseti sebész"
+        },
+        "amenity/doctors/urology": {
+          "name": "Urológus"
+        },
         "amenity/dog_toilet": {
           "name": "Kutyavécé"
         },
@@ -434,6 +473,9 @@
         "amenity/fast_food/ice_cream": {
           "name": "Fagylaltozó"
         },
+        "amenity/fast_food/indian": {
+          "name": "Indiai büfé"
+        },
         "amenity/fast_food/juice": {
           "name": "Gyümölcslébüfé"
         },
@@ -451,6 +493,12 @@
         },
         "amenity/fast_food/sandwich": {
           "name": "Szendvicsező"
+        },
+        "amenity/fast_food/sushi": {
+          "name": "Szusi büfé"
+        },
+        "amenity/fast_food/wings": {
+          "name": "Csirkeszárny büfé"
         },
         "amenity/fire_station": {
           "name": "Tűzoltóság",
@@ -507,6 +555,9 @@
         "amenity/karaoke_box": {
           "name": "Karaoke-bár",
           "terms": ["éneklés", "dalolás"]
+        },
+        "amenity/kitchen": {
+          "name": "Közösségi konyha"
         },
         "amenity/kneipp_water_cure": {
           "name": "Kneipp-kúra",
@@ -576,6 +627,9 @@
           "name": "Csomagautomata",
           "terms": ["automata postaláda", "csomagfelvevő automata", "postaautomata"]
         },
+        "amenity/parking": {
+          "name": "Parkolás"
+        },
         "amenity/parking/multi-storey": {
           "name": "Parkolóház",
           "terms": ["többszintes parkolóház"]
@@ -603,6 +657,9 @@
         "amenity/parking_space/disabled": {
           "name": "Parkolóhely mozgáskorlátozottaknak",
           "terms": ["rokkant", "mozgássérült", "rokiparkoló"]
+        },
+        "amenity/parking_surface": {
+          "name": "Parkoló"
         },
         "amenity/payment_centre": {
           "name": "Befizetőpont",
@@ -924,6 +981,9 @@
         "amenity/studio/video": {
           "name": "Filmstúdió"
         },
+        "amenity/swingerclub": {
+          "name": "Swinger klub"
+        },
         "amenity/taxi": {
           "name": "Taxiállomás",
           "terms": ["taxidroszt", "droszt", "taxiállomás", "taxibeálló"]
@@ -980,6 +1040,9 @@
         "amenity/toy_library": {
           "name": "Játékkölcsönző"
         },
+        "amenity/traffic_park": {
+          "name": "KRESZ park"
+        },
         "amenity/vacuum_cleaner": {
           "name": "Porszívó",
           "terms": ["hoover"]
@@ -1035,6 +1098,9 @@
           "name": "Női higiénés automata",
           "terms": ["automata", "óvszer", "tampon", "betét", "nő", "menstruáció", "higiéniás eszközök", "testápolás"]
         },
+        "amenity/vending_machine/flowers": {
+          "name": "Virágárusító automata"
+        },
         "amenity/vending_machine/food": {
           "name": "Ételárusító automata",
           "terms": ["büféautomata", "automata büfé"]
@@ -1042,6 +1108,9 @@
         "amenity/vending_machine/food/snacks": {
           "name": "Édességautomata",
           "terms": ["csokoládé", "cukorka", "snack", "chips"]
+        },
+        "amenity/vending_machine/fuel": {
+          "name": "Üzemanyag automata"
         },
         "amenity/vending_machine/ice_cream": {
           "name": "Jégkrém automata"
@@ -1068,9 +1137,18 @@
           "name": "Postai árusító automata",
           "terms": ["bélyegautomata"]
         },
+        "amenity/vending_machine/sweets": {
+          "name": "Cukorkaautomata"
+        },
+        "amenity/vending_machine/water": {
+          "name": "Ivóvíz automata"
+        },
         "amenity/veterinary": {
           "name": "Állatorvos",
           "terms": ["állatorvosi rendelő", "lódoktor", "kutyadoktor", "macskadoktor"]
+        },
+        "amenity/veterinary_pharmacy": {
+          "name": "Állatorvosi gyógyszertár"
         },
         "amenity/waste/dog_excrement": {
           "name": "Kutyaürülék-tartály",
@@ -1102,6 +1180,12 @@
         },
         "area": {
           "name": "Terület",
+          "relation": {
+            "role_labels": {
+              "inner": "Belső él",
+              "outer": "Külső él"
+            }
+          },
           "terms": ["övezet"]
         },
         "area/footway": {
@@ -1296,6 +1380,9 @@
         "barrier/kissing_gate": {
           "name": "Lengőkapu",
           "terms": ["ütközős csapóajtó"]
+        },
+        "barrier/lift_gate": {
+          "name": "Sorompó"
         },
         "barrier/log": {
           "name": "Kidőltfa-akadály"
@@ -1605,6 +1692,9 @@
           "name": "Temetőparcella",
           "terms": ["temetkezési hely", "temető", "cinterem", "sírkert", "kolumbárium", "mauzóleum", "sír", "urnafal"]
         },
+        "climbing/route_bottom": {
+          "name": "Mászóútvonal kezdete"
+        },
         "club": {
           "name": "Klub",
           "terms": ["club"]
@@ -1815,6 +1905,9 @@
         "demolished/building": {
           "name": "Nemrég lebontott épület"
         },
+        "disused/aeroway": {
+          "name": "Használaton kívüli légiforgalmi létesítmény"
+        },
         "disused/amenity": {
           "name": "Használaton kívüli létesítmény"
         },
@@ -1823,6 +1916,36 @@
         },
         "disused/shop": {
           "name": "Használaton kívüli üzlet"
+        },
+        "education": {
+          "name": "Oktatási létesítmény"
+        },
+        "education/college": {
+          "name": "Főiskola területe"
+        },
+        "education/dancing_school": {
+          "name": "Tánciskola"
+        },
+        "education/driving_school": {
+          "name": "Autósiskola"
+        },
+        "education/kindergarten": {
+          "name": "Óvoda területe"
+        },
+        "education/language_school": {
+          "name": "Nyelviskola"
+        },
+        "education/music_school": {
+          "name": "Zeneiskola"
+        },
+        "education/school": {
+          "name": "Iskola területe"
+        },
+        "education/university": {
+          "name": "Egyetem területe"
+        },
+        "education/yes": {
+          "name": "Oktatási intézmény (meghatározatlan típus)"
         },
         "embankment": {
           "name": "Töltés"
@@ -1840,6 +1963,9 @@
         "emergency/defibrillator": {
           "name": "Defibrillátor",
           "terms": ["újraélesztés"]
+        },
+        "emergency/disaster_response": {
+          "name": "Katasztrófaelhárítási állomás"
         },
         "emergency/fire_alarm": {
           "name": "Tűzriasztó"
@@ -1914,6 +2040,9 @@
         "entrance/main": {
           "name": "Főbejárat",
           "terms": ["főkapu"]
+        },
+        "entrance/shop": {
+          "name": "Boltbejárat"
         },
         "entrance/staircase": {
           "name": "Lépcsőházbejárat"
@@ -1992,6 +2121,12 @@
           "name": "Szülészet",
           "terms": ["baba", "születés", "labor", "terhesség"]
         },
+        "healthcare/blood_donation": {
+          "name": "Véradóközpont"
+        },
+        "healthcare/counselling": {
+          "name": "Egészségügyi tanácsadás"
+        },
         "healthcare/dentist/orthodontics": {
           "name": "Fogszabályozás"
         },
@@ -2062,6 +2197,12 @@
         "highway/crossing": {
           "name": "Gyalogosátkelő",
           "terms": ["kereszteződés"]
+        },
+        "highway/crossing/informal": {
+          "name": "Nem hivatalos gyalogosátkelő"
+        },
+        "highway/crossing/traffic_signals": {
+          "name": "Lámpás gyalogosátkelő"
         },
         "highway/crossing/uncontrolled": {
           "name": "Jelzett gyalogosátkelő",
@@ -2170,6 +2311,9 @@
           "name": "Autópálya",
           "terms": ["gyorsforgalmi út", "autópálya", "államközi út", "parkolóút", "út"]
         },
+        "highway/motorway_junction": {
+          "name": "Autópálya lehajtó"
+        },
         "highway/motorway_link": {
           "name": "Autópálya fel- vagy lehajtó",
           "terms": ["kijárat", "lehajtás", "felhajtás"]
@@ -2187,6 +2331,15 @@
         },
         "highway/path/crossing": {
           "name": "Gyalogos- és kerékpáros-átkelő"
+        },
+        "highway/path/crossing/traffic_signals": {
+          "name": "Gyalogos- és kerékpáros-átkelő gyalogos lámpajelzéssel"
+        },
+        "highway/path/crossing/uncontrolled": {
+          "name": "Jelölt gyalogos- és kerékpáros-átkelő"
+        },
+        "highway/path/crossing/unmarked": {
+          "name": "Jelöletlen gyalogos- és kerékpáros-átkelő"
         },
         "highway/path/informal": {
           "name": "Nem hivatalos ösvény"
@@ -2334,8 +2487,14 @@
           "name": "Megfordulóhurok",
           "terms": ["fordulóhely"]
         },
+        "highway/unclassified": {
+          "name": "Egyéb alsóbbrendű közút"
+        },
         "historic": {
           "name": "Történelmi hely"
+        },
+        "historic/aircraft": {
+          "name": "Történelmi légi jármű"
         },
         "historic/archaeological_site": {
           "name": "Régészeti lelőhely",
@@ -2385,6 +2544,9 @@
         },
         "historic/memorial/stolperstein-EU": {
           "name": "Botlatókő emléktábla"
+        },
+        "historic/millstone": {
+          "name": "Malomkő"
         },
         "historic/monument": {
           "name": "Monumentális, épületszerű emlékmű",
@@ -2460,6 +2622,10 @@
           "name": "Akvakultúra",
           "terms": ["halgazdaság", "haltenyésztés", "kagylótenyésztés", "ráktenyésztés", "algakultúra"]
         },
+        "landuse/aquaculture/fish": {
+          "name": "Halnevelde",
+          "aliases": ["Haltelep", "Tógazdaság"]
+        },
         "landuse/brownfield": {
           "name": "Barnamezős terület",
           "terms": ["mező", "barna", "szántó"]
@@ -2479,6 +2645,10 @@
           "name": "Építési terület",
           "terms": ["épület", "buldózer", "építkezés", "építési terület", "építési övezet", "daru", "bontás", "fejlesztés", "infrastruktúra"]
         },
+        "landuse/education": {
+          "name": "Oktatási intézmény területe",
+          "aliases": ["Kampusz", "Egyetemváros"]
+        },
         "landuse/farmland": {
           "name": "Mezőgazdasági terület",
           "terms": ["szántó", "szántóföld", "búzaföld", "kukoricaföld", "aratás", "mezőgazdaság"]
@@ -2492,6 +2662,9 @@
         },
         "landuse/forest": {
           "name": "Erdő (telepített)"
+        },
+        "landuse/garages": {
+          "name": "Garázsok területe"
         },
         "landuse/grass": {
           "name": "Fű",
@@ -2511,6 +2684,10 @@
           "name": "Ipari terület",
           "terms": ["gyárterület", "gyár", "ipari park"]
         },
+        "landuse/industrial/depot": {
+          "name": "Járműtároló",
+          "aliases": ["Depó"]
+        },
         "landuse/industrial/scrap_yard": {
           "name": "Autóbontó",
           "terms": ["roncstelep"]
@@ -2526,6 +2703,12 @@
         "landuse/meadow": {
           "name": "Rét",
           "terms": ["tisztás", "legelő", "mező"]
+        },
+        "landuse/meadow_orchard/meadow": {
+          "name": "Kaszáló gyümölcsfákkal"
+        },
+        "landuse/meadow_orchard/orchard": {
+          "name": "Gyümölcsös egy kaszálón/legelőn"
         },
         "landuse/military": {
           "name": "Katonai terület",
@@ -2561,6 +2744,10 @@
         "landuse/military/training_area": {
           "name": "Katonai kiképzési terület",
           "terms": ["gyakorlótér"]
+        },
+        "landuse/olive_grove": {
+          "name": "Olajfaültetvény",
+          "aliases": ["Olajfaliget"]
         },
         "landuse/orchard": {
           "name": "Gyümölcsös",
@@ -2733,6 +2920,9 @@
         "leisure/garden/kitchen": {
           "name": "Konyhakert"
         },
+        "leisure/garden/residential": {
+          "name": "Lakossági kert"
+        },
         "leisure/golf_course": {
           "name": "Golfpálya"
         },
@@ -2898,6 +3088,9 @@
           "name": "Szauna",
           "terms": ["gőz", "meleg", "izzadás"]
         },
+        "leisure/schoolyard": {
+          "name": "Iskolaudvar"
+        },
         "leisure/slipway": {
           "name": "Sólya",
           "terms": ["hajócsúszda"]
@@ -2936,6 +3129,9 @@
         "leisure/stadium": {
           "name": "Stadion",
           "terms": ["sportközpont"]
+        },
+        "leisure/summer_camp": {
+          "name": "Nyári tábor"
         },
         "leisure/swimming_area": {
           "name": "Úszásra kijelölt terület",
@@ -3010,6 +3206,9 @@
         "man_made/carpet_hanger": {
           "name": "Szőnyegporoló"
         },
+        "man_made/ceremonial_gate": {
+          "name": "Ceremoniális kapu"
+        },
         "man_made/charge_point": {
           "name": "Elektromos töltőoszlop"
         },
@@ -3080,6 +3279,10 @@
         "man_made/gasometer": {
           "name": "Gázmérő óra",
           "terms": ["gázmérő óra"]
+        },
+        "man_made/geoglyph": {
+          "name": "Geoglifa",
+          "aliases": ["Talajrajz", "Földvéset"]
         },
         "man_made/goods_conveyor": {
           "name": "Szállítószalag",
@@ -3194,6 +3397,9 @@
         "man_made/silo": {
           "name": "Siló",
           "terms": ["gabonatároló", "gabonasiló", "gabona", "kukorica", "búza"]
+        },
+        "man_made/silo/crop": {
+          "name": "Terménysiló"
         },
         "man_made/ski_jump": {
           "name": "Síugrótorony"
@@ -3357,6 +3563,12 @@
         },
         "natural": {
           "name": "Természeti forma"
+        },
+        "natural/arch": {
+          "name": "Természetes boltív"
+        },
+        "natural/arete": {
+          "name": "Éles hegygerinc (arête)"
         },
         "natural/bare_rock": {
           "name": "Csupasz szikla",
@@ -3934,6 +4146,9 @@
         "playground/playhouse": {
           "name": "Házikó"
         },
+        "playground/pump": {
+          "name": "Játék vízszivattyú"
+        },
         "playground/roundabout": {
           "name": "Körhinta",
           "terms": ["körforgó", "játék"]
@@ -4014,6 +4229,12 @@
         "power/generator/method/photovoltaic/location/roof": {
           "name": "Tetőn lévő napelem"
         },
+        "power/generator/method/solar_thermal_collector": {
+          "name": "Napkollektor"
+        },
+        "power/generator/method/solar_thermal_collector/location/roof": {
+          "name": "Tetőn lévő napkollektor"
+        },
         "power/generator/source/hydro": {
           "name": "Vízturbina",
           "terms": ["vizierőmű"]
@@ -4055,6 +4276,9 @@
         },
         "power/plant/source/solar": {
           "name": "Naperőmű (termikus)"
+        },
+        "power/plant/source/solar/photovoltaic": {
+          "name": "Napelempark"
         },
         "power/plant/source/waste": {
           "name": "Hulladékégető erőmű"
@@ -4338,6 +4562,9 @@
         },
         "roller_coaster/station": {
           "name": "Hullámvasút-állomás"
+        },
+        "roller_coaster/track": {
+          "name": "Hullámvasút-pálya"
         },
         "seamark": {
           "name": "Hajózásitérkép-jel"
@@ -4664,9 +4891,15 @@
           "name": "Ajándékbolt",
           "terms": ["meglepetés", "ajándéktárgy", "szuvenír"]
         },
+        "shop/gold_buyer": {
+          "name": "Aranyfelvásárló"
+        },
         "shop/greengrocer": {
           "name": "Zöldséges",
           "terms": ["zöldség", "gyümölcs"]
+        },
+        "shop/groundskeeping": {
+          "name": "Gyep- és kertápolási eszközök boltja"
         },
         "shop/hairdresser": {
           "name": "Fodrász",
@@ -4701,6 +4934,9 @@
         "shop/hobby": {
           "name": "Hobbibolt",
           "aliases": ["Kreatív hobby"]
+        },
+        "shop/honey": {
+          "name": "Mézbolt"
         },
         "shop/household_linen": {
           "name": "Lakástextil-szaküzlet"
@@ -4771,6 +5007,9 @@
         "shop/mobile_phone": {
           "name": "Mobiltelefon-szaküzlet",
           "terms": ["android", "iphone", "mobiltelefon", "okostelefon"]
+        },
+        "shop/mobile_phone_accessories": {
+          "name": "Mobiltelefon-kiegészítő szaküzlet"
         },
         "shop/model": {
           "name": "Modellező bolt",
@@ -4882,6 +5121,9 @@
         "shop/seafood": {
           "name": "Halbolt",
           "terms": ["halkereskedés", "halas"]
+        },
+        "shop/second_hand": {
+          "name": "Használtáru-bolt"
         },
         "shop/sewing": {
           "name": "Varrásfelszerelés bolt",
@@ -5132,6 +5374,9 @@
           "name": "Térkép",
           "terms": ["térkép"]
         },
+        "tourism/information/office": {
+          "name": "Tourinform iroda"
+        },
         "tourism/information/route_marker": {
           "name": "Turistaútjelzés",
           "terms": ["jelzés", "útjelzés"]
@@ -5139,6 +5384,9 @@
         "tourism/information/terminal": {
           "name": "Információs terminál",
           "terms": ["kioszk"]
+        },
+        "tourism/information/visitor_centre": {
+          "name": "Látogatóközpont"
         },
         "tourism/motel": {
           "name": "Motel",
@@ -5247,19 +5495,46 @@
         "traffic_sign/variable_message": {
           "name": "Változó üzenetű tábla"
         },
+        "type/associatedStreet": {
+          "name": "Kapcsolódó utca"
+        },
         "type/boundary": {
           "name": "Határvonal",
-          "terms": ["határ"]
+          "terms": ["határ"],
+          "relation": {
+            "role_labels": {
+              "inner": "Belső él",
+              "outer": "Külső él"
+            }
+          }
         },
         "type/boundary/administrative": {
           "name": "Közigazgatási határ",
+          "relation": {
+            "role_labels": {
+              "label": "Felirat",
+              "inner": "Belső él",
+              "outer": "Külső él"
+            }
+          },
           "terms": ["településhatár", "megyehatár", "országhatár", "államhatár"]
+        },
+        "type/boundary/protected_area": {
+          "name": "Védett terület"
         },
         "type/connectivity": {
           "name": "Sávok kapcsolódása"
         },
         "type/destination_sign": {
-          "name": "Útirányjelző tábla"
+          "name": "Útirányjelző tábla",
+          "relation": {
+            "role_labels": {
+              "intersection": "Kereszteződés",
+              "sign": "Fizikai tábla",
+              "from": "Ettől",
+              "to": "Eddig"
+            }
+          }
         },
         "type/enforcement": {
           "name": "Forgalomellenőrzés"
@@ -5270,46 +5545,136 @@
         },
         "type/multipolygon": {
           "name": "Multipoligon",
-          "terms": ["multipoligon"]
+          "terms": ["multipoligon"],
+          "relation": {
+            "role_labels": {
+              "inner": "Belső él",
+              "outer": "Külső él"
+            }
+          }
         },
         "type/public_transport/stop_area_group": {
           "name": "Tranzitmegálló-terület csoport"
         },
         "type/restriction": {
           "name": "Korlátozás",
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          },
           "terms": ["korlátozás", "tilalom", "kresz"]
+        },
+        "type/restriction/no_entry": {
+          "name": "Behajtani tilos",
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          }
+        },
+        "type/restriction/no_exit": {
+          "name": "Kihajtani tilos",
+          "aliases": ["Zsákutca"],
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          }
         },
         "type/restriction/no_left_turn": {
           "name": "Balra bekanyarodni tilos",
-          "terms": ["tilos balra kanyarodni", "balra menni tilos"]
+          "terms": ["tilos balra kanyarodni", "balra menni tilos"],
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          }
         },
         "type/restriction/no_right_turn": {
           "name": "Jobbra bekanyarodni tilos",
-          "terms": ["tilos jobbra kanyarodni", "jobbra menni tilos", "jobbra fordulni tilos"]
+          "terms": ["tilos jobbra kanyarodni", "jobbra menni tilos", "jobbra fordulni tilos"],
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          }
         },
         "type/restriction/no_straight_on": {
           "name": "Egyenesen továbbhaladni tilos",
-          "terms": ["kötelező haladási irány"]
+          "terms": ["kötelező haladási irány"],
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          }
         },
         "type/restriction/no_u_turn": {
           "name": "Megfordulni tilos",
-          "terms": ["kötelező haladási irány"]
+          "terms": ["kötelező haladási irány"],
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          }
         },
         "type/restriction/only_left_turn": {
           "name": "Kötelező haladási irány: balra",
-          "terms": ["kötelező haladási irány"]
+          "terms": ["kötelező haladási irány"],
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          }
         },
         "type/restriction/only_right_turn": {
           "name": "Kötelező haladási irány: jobbra",
-          "terms": ["kötelező haladási irány"]
+          "terms": ["kötelező haladási irány"],
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          }
         },
         "type/restriction/only_straight_on": {
           "name": "Kötelező haladási irány: egyenesen tovább",
-          "terms": ["kötelező haladási irány"]
+          "terms": ["kötelező haladási irány"],
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          }
         },
         "type/restriction/only_u_turn": {
           "name": "Kötelező haladási irány: megfordulás",
-          "terms": ["kötelező haladási irány"]
+          "terms": ["kötelező haladási irány"],
+          "relation": {
+            "role_labels": {
+              "from": "Ettől",
+              "to": "Eddig",
+              "via": "Ezen keresztül"
+            }
+          }
         },
         "type/route": {
           "name": "Útvonal",
@@ -5324,6 +5689,9 @@
         "type/route/bus": {
           "name": "Buszvonal",
           "terms": ["buszútvonal"]
+        },
+        "type/route/climbing": {
+          "name": "Mászóútvonal"
         },
         "type/route/detour": {
           "name": "Terelőút",
@@ -5385,8 +5753,18 @@
           "name": "Helyszín",
           "terms": ["hely", "site"]
         },
+        "type/site/climbing/area": {
+          "name": "Mászóterület"
+        },
         "type/waterway": {
           "name": "Vízfolyás",
+          "relation": {
+            "role_labels": {
+              "main_stream": "Főáramlat",
+              "side_stream": "Mellékáramlat",
+              "spring": "Forrás"
+            }
+          },
           "terms": ["folyó", "csatorna", "víz", "út", "hajó", "csónak", "patak", "csermely", "ér"]
         },
         "waterway": {
@@ -5499,6 +5877,9 @@
           "name": "Vasútállomás",
           "terms": ["vasúti megállóhely"]
         },
+        "railway/stop": {
+          "name": "Vonat megállási pontja"
+        },
         "office/travel_agent": {
           "name": "Utazási iroda",
           "terms": ["ibusz", "vista", "neckermann", "nyaralás", "last minute", "utazás", "travel", "karthago tours", "tours", "tui", "reisen", "otp travel", "voyage"]
@@ -5510,6 +5891,10 @@
         "natural/wood_point": {
           "name": "Erdő (természetes)",
           "terms": ["boreális", "erdő", "tajga", "fák"]
+        },
+        "man_made/geoglyph_multilinestring": {
+          "name": "Geoglifa",
+          "aliases": ["Talajrajz", "Földvéset"]
         },
         "leisure/track/athletics/running": {
           "name": "Futópálya",
@@ -5562,8 +5947,17 @@
         "highway/path/bicycle_foot": {
           "name": "Gyalog- és kerékpárút"
         },
+        "highway/path/crossing/informal": {
+          "name": "Nem hivatalos gyalogosátkelő"
+        },
+        "highway/path/crossing/marked": {
+          "name": "Jelölt gyalogos- és kerékpáros-átkelő"
+        },
         "highway/path/crossing/bicycle_foot": {
           "name": "Gyalogos- és kerékpáros-átkelő"
+        },
+        "highway/footway/crossing/informal": {
+          "name": "Nem hivatalos gyalogosátkelő"
         },
         "highway/footway/crossing/marked": {
           "name": "Jelzett gyalogosátkelő",
@@ -5592,6 +5986,9 @@
         "craft/tailor": {
           "name": "Szabó",
           "terms": ["szabóság", "mértékutáni", "ruhakészítő"]
+        },
+        "climbing/route": {
+          "name": "Mászóútvonal"
         },
         "building/entrance": {
           "name": "Bejárat / Kijárat",
@@ -5622,9 +6019,18 @@
           "name": "Buszpályaudvar",
           "terms": ["buszvégállomás", "buszállomás"]
         },
+        "amenity/college": {
+          "name": "Főiskola területe"
+        },
         "amenity/coworking_space": {
           "name": "Közösségi iroda",
           "terms": ["közösségi munkatér", "coworking"]
+        },
+        "amenity/dancing_school": {
+          "name": "Tánciskola"
+        },
+        "amenity/driving_school": {
+          "name": "Autósiskola"
         },
         "amenity/embassy": {
           "name": "Követség",
@@ -5634,13 +6040,31 @@
           "name": "Kompkikötő",
           "terms": ["kompkikötő", "hajóállomás"]
         },
+        "amenity/kindergarten": {
+          "name": "Óvoda területe"
+        },
+        "amenity/language_school": {
+          "name": "Nyelviskola"
+        },
+        "amenity/music_school": {
+          "name": "Zeneiskola"
+        },
         "amenity/nursing_home": {
           "name": "Ápolóotthon",
           "terms": ["öregek otthona", "fogyatékosok otthona"]
         },
+        "amenity/school": {
+          "name": "Iskola területe"
+        },
+        "amenity/university": {
+          "name": "Egyetem területe"
+        },
         "amenity/doctors/podiatry": {
           "name": "Lábgyógyász",
           "terms": ["láb", "gyógyítás"]
+        },
+        "amenity/charging_station/charging_station_bicycle_designated": {
+          "name": "Elektromos kerékpár töltőállomás"
         },
         "aerialway/station": {
           "name": "Kötélpályás felvonó állomása",
