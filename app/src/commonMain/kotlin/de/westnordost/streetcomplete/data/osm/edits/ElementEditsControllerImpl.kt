@@ -23,6 +23,10 @@ class ElementEditsControllerImpl(
      * the temporary id (e.g. a quest form was open during upload). Temporary ids are never reused. */
     private val replacedElementIds = HashMap<ElementKey, Long>()
 
+    private fun withUpToDateElementIds(edit: ElementEdit): ElementEdit =
+        if (edit.action.elementKeys.none { it in replacedElementIds }) edit
+        else edit.copy(action = edit.action.idsUpdatesApplied(replacedElementIds))
+
     /* ----------------------- Unsynced edits and syncing them -------------------------------- */
 
     override fun add(
@@ -132,20 +136,17 @@ class ElementEditsControllerImpl(
 
     private fun add(edit: ElementEdit) {
         val addedEdit = lock.withLock {
-            val rekeyedEdit = with(edit) {
-                if (action.elementKeys.none { it in replacedElementIds }) this
-                else copy(action = action.idsUpdatesApplied(replacedElementIds))
-            }
-            editsDB.put(rekeyedEdit)
-            editElementsDB.put(rekeyedEdit.id, rekeyedEdit.action.elementKeys)
-            val createdElementsCount = rekeyedEdit.action.newElementsCount
+            val edit = withUpToDateElementIds(edit)
+            editsDB.put(edit)
+            editElementsDB.put(edit.id, edit.action.elementKeys)
+            val createdElementsCount = edit.action.newElementsCount
             elementIdProviderDB.assign(
-                rekeyedEdit.id,
+                edit.id,
                 createdElementsCount.nodes,
                 createdElementsCount.ways,
                 createdElementsCount.relations
             )
-            rekeyedEdit
+            edit
         }
         onAddedEdit(addedEdit)
     }
@@ -154,6 +155,7 @@ class ElementEditsControllerImpl(
         var edits = listOf<ElementEdit>()
         var ids: List<Long> = listOf()
         lock.withLock {
+            val edit = withUpToDateElementIds(edit)
             edits = getEditsBasedOnElementsCreatedByEdit(edit)
 
             ids = edits.map { it.id }
