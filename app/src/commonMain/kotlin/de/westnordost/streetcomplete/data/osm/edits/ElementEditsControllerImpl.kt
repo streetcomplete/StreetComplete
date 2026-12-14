@@ -19,6 +19,14 @@ class ElementEditsControllerImpl(
 
     private val lock = ReentrantLock()
 
+    /* Temporary ids replaced by real ids on upload, for edits added afterward that still refer to
+     * the temporary id (e.g. a quest form was open during upload). Temporary ids are never reused. */
+    private val replacedElementIds = HashMap<ElementKey, Long>()
+
+    private fun withUpToDateElementIds(edit: ElementEdit): ElementEdit =
+        if (edit.action.elementKeys.none { it in replacedElementIds }) edit
+        else edit.copy(action = edit.action.idsUpdatesApplied(replacedElementIds))
+
     /* ----------------------- Unsynced edits and syncing them -------------------------------- */
 
     override fun add(
@@ -80,6 +88,7 @@ class ElementEditsControllerImpl(
         }
         var syncSuccess = false
         lock.withLock {
+            replacedElementIds.putAll(idUpdatesMap)
             val editIdsToUpdate = elementUpdates.idUpdates.flatMapTo(HashSet()) {
                 editElementsDB.getAllByElement(it.elementType, it.oldElementId)
             }
@@ -126,7 +135,8 @@ class ElementEditsControllerImpl(
     /* ------------------------------------ add/sync/delete ------------------------------------- */
 
     private fun add(edit: ElementEdit) {
-        lock.withLock {
+        val addedEdit = lock.withLock {
+            val edit = withUpToDateElementIds(edit)
             editsDB.put(edit)
             editElementsDB.put(edit.id, edit.action.elementKeys)
             val createdElementsCount = edit.action.newElementsCount
@@ -136,14 +146,16 @@ class ElementEditsControllerImpl(
                 createdElementsCount.ways,
                 createdElementsCount.relations
             )
+            edit
         }
-        onAddedEdit(edit)
+        onAddedEdit(addedEdit)
     }
 
     private fun delete(edit: ElementEdit) {
         var edits = listOf<ElementEdit>()
         var ids: List<Long> = listOf()
         lock.withLock {
+            val edit = withUpToDateElementIds(edit)
             edits = getEditsBasedOnElementsCreatedByEdit(edit)
 
             ids = edits.map { it.id }
