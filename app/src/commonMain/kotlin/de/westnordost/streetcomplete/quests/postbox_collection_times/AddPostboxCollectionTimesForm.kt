@@ -8,6 +8,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import de.westnordost.osm_opening_hours.model.OpeningHours
 import de.westnordost.osm_opening_hours.parser.toOpeningHoursOrNull
 import de.westnordost.streetcomplete.data.meta.CountryInfo
 import de.westnordost.streetcomplete.data.osm.mapdata.Element
@@ -23,6 +24,7 @@ import de.westnordost.streetcomplete.ui.common.quest.AnswerItem
 import de.westnordost.streetcomplete.ui.common.quest.QuestForm
 import de.westnordost.streetcomplete.ui.util.ReplaceBottomSheetTransitionSpec
 import de.westnordost.streetcomplete.ui.util.rememberSerializable
+import de.westnordost.streetcomplete.util.ktx.isClosed
 import org.jetbrains.compose.resources.stringResource
 
 @Composable
@@ -40,7 +42,13 @@ fun AddPostboxCollectionTimesForm(
         mutableStateOf(originalOpeningHours != null)
     }
     var timeMode by rememberSerializable(oh) {
-        mutableStateOf(if (oh?.containsTimeSpans() == true) TimeMode.Spans else TimeMode.Points)
+        // For determination whether the time mode should be spans or points, off-rules don't count
+        // - they can be added in either mode (#7446)
+        val ohWithoutOffRules = oh?.let {
+            OpeningHours(oh.rules.filter { it.ruleType?.isClosed() != true })
+        }
+        val mode = if (ohWithoutOffRules?.containsTimeSpans() == true) TimeMode.Spans else TimeMode.Points
+        mutableStateOf(mode)
     }
 
     var confirmNoSign by remember { mutableStateOf(false) }
