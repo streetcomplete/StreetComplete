@@ -35,6 +35,7 @@
 ### Fixes
 
 - Android: Treat gracefully if the system doesn't allow access to rotation sensor (#7392)
+- Fix an answer was dropped silently on a race condition (#7431), by @Amaanprobably
 
 ## v64.1
 
