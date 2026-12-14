@@ -24,7 +24,6 @@ import de.westnordost.streetcomplete.ui.common.quest.AnswerItem
 import de.westnordost.streetcomplete.ui.common.quest.QuestForm
 import de.westnordost.streetcomplete.ui.util.ReplaceBottomSheetTransitionSpec
 import de.westnordost.streetcomplete.ui.util.rememberSerializable
-import de.westnordost.streetcomplete.util.ktx.isClosed
 import org.jetbrains.compose.resources.stringResource
 
 @Composable
@@ -45,7 +44,7 @@ fun AddPostboxCollectionTimesForm(
         // For determination whether the time mode should be spans or points, off-rules don't count
         // - they can be added in either mode (#7446)
         val ohWithoutOffRules = oh?.let {
-            OpeningHours(oh.rules.filter { it.ruleType?.isClosed() != true })
+            OpeningHours(oh.rules.filter { it.ruleType?.isClosed != true })
         }
         val mode = if (ohWithoutOffRules?.containsTimeSpans() == true) TimeMode.Spans else TimeMode.Points
         mutableStateOf(mode)

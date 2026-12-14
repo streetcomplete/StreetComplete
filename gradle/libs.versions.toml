@@ -26,7 +26,7 @@ xmlutil = "1.0.2.1"
 kaml = "0.104.0"
 countryboundaries = "3.0.0"
 osmfeatures = "9.0.0"
-osmOpeningHours = "0.4.0"
+osmOpeningHours = "0.5.0"
 
 # UI
 maplibre = "0.21.0"

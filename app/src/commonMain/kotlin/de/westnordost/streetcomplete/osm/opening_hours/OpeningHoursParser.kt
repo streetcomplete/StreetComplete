@@ -58,6 +58,3 @@ fun OpeningHours.toHierarchicOpeningHours(
 
     return HierarchicOpeningHours(result)
 }
-
-private val RuleType.isClosed: Boolean get() =
-    this == RuleType.Closed || this == RuleType.Off
