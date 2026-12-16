@@ -19,7 +19,13 @@ import kotlinx.serialization.serializer
 import kotlin.reflect.KClass
 
 @Mockable
-class Preferences(private val prefs: ObservableSettings) {
+class Preferences(prefs: ObservableSettings) {
+    // RetainedObservableSettings keeps strong references to all active listeners so caller
+    // classes don't need to hold them manually. Previously, callers stored listeners in private
+    // unread fields to prevent garbage collection, but R8's aggressive code shrinking on Android
+    // strips away fields that are never read, causing listeners to be garbage-collected in release
+    // builds!!! (see #7448).
+    private val prefs: ObservableSettings = RetainedObservableSettings(prefs)
     // we use this here to be able to serialize data structures like BuildingTypeAndStatus
     // which is not possible to serialize with the default method how serialization is handled
     // with polymorphism

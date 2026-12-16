@@ -1,5 +1,9 @@
 # Changelog
 
+## v65.1
+
+- fix overlay selection, preset selection, marking messages as read, updating app locale (et al) didn't work (#7448)
+
 ## v65.0
 
 ### New Quests

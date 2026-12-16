@@ -1,6 +1,5 @@
 package de.westnordost.streetcomplete.data.presets
 
-import com.russhwolf.settings.SettingsListener
 import de.westnordost.streetcomplete.data.preferences.Preferences
 import de.westnordost.streetcomplete.util.Listeners
 
@@ -12,10 +11,8 @@ class EditTypePresetsController(
 
     private val listeners = Listeners<EditTypePresetsSource.Listener>()
 
-    // must have local reference because the listeners are only a weak reference
-    @Suppress("unused")
-    private val settingsListener: SettingsListener = prefs.onSelectedEditTypePresetChanged {
-        onSelectionChanged()
+    init {
+        prefs.onSelectedEditTypePresetChanged { onSelectionChanged() }
     }
 
     override var selectedId: Long

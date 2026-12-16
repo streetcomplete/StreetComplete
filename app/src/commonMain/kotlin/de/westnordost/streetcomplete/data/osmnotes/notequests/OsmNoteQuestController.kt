@@ -1,6 +1,5 @@
 package de.westnordost.streetcomplete.data.osmnotes.notequests
 
-import com.russhwolf.settings.SettingsListener
 import de.westnordost.streetcomplete.ApplicationConstants
 import de.westnordost.streetcomplete.data.osm.mapdata.BoundingBox
 import de.westnordost.streetcomplete.data.osmnotes.Note
@@ -25,8 +24,6 @@ class OsmNoteQuestController(
 
     private val showOnlyNotesPhrasedAsQuestions: Boolean get() =
         !prefs.showAllNotes
-
-    private val settingsListener: SettingsListener
 
     private val noteUpdatesListener = object : NotesWithEditsSource.Listener {
         override fun onUpdated(added: Collection<Note>, updated: Collection<Note>, deleted: Collection<Long>) {
@@ -64,7 +61,7 @@ class OsmNoteQuestController(
         noteSource.addListener(noteUpdatesListener)
         userLoginSource.addListener(userLoginStatusListener)
         // a lot of notes become visible/invisible if this option is changed
-        settingsListener = prefs.onAllShowNotesChanged { onInvalidated() }
+        prefs.onAllShowNotesChanged { onInvalidated() }
     }
 
     override fun get(questId: Long): OsmNoteQuest? =

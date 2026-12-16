@@ -1,6 +1,5 @@
 package de.westnordost.streetcomplete.data.messages
 
-import com.russhwolf.settings.SettingsListener
 import de.westnordost.streetcomplete.ApplicationConstants.QUEST_COUNT_AT_WHICH_TO_SHOW_QUEST_SELECTION_HINT
 import de.westnordost.streetcomplete.BuildConfig
 import de.westnordost.streetcomplete.data.changelog.readChangelog
@@ -36,8 +35,6 @@ class MessagesSource(
         fun onNumberOfMessagesUpdated(messageCount: Int)
     }
     private val listeners = Listeners<UpdateListener>()
-
-    private val settingsListeners = mutableListOf<SettingsListener>()
 
     /** Achievement levels unlocked since application start. I.e. when restarting the app, the
      *  messages about new achievements unlocked are lost, this is deliberate */
@@ -76,11 +73,10 @@ class MessagesSource(
             }
         })
 
-        // must hold a reference because the listener is a weak reference
-        settingsListeners += prefs.onDisabledMessageTypesChanged { onNumberOfMessagesUpdated() }
-        settingsListeners += prefs.onQuestSelectionHintStateChanged { onNumberOfMessagesUpdated() }
-        settingsListeners += prefs.onWeeklyOsmLastPublishDateChanged { onNumberOfMessagesUpdated() }
-        settingsListeners += prefs.onWeeklyOsmLastNotifiedPublishDateChanged { onNumberOfMessagesUpdated() }
+        prefs.onDisabledMessageTypesChanged { onNumberOfMessagesUpdated() }
+        prefs.onQuestSelectionHintStateChanged { onNumberOfMessagesUpdated() }
+        prefs.onWeeklyOsmLastPublishDateChanged { onNumberOfMessagesUpdated() }
+        prefs.onWeeklyOsmLastNotifiedPublishDateChanged { onNumberOfMessagesUpdated() }
     }
 
     fun addListener(listener: UpdateListener) {
