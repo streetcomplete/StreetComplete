@@ -44,7 +44,8 @@ nucleus.application {
     // https://maplibre.org/maplibre-compose/platform-setup/#java-and-native-access
     if (hostOs == "macos") {
         // Without this flag, AWT (touched during startup) starts NSApplicationAWT on thread 0
-        // before Tao runs, preventing the Nucleus window from appearing.
+        // before Tao runs, preventing the Nucleus window from appearing, see
+        // https://github.com/NucleusFramework/Nucleus/issues/1085
         jvmArgs += "-XstartOnFirstThread"
         // the .app bundle (see below) is signed, which changes LWJGL's native libraries, see
         // https://maplibre.org/maplibre-compose/platform-setup/#signed-packages
