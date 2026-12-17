@@ -232,6 +232,31 @@ internal fun MainMapContent(
     )
 }
 
+// Unicode ranges covered by the bundled Roboto font faces (Latin, Greek, Cyrillic, punctuation,
+// currency). Everything outside these ranges falls back to system fonts (Android 10+, iOS, desktop).
+private val ROBOTO_UNICODE_RANGES = listOf(
+    "U+0020-03E1", // Basic Latin, Latin-1, Latin Ext A/B, IPA, Combining Diacritics, Greek
+    "U+03F0-052F", // Greek tail, Cyrillic, Cyrillic Supplement
+    "U+1AB0-1ABE", // Combining Diacritical Marks Extended
+    "U+1D00-1DF5", // Phonetic Extensions, Combining Diacritical Marks Supplement
+    "U+1DFC-2027", // Latin Extended Additional, Greek Extended, General Punctuation
+    "U+202F-205F", // General Punctuation tail
+    "U+2070-20BE", // Superscripts, Subscripts, Currency Symbols
+    "U+2116-2116", // Numero Sign (№)
+    "U+2122-2122", // Trade Mark Sign (™)
+    "U+2C60-2C7F", // Latin Extended-C
+    "U+2DE0-2E42", // Cyrillic Extended-A, Supplemental Punctuation
+    "U+A640-A69D", // Cyrillic Extended-B
+    "U+A69F-A69F", // Cyrillic Extended-B tail
+    "U+A700-A7AD", // Modifier Tone Letters, Latin Extended-D
+    "U+A7B0-A7B1", // Latin Extended-D tail
+    "U+A7F7-A7FF", // Latin Extended-D tail
+    "U+AB30-AB5F", // Latin Extended-E
+    "U+AB64-AB65", // Latin Extended-E tail
+    "U+FB00-FB06", // Latin ligatures
+    "U+FE20-FE2D", // Combining Half Marks
+).joinToString(",") { "\"$it\"" }
+
 // need to refer to the local (font) resources platform-independently
 internal val BASE_STYLE = """
     {
@@ -239,12 +264,10 @@ internal val BASE_STYLE = """
       "name": "Empty",
       "metadata": {},
       "sources": {},
-      "glyphs": "${
-        Res.getUri("files/glyphs/Roboto Regular/0-255.pbf")
-            .replace("Roboto%20Regular", "{fontstack}")
-            .replace("Roboto Regular", "{fontstack}")
-            .replace("0-255", "{range}")
-      }",
+      "font-faces": {
+        "Roboto Regular": [{ "url": "${Res.getUri("files/fonts/Roboto-Regular.woff2")}", "unicode-range": [$ROBOTO_UNICODE_RANGES] }],
+        "Roboto Bold": [{ "url": "${Res.getUri("files/fonts/Roboto-Bold.woff2")}", "unicode-range": [$ROBOTO_UNICODE_RANGES] }]
+      },
       "layers": []
     }
     """.trimIndent()
