@@ -170,7 +170,6 @@ link_wiki.png                  fair use          used while linking and promotin
 link_graphhopper.png           fair use          used while linking and promoting this project https://wiki.openstreetmap.org/wiki/GraphHopper
 link_co_maps.png               fair use          used while linking and promoting this project
 
-location_nyan.png              fair use          see https://en.wikipedia.org/wiki/Nyan_Cat for context
 
 memorial_type_statue.jpg       CC-BY-SA 4.0      Rabax63 https://commons.wikimedia.org/wiki/File:Garibaldi_Monument.jpg
 memorial_type_bust.jpg         CC0               Jebulon https://commons.wikimedia.org/wiki/File:Aristotelis_Valaoritis_bust_National_Garden_Athens,_Greece.jpg

@@ -42,6 +42,7 @@ import org.koin.dsl.onClose
 import org.maplibre.compose.ExperimentalMaplibreComposeApi
 import org.maplibre.compose.location.AndroidLocationProvider
 import org.maplibre.compose.location.LocationProvider
+import org.maplibre.compose.location.LocationPuckPlugin
 import org.maplibre.compose.map.MapRuntime
 import org.maplibre.compose.map.createMapRuntime
 import org.maplibre.compose.offline.offlineStorage
@@ -114,7 +115,10 @@ val androidModule = module {
         // the MapLibre Android SDK default instead of the MapLibre Compose one, to keep offline data
         // from before v64
         @OptIn(ExperimentalMaplibreComposeApi::class)
-        createMapRuntime { cacheFile = Path(androidContext().filesDir.path, "mbgl-offline.db") }
+        createMapRuntime {
+            cacheFile = Path(androidContext().filesDir.path, "mbgl-offline.db")
+            plugins += LocationPuckPlugin
+        }
     } onClose { it?.close() }
 
     // background jobs

@@ -41,6 +41,7 @@ import org.koin.dsl.onClose
 import org.maplibre.compose.ExperimentalMaplibreComposeApi
 import org.maplibre.compose.location.LocationProvider
 import org.maplibre.compose.location.createDefaultLocationProvider
+import org.maplibre.compose.location.LocationPuckPlugin
 import org.maplibre.compose.map.MapRuntime
 import org.maplibre.compose.map.createMapRuntime
 import org.maplibre.compose.offline.offlineStorage
@@ -124,7 +125,10 @@ val desktopModule = module {
 
     single<MapRuntime> {
         @OptIn(ExperimentalMaplibreComposeApi::class)
-        createMapRuntime { cacheFile = Path(FileKit.filesDir.path, "maplibre-cache.db") }
+        createMapRuntime {
+            cacheFile = Path(FileKit.filesDir.path, "maplibre-cache.db")
+            plugins += LocationPuckPlugin
+        }
     } onClose { it?.close() }
 
     factory<MapTilesDownloader> {
