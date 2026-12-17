@@ -37,6 +37,10 @@ sealed interface OverlayStyle {
         /** whether and how much to extrude this area */
         val height: Float? = null,
         val minHeight: Float? = null,
+        /** optional 3D roof geometry (OSM `roof:shape`, height in meters, direction in degrees) */
+        val roofShape: String? = null,
+        val roofHeight: Float? = null,
+        val roofDirection: Float? = null,
         /** polygon outline color */
         val outline: Color? = null,
         override val disabled: Boolean = false,

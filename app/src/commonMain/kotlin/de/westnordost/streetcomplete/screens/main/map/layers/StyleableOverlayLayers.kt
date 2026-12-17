@@ -18,6 +18,7 @@ import org.jetbrains.compose.resources.painterResource
 import org.maplibre.compose.MaplibreComposable
 import org.maplibre.compose.expression.dsl.all
 import org.maplibre.compose.expression.dsl.asNumber
+import org.maplibre.compose.expression.dsl.asString
 import org.maplibre.compose.expression.dsl.branch
 import org.maplibre.compose.expression.dsl.case
 import org.maplibre.compose.expression.dsl.const
@@ -27,6 +28,7 @@ import org.maplibre.compose.expression.dsl.convertToNumber
 import org.maplibre.compose.expression.dsl.convertToString
 import org.maplibre.compose.expression.dsl.feature
 import org.maplibre.compose.expression.dsl.image
+import org.maplibre.compose.expression.dsl.match
 import org.maplibre.compose.expression.dsl.meters
 import org.maplibre.compose.expression.dsl.not
 import org.maplibre.compose.expression.dsl.offset
@@ -34,6 +36,7 @@ import org.maplibre.compose.expression.dsl.plus
 import org.maplibre.compose.expression.dsl.step
 import org.maplibre.compose.expression.dsl.textOffset
 import org.maplibre.compose.expression.dsl.zoom
+import org.maplibre.compose.expression.value.FillExtrusionRoofShape
 import org.maplibre.compose.expression.value.LineCap
 import org.maplibre.compose.expression.value.LineJoin
 import org.maplibre.compose.expression.value.SymbolAnchor
@@ -171,6 +174,25 @@ fun StyleableOverlayLayers(
         this.color = color
         height = feature["height"].convertToNumber()
         base = feature["min-height"].convertToNumber()
+        roofShape = match(
+            input = feature["roof-shape"].asString(),
+            branches = listOf(
+                branch("skillion", const(FillExtrusionRoofShape.Skillion)),
+                branch("gabled", const(FillExtrusionRoofShape.Gabled)),
+                branch("hipped", const(FillExtrusionRoofShape.Hipped)),
+                branch("half-hipped", const(FillExtrusionRoofShape.HalfHipped)),
+                branch("pyramidal", const(FillExtrusionRoofShape.Pyramidal)),
+                branch("cone", const(FillExtrusionRoofShape.Pyramidal)),
+                branch("mansard", const(FillExtrusionRoofShape.Mansard)),
+                branch("gambrel", const(FillExtrusionRoofShape.Gambrel)),
+                branch("saltbox", const(FillExtrusionRoofShape.Saltbox)),
+                branch("round", const(FillExtrusionRoofShape.Round)),
+                branch("dome", const(FillExtrusionRoofShape.Dome)),
+            ),
+            fallback = const(FillExtrusionRoofShape.Flat),
+        )
+        roofHeight = feature["roof-height"].asNumber()
+        roofDirection = feature["roof-direction"].asNumber()
         ambientOcclusionWallIntensity = const(0.35f)
         ambientOcclusionWallRadius = const(3.5f)
         ambientOcclusionGroundIntensity = const(0.35f)
