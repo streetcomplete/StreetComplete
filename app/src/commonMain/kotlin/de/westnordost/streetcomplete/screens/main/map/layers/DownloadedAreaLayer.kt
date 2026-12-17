@@ -15,6 +15,9 @@ import org.jetbrains.compose.resources.painterResource
 import org.maplibre.compose.MaplibreComposable
 import org.maplibre.compose.expression.dsl.const
 import org.maplibre.compose.expression.dsl.image
+import org.maplibre.compose.expression.dsl.interpolate
+import org.maplibre.compose.expression.dsl.linear
+import org.maplibre.compose.expression.dsl.zoom
 import org.maplibre.compose.layer.FillLayer
 import org.maplibre.compose.source.GeoJsonData
 import org.maplibre.compose.source.rememberGeoJsonSource
@@ -31,7 +34,14 @@ fun DownloadedAreaLayer(tiles: Collection<TilePos>) {
 
     val hatching = painterResource(Res.drawable.downloaded_area_hatching)
     FillLayer(id = "downloaded-area", source = source) {
-        opacity = const(0.6f)
+        // Fade out before globe zoom, where Mercator fill patterns spiral into the poles
+        minZoom = 4f
+        opacity = interpolate(
+            linear(),
+            zoom(),
+            4 to const(0f),
+            6 to const(0.6f),
+        )
         pattern = image(hatching)
     }
 }

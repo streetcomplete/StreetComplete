@@ -11,6 +11,7 @@ import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.WindowInsets
@@ -33,6 +34,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.positionInWindow
 import androidx.compose.ui.platform.LocalDensity
@@ -96,6 +98,7 @@ import org.maplibre.compose.location.HeadingEvent
 import org.maplibre.compose.location.HeadingRequest
 import org.maplibre.compose.location.LocationEvent
 import org.maplibre.compose.location.LocationMeasurement
+import org.maplibre.compose.expression.value.ProjectionType
 import org.maplibre.compose.location.LocationPermission
 import org.maplibre.compose.location.LocationUnavailableReason
 import org.maplibre.compose.location.rememberDefaultHeadingProvider
@@ -105,6 +108,8 @@ import org.maplibre.compose.map.MapRuntime
 import org.maplibre.compose.map.rememberMapState
 import org.maplibre.compose.overlay.GeographicLayout
 import org.maplibre.compose.style.BaseStyle
+import org.maplibre.compose.style.Projection
+import org.maplibre.compose.style.StyleOptions
 import org.maplibre.spatialk.units.Bearing
 import org.maplibre.spatialk.units.extensions.inDegrees
 import kotlin.time.Duration.Companion.milliseconds
@@ -223,6 +228,9 @@ fun MainScreen(
     val mapState = rememberMapState(
         runtime = runtime,
         baseStyle = BaseStyle.Json(BASE_STYLE),
+        styleOptions = StyleOptions {
+            projection = Projection(ProjectionType.Globe)
+        },
         initialCameraPosition = initialCamera
     ) {
         MainMapContent(
@@ -488,7 +496,7 @@ fun MainScreen(
 
     //region content
 
-    Box(modifier) {
+    Box(modifier.background(Color.Black)) {
         MainMap(
             state = mapState,
             modifier = Modifier
