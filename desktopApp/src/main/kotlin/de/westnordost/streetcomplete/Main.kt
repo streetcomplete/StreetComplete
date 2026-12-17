@@ -14,10 +14,12 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import org.jetbrains.compose.resources.painterResource
 import org.koin.core.context.startKoin
 import org.koin.core.context.stopKoin
-import org.maplibre.compose.desktop.ProvideMapPresentationHost
+import org.maplibre.compose.ExperimentalMaplibreComposeApi
+import org.maplibre.compose.map.ProvideDesktopMapPresentationHost
+import org.maplibre.compose.map.rememberNucleusMapPresentationHost
 import streetcomplete.desktopapp.generated.resources.*
 
-@OptIn(ExperimentalComposeUiApi::class)
+@OptIn(ExperimentalComposeUiApi::class, ExperimentalMaplibreComposeApi::class)
 fun main(args: Array<String>) {
     FileKit.init(appId = DESKTOP_APP_ID)
     val koin = startKoin { modules(desktopModule, commonModule) }.koin
@@ -43,9 +45,7 @@ fun main(args: Array<String>) {
             icon = painterResource(Res.drawable.app_icon),
             minSize = DpSize(320.dp, 320.dp),
         ) {
-            // the map needs the window's GPU context, which Tao has after the first frame
-            val mapHost = rememberTaoComposeMapPresentationHost() ?: return@Window
-            ProvideMapPresentationHost(mapHost) {
+            ProvideDesktopMapPresentationHost(rememberNucleusMapPresentationHost()) {
                 App(
                     uri = uri,
                     onConsumedUri = { pendingUri.compareAndSet(uri, null) },

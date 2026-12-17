@@ -34,12 +34,12 @@ import kotlinx.io.files.SystemFileSystem
 import org.koin.core.qualifier.named
 import org.koin.dsl.module
 import org.koin.dsl.onClose
+import org.maplibre.compose.ExperimentalMaplibreComposeApi
 import org.maplibre.compose.location.AppleLocationProvider
 import org.maplibre.compose.location.LocationProvider
 import org.maplibre.compose.map.MapRuntime
 import org.maplibre.compose.map.createMapRuntime
 import org.maplibre.compose.offline.offlineStorage
-import org.maplibre.compose.util.ExperimentalMaplibreComposeApi
 import platform.Foundation.NSApplicationSupportDirectory
 import platform.Foundation.NSBundle
 import platform.Foundation.NSCachesDirectory

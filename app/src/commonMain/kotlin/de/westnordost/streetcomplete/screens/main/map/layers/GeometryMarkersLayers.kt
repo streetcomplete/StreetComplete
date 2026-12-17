@@ -22,22 +22,22 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.JsonObject
 import org.jetbrains.compose.resources.painterResource
-import org.maplibre.compose.expressions.dsl.const
-import org.maplibre.compose.expressions.dsl.convertToString
-import org.maplibre.compose.expressions.dsl.feature
-import org.maplibre.compose.expressions.dsl.image
-import org.maplibre.compose.expressions.dsl.not
-import org.maplibre.compose.expressions.dsl.plus
-import org.maplibre.compose.expressions.dsl.textOffset
-import org.maplibre.compose.expressions.value.LineCap
-import org.maplibre.compose.expressions.value.LineJoin
-import org.maplibre.compose.expressions.value.SymbolAnchor
-import org.maplibre.compose.layers.FillLayer
-import org.maplibre.compose.layers.LineLayer
-import org.maplibre.compose.layers.SymbolLayer
-import org.maplibre.compose.sources.GeoJsonData
-import org.maplibre.compose.sources.rememberGeoJsonSource
-import org.maplibre.compose.util.MaplibreComposable
+import org.maplibre.compose.MaplibreComposable
+import org.maplibre.compose.expression.dsl.const
+import org.maplibre.compose.expression.dsl.convertToString
+import org.maplibre.compose.expression.dsl.feature
+import org.maplibre.compose.expression.dsl.image
+import org.maplibre.compose.expression.dsl.not
+import org.maplibre.compose.expression.dsl.plus
+import org.maplibre.compose.expression.dsl.textOffset
+import org.maplibre.compose.expression.value.LineCap
+import org.maplibre.compose.expression.value.LineJoin
+import org.maplibre.compose.expression.value.SymbolAnchor
+import org.maplibre.compose.layer.FillLayer
+import org.maplibre.compose.layer.LineLayer
+import org.maplibre.compose.layer.SymbolLayer
+import org.maplibre.compose.source.GeoJsonData
+import org.maplibre.compose.source.rememberGeoJsonSource
 import org.maplibre.spatialk.geojson.Feature
 import org.maplibre.spatialk.geojson.FeatureCollection
 import org.maplibre.spatialk.geojson.Geometry
@@ -61,36 +61,30 @@ fun GeometryMarkersLayers(markers: Collection<Marker>, haloColor: Color, mapImag
     )
     val iconNamePrefix = iconNamePrefix(Color.GeometryMarker, haloColor)
 
-    FillLayer(
-        id = "geo-fill",
-        source = source,
-        filter = feature.isArea(),
-        opacity = const(0.3f),
-        color = const(Color.GeometryMarker),
-    )
-    LineLayer(
-        id = "geo-lines",
-        source = source,
-        filter = !feature.isPoint(),
-        opacity = const(0.5f),
-        color = const(Color.GeometryMarker),
-        width = const(10.dp),
-        cap = const(LineCap.Round),
+    FillLayer(id = "geo-fill", source = source) {
+        filter = feature.isArea()
+        opacity = const(0.3f)
+        color = const(Color.GeometryMarker)
+    }
+    LineLayer(id = "geo-lines", source = source) {
+        filter = !feature.isPoint()
+        opacity = const(0.5f)
+        color = const(Color.GeometryMarker)
+        width = const(10.dp)
+        cap = const(LineCap.Round)
         join = const(LineJoin.Round)
-    )
-    SymbolLayer(
-        id = "geo-symbols",
-        source = source,
-        filter = feature.isPoint(),
-        iconImage = image(const(iconNamePrefix) + feature["icon"].convertToString()),
-        iconSize = byZoom(17 to 0.66f, 19 to 1f),
-        iconAllowOverlap = const(true),
-        textField = feature["label"].convertToString(),
-        textColor = const(Color.GeometryMarker),
-        textSize = const(16.sp),
-        textFont = const(listOf("Roboto Bold")),
-        textAnchor = const(SymbolAnchor.Top),
-        textOffset = textOffset(0.dp, 19.dp),
-        textOptional = const(true),
-    )
+    }
+    SymbolLayer(id = "geo-symbols", source = source) {
+        filter = feature.isPoint()
+        iconImage = image(const(iconNamePrefix) + feature["icon"].convertToString())
+        iconSize = byZoom(17 to 0.66f, 19 to 1f)
+        iconAllowOverlap = const(true)
+        textField = feature["label"].convertToString()
+        textColor = const(Color.GeometryMarker)
+        textSize = const(16.sp)
+        textFont = const(listOf("Roboto Bold"))
+        textAnchor = const(SymbolAnchor.Top)
+        textOffset = textOffset(0.dp, 19.dp)
+        textOptional = const(true)
+    }
 }

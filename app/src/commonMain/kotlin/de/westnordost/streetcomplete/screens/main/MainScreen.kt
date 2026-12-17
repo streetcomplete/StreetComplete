@@ -70,7 +70,6 @@ import de.westnordost.streetcomplete.screens.main.map.getTrackBearing
 import de.westnordost.streetcomplete.screens.main.map.offsetInWindow
 import de.westnordost.streetcomplete.screens.main.map.positionAtCenter
 import de.westnordost.streetcomplete.screens.main.map.rememberMainMapCameraState
-import de.westnordost.streetcomplete.screens.main.map.toDpPadding
 import de.westnordost.streetcomplete.screens.main.map.toStreetCompleteBoundingBox
 import de.westnordost.streetcomplete.screens.main.messages.MessageDialog
 import de.westnordost.streetcomplete.screens.main.urlconfig.ApplyUrlConfigDialog
@@ -89,6 +88,8 @@ import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
+import org.maplibre.compose.camera.DpPadding
+import org.maplibre.compose.camera.toDpPadding
 import org.maplibre.compose.interaction.ClickEvent
 import org.maplibre.compose.interaction.ClickResult
 import org.maplibre.compose.location.HeadingEvent
@@ -104,7 +105,6 @@ import org.maplibre.compose.map.MapRuntime
 import org.maplibre.compose.map.rememberMapState
 import org.maplibre.compose.overlay.GeographicLayout
 import org.maplibre.compose.style.BaseStyle
-import org.maplibre.compose.util.DpPadding
 import org.maplibre.spatialk.units.Bearing
 import org.maplibre.spatialk.units.extensions.inDegrees
 import kotlin.time.Duration.Companion.milliseconds
@@ -266,7 +266,7 @@ fun MainScreen(
         mapState.viewport?.positionAtCenter(sheetPadding)?.toLatLon()
 
     fun getMetersPerDp(): Double =
-        mapState.viewport?.metersPerDpAtCenter ?: 0.0
+        mapState.viewport?.metersPerDpAtCenter() ?: 0.0
 
     fun ClickEvent.toMapClick(): MapClick? =
         position?.let { MapClick(it.toLatLon(), screenOffset, clickAreaSizeInMeters = getMetersPerDp() * 20) }
@@ -310,7 +310,7 @@ fun MainScreen(
     }
 
     fun download() {
-        val displayedArea = mapState.viewport?.visibleBounds?.toStreetCompleteBoundingBox()
+        val displayedArea = mapState.viewport?.visibleBounds()?.toStreetCompleteBoundingBox()
         if (displayedArea == null) {
             showToast = Toast.CannotFindBounds
         } else if (!viewModel.download(displayedArea, mapState.cameraPosition.center.toLatLon())) {
@@ -400,7 +400,7 @@ fun MainScreen(
 
     // Apply the MapLibre viewport to StreetComplete's quest and overlay data sources.
     LaunchedEffect(mapState, mapViewModel) {
-        snapshotFlow { mapState.cameraPosition.zoom to mapState.viewport?.visibleBounds }
+        snapshotFlow { mapState.cameraPosition.zoom to mapState.viewport?.visibleBounds() }
             .collect { (zoom, bounds) -> mapViewModel.onViewportChanged(zoom, bounds?.toStreetCompleteBoundingBox()) }
     }
 

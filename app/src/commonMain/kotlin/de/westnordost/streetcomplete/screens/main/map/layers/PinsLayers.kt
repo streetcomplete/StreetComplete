@@ -19,35 +19,34 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.JsonObject
 import org.jetbrains.compose.resources.painterResource
-import org.maplibre.compose.expressions.dsl.all
-import org.maplibre.compose.expressions.dsl.any
-import org.maplibre.compose.expressions.dsl.const
-import org.maplibre.compose.expressions.dsl.convertToNumber
-import org.maplibre.compose.expressions.dsl.convertToString
-import org.maplibre.compose.expressions.dsl.div
-import org.maplibre.compose.expressions.dsl.feature
-import org.maplibre.compose.expressions.dsl.gt
-import org.maplibre.compose.expressions.dsl.image
-import org.maplibre.compose.expressions.dsl.log2
-import org.maplibre.compose.expressions.dsl.lte
-import org.maplibre.compose.expressions.dsl.offset
-import org.maplibre.compose.expressions.dsl.plus
-import org.maplibre.compose.expressions.dsl.sp
-import org.maplibre.compose.expressions.dsl.textOffset
-import org.maplibre.compose.expressions.dsl.zoom
-import org.maplibre.compose.expressions.value.TranslateAnchor
-import org.maplibre.compose.interaction.ClickEvent
+import org.maplibre.compose.MaplibreComposable
+import org.maplibre.compose.camera.DpPadding
+import org.maplibre.compose.expression.dsl.all
+import org.maplibre.compose.expression.dsl.any
+import org.maplibre.compose.expression.dsl.const
+import org.maplibre.compose.expression.dsl.convertToNumber
+import org.maplibre.compose.expression.dsl.convertToString
+import org.maplibre.compose.expression.dsl.div
+import org.maplibre.compose.expression.dsl.feature
+import org.maplibre.compose.expression.dsl.gt
+import org.maplibre.compose.expression.dsl.image
+import org.maplibre.compose.expression.dsl.log2
+import org.maplibre.compose.expression.dsl.lte
+import org.maplibre.compose.expression.dsl.offset
+import org.maplibre.compose.expression.dsl.plus
+import org.maplibre.compose.expression.dsl.sp
+import org.maplibre.compose.expression.dsl.textOffset
+import org.maplibre.compose.expression.dsl.zoom
+import org.maplibre.compose.expression.value.TranslateAnchor
 import org.maplibre.compose.interaction.ClickResult
-import org.maplibre.compose.layers.CircleLayer
-import org.maplibre.compose.layers.SymbolLayer
+import org.maplibre.compose.interaction.FeatureClickEvent
+import org.maplibre.compose.layer.CircleLayer
+import org.maplibre.compose.layer.SymbolLayer
 import org.maplibre.compose.map.LocalMapState
-import org.maplibre.compose.sources.GeoJsonData
-import org.maplibre.compose.sources.rememberGeoJsonSource
-import org.maplibre.compose.util.DpPadding
-import org.maplibre.compose.util.MaplibreComposable
+import org.maplibre.compose.source.GeoJsonData
+import org.maplibre.compose.source.rememberGeoJsonSource
 import org.maplibre.spatialk.geojson.Feature
 import org.maplibre.spatialk.geojson.FeatureCollection
-import org.maplibre.spatialk.geojson.Geometry
 import org.maplibre.spatialk.geojson.Point
 
 /** Display pins on the map, e.g. quest pins or pins for recent edits. Clicking a cluster of pins
@@ -79,8 +78,8 @@ fun PinsLayers(
     val currentOnZoomToCluster by rememberUpdatedState(onZoomToCluster)
     val currentOnClickPin by rememberUpdatedState(onClickPin)
 
-    fun ClickEvent.onClickClusterFeature(features: List<Feature<Geometry, JsonObject?>>): ClickResult {
-        val feature = features.firstOrNull() ?: return ClickResult.Pass
+    fun onClickCluster(event: FeatureClickEvent): ClickResult {
+        val feature = event.hits.first().feature
         val handle = mapState.style.sources[source] ?: return ClickResult.Pass
         coroutineScope.launch {
             val zoom = handle.getClusterExpansionZoom(feature) ?: return@launch
@@ -89,67 +88,62 @@ fun PinsLayers(
         return ClickResult.Consume
     }
 
-    fun ClickEvent.onClick(features: List<Feature<Geometry, JsonObject?>>): ClickResult {
-        val properties = features.firstOrNull()?.properties ?: return ClickResult.Pass
+    fun onClickPin(event: FeatureClickEvent): ClickResult {
+        val properties = event.hits.first().feature.properties ?: return ClickResult.Pass
         return currentOnClickPin(properties)
     }
 
-    SymbolLayer(
-        id = "pin-cluster-layer",
-        source = source,
-        minZoom = CLUSTER_MIN_ZOOM.toFloat(),
+    val clusterCircle = painterResource(Res.drawable.pin_circle)
+    SymbolLayer(id = "pin-cluster-layer", source = source) {
+        minZoom = CLUSTER_MIN_ZOOM.toFloat()
         filter = all(
             zoom().lte(const(CLUSTER_MAX_ZOOM)),
             feature["point_count"].convertToNumber().gt(const(1)),
-        ),
-        iconImage = image(painterResource(Res.drawable.pin_circle)),
-        iconSize = const(0.5f) + (log2(feature["point_count"].convertToNumber()) / const(10f)),
-        iconAllowOverlap = const(true),
-        iconIgnorePlacement = const(true),
-        textField = feature["point_count"].convertToString(),
-        textSize = (const(15f) + log2(feature["point_count"].convertToNumber()) / const(1.5f)).sp,
-        textFont = const(listOf("Roboto Regular")),
-        textOffset = textOffset(0.em, 0.1.em),
-        textAllowOverlap = const(true),
-        textIgnorePlacement = const(true),
-        onClick = ClickEvent::onClickClusterFeature,
-    )
-    CircleLayer(
-        id = "pin-dot-layer",
-        source = source,
-        minZoom = CLUSTER_MAX_ZOOM.toFloat(),
+        )
+        iconImage = image(clusterCircle)
+        iconSize = const(0.5f) + (log2(feature["point_count"].convertToNumber()) / const(10f))
+        iconAllowOverlap = const(true)
+        iconIgnorePlacement = const(true)
+        textField = feature["point_count"].convertToString()
+        textSize = (const(15f) + log2(feature["point_count"].convertToNumber()) / const(1.5f)).sp
+        textFont = const(listOf("Roboto Regular"))
+        textOffset = textOffset(0.em, 0.1.em)
+        textAllowOverlap = const(true)
+        textIgnorePlacement = const(true)
+        interactions { onClick(handler = ::onClickCluster) }
+    }
+    CircleLayer(id = "pin-dot-layer", source = source) {
+        minZoom = CLUSTER_MAX_ZOOM.toFloat()
         filter = any(
             zoom().gt(const(CLUSTER_MAX_ZOOM)),
             feature["point_count"].convertToNumber(const(1)).lte(const(1)),
-        ),
-        color = const(Color.White),
-        radius = const(5.dp),
-        strokeColor = const(Color(0xffaaaaaa)),
-        strokeWidth = const(1.dp),
-        translate = offset(0.dp, -12.dp), // so that it hides behind the pin
-        translateAnchor = const(TranslateAnchor.Viewport),
-    )
-    SymbolLayer(
-        id = "pins-layer",
-        source = source,
-        filter = zoom().gt(const(CLUSTER_MAX_ZOOM)),
-        sortKey = feature["icon-order"].convertToNumber(),
-        iconImage = image(feature["icon-image"].convertToString()),
+        )
+        color = const(Color.White)
+        radius = const(5.dp)
+        strokeColor = const(Color(0xffaaaaaa))
+        strokeWidth = const(1.dp)
+        translate = offset(0.dp, -12.dp) // so that it hides behind the pin
+        translateAnchor = const(TranslateAnchor.Viewport)
+    }
+    SymbolLayer(id = "pins-layer", source = source) {
+        filter = zoom().gt(const(CLUSTER_MAX_ZOOM))
+        sortKey = feature["icon-order"].convertToNumber()
+        iconImage = image(feature["icon-image"].convertToString())
         // constant icon size because click area would become a bit too small and more
         // importantly, dynamic size per zoom + collision doesn't work together well, it
         // results in a lot of flickering.
-        iconSize = const(1f),
+        iconSize = const(1f)
         iconPadding = const(DpPadding(
             left = 2.5.dp,
             top = -2.5.dp,
             right = 0.dp,
             bottom = -7.dp,
-        )),
-        iconOffset = const(DpOffset((-4.5).dp, (-34.5).dp)),
-        iconAllowOverlap = const(false),
-        iconIgnorePlacement = const(false),
-        onClick = ClickEvent::onClick,
-    )
+        ))
+        iconOffset = const(DpOffset((-4.5).dp, (-34.5).dp))
+        iconAllowOverlap = const(false)
+        iconIgnorePlacement = const(false)
+        interactions { onClick(handler = ::onClickPin) }
+    }
 }
 
 private const val CLUSTER_MIN_ZOOM = 13
