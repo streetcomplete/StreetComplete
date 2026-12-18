@@ -104,7 +104,6 @@ fun PinsLayers(
         iconIgnorePlacement = const(true)
         textField = feature["point_count"].convertToString()
         textSize = (const(15f) + log2(feature["point_count"].convertToNumber()) / const(1.5f)).sp
-        textFont = const(listOf("Roboto Regular"))
         textAllowOverlap = const(true)
         textIgnorePlacement = const(true)
         interactions { onClick(handler = ::onClickCluster) }

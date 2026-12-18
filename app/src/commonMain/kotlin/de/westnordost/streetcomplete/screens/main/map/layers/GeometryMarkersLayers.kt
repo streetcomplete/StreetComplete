@@ -82,7 +82,6 @@ fun GeometryMarkersLayers(markers: Collection<Marker>, haloColor: Color, mapImag
         textField = feature["label"].convertToString()
         textColor = const(Color.GeometryMarker)
         textSize = const(16.sp)
-        textFont = const(listOf("Roboto Bold"))
         textAnchor = const(SymbolAnchor.Top)
         textOffset = textOffset(0.dp, 19.dp)
         textOptional = const(true)

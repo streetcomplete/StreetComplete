@@ -78,7 +78,6 @@ fun StyleableOverlayLabelLayer(
         textColor = const(color)
         textHaloColor = const(haloColor)
         textHaloWidth = const(2.5.dp)
-        textFont = const(listOf("Roboto Regular"))
         textAnchor = const(SymbolAnchor.Top)
         textOffset = case(
             branch(feature.has("icon"), textOffset(0.dp, 19.dp)),

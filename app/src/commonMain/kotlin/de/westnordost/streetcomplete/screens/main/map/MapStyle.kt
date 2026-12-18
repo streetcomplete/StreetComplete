@@ -461,7 +461,6 @@ private fun LabelLayers(
 ) {
     val localizedName = feature.localizedName(languages)
     val haloWidth = const(2.5.dp)
-    val textFont = const(listOf("Roboto Regular"))
     val textSize = byZoom(1.0 to 13.sp, 24 to 64.sp)
     val textPadding = const(12.dp)
 
@@ -473,7 +472,6 @@ private fun LabelLayers(
         textColor = const(colors.text)
         textHaloColor = const(colors.textOutline)
         textHaloWidth = haloWidth
-        this.textFont = textFont
         this.textSize = textSize
         this.textPadding = textPadding
     }
@@ -485,7 +483,6 @@ private fun LabelLayers(
         textColor = const(colors.text)
         textHaloColor = const(colors.textOutline)
         textHaloWidth = haloWidth
-        this.textFont = textFont
         this.textSize = textSize
         this.textPadding = textPadding
     }
@@ -497,7 +494,6 @@ private fun LabelLayers(
         textColor = const(colors.text)
         textHaloColor = const(colors.textOutline)
         textHaloWidth = haloWidth
-        this.textFont = textFont
         this.textSize = textSize
         this.textPadding = textPadding
     }
@@ -511,7 +507,6 @@ private fun LabelLayers(
         textColor = const(colors.text)
         textHaloColor = const(colors.textOutline)
         textHaloWidth = haloWidth
-        this.textFont = textFont
         this.textSize = textSize
         this.textPadding = textPadding
     }
@@ -525,7 +520,6 @@ private fun LabelLayers(
         textColor = const(colors.textWater)
         textHaloColor = const(colors.textWaterOutline)
         textHaloWidth = haloWidth
-        this.textFont = textFont
         this.textSize = textSize
         this.textPadding = textPadding
     }
@@ -539,7 +533,6 @@ private fun LabelLayers(
         textColor = const(colors.textWater)
         textHaloColor = const(colors.textWaterOutline)
         textHaloWidth = haloWidth
-        this.textFont = textFont
         this.textSize = textSize
         this.textPadding = textPadding
     }
