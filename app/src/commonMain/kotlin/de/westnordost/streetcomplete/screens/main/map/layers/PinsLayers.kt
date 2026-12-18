@@ -10,7 +10,6 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.DpOffset
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.em
 import de.westnordost.streetcomplete.resources.Res
 import de.westnordost.streetcomplete.resources.pin_circle
 import de.westnordost.streetcomplete.screens.main.map.MapImages
@@ -35,7 +34,6 @@ import org.maplibre.compose.expression.dsl.lte
 import org.maplibre.compose.expression.dsl.offset
 import org.maplibre.compose.expression.dsl.plus
 import org.maplibre.compose.expression.dsl.sp
-import org.maplibre.compose.expression.dsl.textOffset
 import org.maplibre.compose.expression.dsl.zoom
 import org.maplibre.compose.expression.value.TranslateAnchor
 import org.maplibre.compose.interaction.ClickResult
@@ -107,7 +105,6 @@ fun PinsLayers(
         textField = feature["point_count"].convertToString()
         textSize = (const(15f) + log2(feature["point_count"].convertToNumber()) / const(1.5f)).sp
         textFont = const(listOf("Roboto Regular"))
-        textOffset = textOffset(0.em, 0.1.em)
         textAllowOverlap = const(true)
         textIgnorePlacement = const(true)
         interactions { onClick(handler = ::onClickCluster) }
