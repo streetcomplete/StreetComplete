@@ -171,6 +171,10 @@ fun StyleableOverlayLayers(
         this.color = color
         height = feature["height"].convertToNumber()
         base = feature["min-height"].convertToNumber()
+        ambientOcclusionWallIntensity = const(0.35f)
+        ambientOcclusionWallRadius = const(3.5f)
+        ambientOcclusionGroundIntensity = const(0.35f)
+        ambientOcclusionGroundRadius = const(3f)
     }
 }
 
