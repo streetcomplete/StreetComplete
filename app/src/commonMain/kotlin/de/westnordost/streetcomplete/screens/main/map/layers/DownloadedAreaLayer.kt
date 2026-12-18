@@ -35,12 +35,12 @@ fun DownloadedAreaLayer(tiles: Collection<TilePos>) {
     val hatching = painterResource(Res.drawable.downloaded_area_hatching)
     FillLayer(id = "downloaded-area", source = source) {
         // Fade out before globe zoom, where Mercator fill patterns spiral into the poles
-        minZoom = 4f
+        minZoom = 12f
         opacity = interpolate(
             linear(),
             zoom(),
-            4 to const(0f),
-            6 to const(0.6f),
+            12 to const(0f),
+            13 to const(0.6f),
         )
         pattern = image(hatching)
     }
