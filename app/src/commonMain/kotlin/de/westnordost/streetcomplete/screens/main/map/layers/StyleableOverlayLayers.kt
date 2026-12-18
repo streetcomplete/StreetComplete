@@ -192,10 +192,8 @@ fun StyleableOverlayLayers(
         )
         roofHeight = feature["roof-height"].asNumber()
         roofDirection = feature["roof-direction"].asNumber()
-        ambientOcclusionWallIntensity = const(0.35f)
+        ambientOcclusionWallIntensity = const(0.2f)
         ambientOcclusionWallRadius = const(3.5f)
-        ambientOcclusionGroundIntensity = const(0.35f)
-        ambientOcclusionGroundRadius = const(3f)
     }
 }
 
