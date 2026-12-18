@@ -13,6 +13,7 @@ import de.westnordost.streetcomplete.osm.Tags
 import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.ui.common.quest.YesNoQuestForm
 import de.westnordost.streetcomplete.util.ktx.toYesNo
+import org.jetbrains.compose.resources.stringResource
 
 class AddLockable : OsmFilterQuestType<Boolean>() {
 
@@ -41,7 +42,15 @@ class AddLockable : OsmFilterQuestType<Boolean>() {
 
     @Composable
     override fun Form(on: (QuestAction<Boolean>) -> Unit, element: Element, geometry: ElementGeometry, countryInfo: CountryInfo) {
-        YesNoQuestForm(on)
+        YesNoQuestForm(on,
+            title = stringResource(
+            if (element.tags["amenity"] == "charging_station") {
+                Res.string.quest_lockable_title
+            } else {
+                Res.string.quest_lockable_title2
+            }
+            )
+        )
     }
 
     override fun applyAnswerTo(answer: Boolean, tags: Tags, geometry: ElementGeometry, timestampEdited: Long) {
