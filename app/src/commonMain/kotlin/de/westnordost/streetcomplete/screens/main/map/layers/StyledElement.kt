@@ -55,7 +55,12 @@ fun StyledElement.toGeoJsonFeatures(): List<Feature<Geometry, JsonObject>> {
                     p["min-height"] = JsonPrimitive(style.minHeight.coerceAtMost(style.height))
                 }
                 if (style.roofShape != null) {
-                    p["roof-shape"] = JsonPrimitive(style.roofShape)
+                    val shape = when (style.roofShape) {
+                        "half-hipped" -> "half_hipped"
+                        "cone" -> "pyramidal"
+                        else -> style.roofShape
+                    }
+                    p["roof-shape"] = JsonPrimitive(shape)
                 }
                 if (style.roofHeight != null) {
                     p["roof-height"] = JsonPrimitive(style.roofHeight)
