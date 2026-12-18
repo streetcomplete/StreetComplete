@@ -25,23 +25,25 @@ fun estimateMinBuildingHeight(tags: Map<String, String>): Float? {
 }
 
 /** Estimate a building's roof height in meters from OSM tags, or null if flat/unknown.
- *  Uses `roof:height`, then `roof:levels` (2 m per level), or falls back to 3 m when a non-flat
- *  `roof:shape` is tagged — both to add roof height on top of `building:levels` and to avoid
- *  MapLibre's footprint-width auto-pitch collapsing eaves to the ground on wide buildings. */
+ *  Uses `roof:height`, then `roof:levels` (2 m per level). Non-flat `roof:shape` add a bit,
+ *  because even when the roof does not have a full level, it'll have its determined shape */
 fun estimateRoofHeight(tags: Map<String, String>): Float? {
     val roofHeight = tags["roof:height"]?.withOptionalLengthUnitToDoubleOrNull()?.toFloat()
     if (roofHeight != null && roofHeight >= 0f) return roofHeight
 
-    val roofLevels = tags["roof:levels"]?.toFloatOrNull()
-    if (roofLevels != null && roofLevels > 0f) return roofLevels * 2f
-
+    // we only accept full roof levels
+    val roofLevels = tags["roof:levels"]?.toIntOrNull()?.takeIf { it >= 0 }
     val roofShape = tags["roof:shape"]
-    if (roofShape != null && roofShape != "flat") return DEFAULT_ROOF_HEIGHT
+    val roofShapeHeight = if (roofShape != null && roofShape != "flat") 0.5f else null
 
-    return null
+    return if (roofLevels != null) {
+        roofLevels * 2f + (roofShapeHeight ?: 0f)
+    } else if (roofShapeHeight != null) {
+        roofShapeHeight
+    } else {
+        null
+    }
 }
-
-private const val DEFAULT_ROOF_HEIGHT = 3f
 
 /** Parse OSM `roof:direction` (numeric degrees or 16-point cardinal direction) into `[0, 360)`. */
 fun parseRoofDirection(tags: Map<String, String>): Float? {
