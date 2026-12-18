@@ -6,7 +6,7 @@ agp = "9.5.3"
 compose = "1.13.0"
 buildkonfig = "0.24.1"
 mokkery = "3.7.0" # Keep compatible with Kotlin: https://mokkery.dev/docs/Setup/#compatibility
-nucleus = "3.0.7"
+nucleus = "3.0.9"
 
 # Kotlin
 kotlinxCoroutines = "1.11.0"
