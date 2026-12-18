@@ -24,13 +24,23 @@ class AddOneway : OsmElementQuestType<OnewayAnswer> {
           and area != yes
     """.toElementFilterExpression() }
 
-    /** find only those roads eligible for asking for oneway */
+    /** find only those roads where it is unclear if they are oneway or not */
     private val elementFilter by lazy { """
+        ways with
+          !oneway and area != yes and junction != roundabout
+          and (access !~ private|no or (foot and foot !~ private|no))
+    """.toElementFilterExpression() }
+
+    /** motorways should always have a oneway tag **/
+    private val motorwayFilter by lazy { """
+        ways with
+          highway ~ motorway|motorway_link
+    """.toElementFilterExpression() }
+
+    private val thinRoadFilter by lazy { """
         ways with
           highway ~ living_street|residential|service|tertiary|unclassified|busway
           and width <= 4 and (!lanes or lanes <= 1)
-          and !oneway and area != yes and junction != roundabout
-          and (access !~ private|no or (foot and foot !~ private|no))
     """.toElementFilterExpression() }
 
     override val changesetComment = "Specify whether narrow roads are one-ways"
@@ -77,6 +87,10 @@ class AddOneway : OsmElementQuestType<OnewayAnswer> {
 
     private fun isOnewayRoadCandidate(road: Element): Boolean {
         if (!elementFilter.matches(road)) return false
+        // always ask for motorways without oneway tagged
+        if (motorwayFilter.matches(road)) return true
+        // check if this is a thin road and might be oneway
+        if (!thinRoadFilter.matches(road)) return false
         // check if the width of the road minus the space consumed by other stuff is quite narrow
         val usableWidth = estimateUsableRoadwayWidth(road.tags) ?: return false
         return usableWidth <= 4f
