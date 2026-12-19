@@ -80,4 +80,4 @@ private val bicycleServicesOlderThan2Years =
     TagOlderThan("service:bicycle", RelativeDate(-(365 * 2).toFloat()))
 
 private fun Element.hasAnySupportedBicycleServices(): Boolean =
-    BicycleRepairStationService.entries.any { tags.containsKey(it.value) }
+    BicycleRepairStationService.entries.any { tags.containsKey("service:bicycle:"+it.value) }

@@ -460,7 +460,7 @@ private fun LabelLayers(
     hiddenLabels: Set<MapLabel>,
 ) {
     val localizedName = feature.localizedName(languages)
-    val haloWidth = const(2.5.dp)
+    val haloWidth = const(2.dp)
     val textSize = byZoom(1.0 to 13.sp, 24 to 64.sp)
     val textPadding = const(12.dp)
 

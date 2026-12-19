@@ -109,7 +109,7 @@ class MapImages internal constructor(
         val PIN_SIZE = 71.dp
         val MAX_ICON_SIZE = 48.dp
         /** same as the halo of labels on the map */
-        val ICON_HALO_WIDTH = 2.5.dp
+        val ICON_HALO_WIDTH = 2.dp
     }
 }
 
