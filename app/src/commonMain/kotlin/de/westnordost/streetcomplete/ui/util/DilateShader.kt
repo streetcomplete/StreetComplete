@@ -19,6 +19,8 @@ half4 main(float2 coord) {
             maxAlpha = max(maxAlpha, color.a);
         }
     }
-    return half4(dilationColor.rgb, dilationColor.a * maxAlpha);
+    // Skia expects premultiplied colors, including where the halo is transparent.
+    half alpha = dilationColor.a * maxAlpha;
+    return half4(dilationColor.rgb * alpha, alpha);
 }
 """
