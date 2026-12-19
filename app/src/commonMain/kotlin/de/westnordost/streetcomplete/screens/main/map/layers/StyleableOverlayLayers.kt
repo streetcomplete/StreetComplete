@@ -82,6 +82,7 @@ fun StyleableOverlayLabelLayer(
             branch(feature.has("icon"), textOffset(0.dp, 19.dp)),
             fallback = textOffset(0.dp, 0.dp)
         )
+        textFont = const(listOf("sans-serif Bold"))
         textSize = const(16.sp)
         textOptional = const(true)
         textAllowOverlap = step(

@@ -80,6 +80,7 @@ fun GeometryMarkersLayers(markers: Collection<Marker>, haloColor: Color, mapImag
         iconSize = byZoom(17 to 0.66f, 19 to 1f)
         iconAllowOverlap = const(true)
         textField = feature["label"].convertToString()
+        textFont = const(listOf("sans-serif Bold"))
         textColor = const(Color.GeometryMarker)
         textSize = const(16.sp)
         textAnchor = const(SymbolAnchor.Top)
