@@ -17,7 +17,6 @@ import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
 import org.maplibre.compose.MaplibreComposable
 import org.maplibre.compose.expression.dsl.all
-import org.maplibre.compose.expression.dsl.asEnum
 import org.maplibre.compose.expression.dsl.asNumber
 import org.maplibre.compose.expression.dsl.branch
 import org.maplibre.compose.expression.dsl.case
@@ -35,7 +34,6 @@ import org.maplibre.compose.expression.dsl.plus
 import org.maplibre.compose.expression.dsl.step
 import org.maplibre.compose.expression.dsl.textOffset
 import org.maplibre.compose.expression.dsl.zoom
-import org.maplibre.compose.expression.value.FillExtrusionRoofShape
 import org.maplibre.compose.expression.value.LineCap
 import org.maplibre.compose.expression.value.LineJoin
 import org.maplibre.compose.expression.value.SymbolAnchor
@@ -173,9 +171,6 @@ fun StyleableOverlayLayers(
         this.color = color
         height = feature["height"].convertToNumber()
         base = feature["min-height"].convertToNumber()
-        roofShape = feature["roof-shape"].asEnum(FillExtrusionRoofShape, const(FillExtrusionRoofShape.Flat))
-        roofHeight = feature["roof-height"].asNumber()
-        roofDirection = feature["roof-direction"].asNumber()
         ambientOcclusionWallIntensity = const(0.2f)
         ambientOcclusionWallRadius = const(3.5f)
     }

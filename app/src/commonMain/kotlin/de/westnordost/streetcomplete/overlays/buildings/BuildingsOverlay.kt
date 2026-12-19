@@ -20,8 +20,6 @@ import de.westnordost.streetcomplete.osm.building.createBuildingTypeAndStatus
 import de.westnordost.streetcomplete.osm.building.icon
 import de.westnordost.streetcomplete.osm.estimateBuildingHeight
 import de.westnordost.streetcomplete.osm.estimateMinBuildingHeight
-import de.westnordost.streetcomplete.osm.estimateRoofHeight
-import de.westnordost.streetcomplete.osm.parseRoofDirection
 import de.westnordost.streetcomplete.quests.building_type.AddBuildingType
 import de.westnordost.streetcomplete.resources.*
 
@@ -71,9 +69,6 @@ class BuildingsOverlay : Overlay {
 
             val height = estimateBuildingHeight(element.tags)
             val minHeight = if (height != null) estimateMinBuildingHeight(element.tags) else null
-            val roofShape = if (height != null) element.tags["roof:shape"]?.takeIf { it != "flat" } else null
-            val roofHeight = if (roofShape != null) estimateRoofHeight(element.tags) else null
-            val roofDirection = if (roofShape != null) parseRoofDirection(element.tags) else null
             // optional outline color should be the building's original use (reflecting the facade
             // of the building)
             val outlineColor = if (status != null) building?.color else null
@@ -83,10 +78,7 @@ class BuildingsOverlay : Overlay {
                 outline = outlineColor,
                 icon = status?.icon ?: building?.icon,
                 height = height,
-                minHeight = minHeight,
-                roofShape = roofShape,
-                roofHeight = roofHeight,
-                roofDirection = roofDirection,
+                minHeight = minHeight
             )
         }
 

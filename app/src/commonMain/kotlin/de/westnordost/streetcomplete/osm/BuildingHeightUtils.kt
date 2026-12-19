@@ -27,7 +27,7 @@ fun estimateMinBuildingHeight(tags: Map<String, String>): Float? {
 /** Estimate a building's roof height in meters from OSM tags, or null if flat/unknown.
  *  Uses `roof:height`, then `roof:levels` (2 m per level). Non-flat `roof:shape` add a bit,
  *  because even when the roof does not have a full level, it'll have its determined shape */
-fun estimateRoofHeight(tags: Map<String, String>): Float? {
+private fun estimateRoofHeight(tags: Map<String, String>): Float? {
     val roofHeight = tags["roof:height"]?.withOptionalLengthUnitToDoubleOrNull()?.toFloat()
     if (roofHeight != null && roofHeight >= 0f) return roofHeight
 
@@ -44,31 +44,3 @@ fun estimateRoofHeight(tags: Map<String, String>): Float? {
         null
     }
 }
-
-/** Parse OSM `roof:direction` (numeric degrees or 16-point cardinal direction) into `[0, 360)`. */
-fun parseRoofDirection(tags: Map<String, String>): Float? {
-    val raw = tags["roof:direction"]?.trim() ?: return null
-    raw.toFloatOrNull()?.takeIf { it.isFinite() }?.let { degrees ->
-        return ((degrees % 360f) + 360f) % 360f
-    }
-    return CARDINAL_DIRECTIONS[raw.uppercase()]
-}
-
-private val CARDINAL_DIRECTIONS = mapOf(
-    "N" to 0f,
-    "NNE" to 22.5f,
-    "NE" to 45f,
-    "ENE" to 67.5f,
-    "E" to 90f,
-    "ESE" to 112.5f,
-    "SE" to 135f,
-    "SSE" to 157.5f,
-    "S" to 180f,
-    "SSW" to 202.5f,
-    "SW" to 225f,
-    "WSW" to 247.5f,
-    "W" to 270f,
-    "WNW" to 292.5f,
-    "NW" to 315f,
-    "NNW" to 337.5f,
-)
