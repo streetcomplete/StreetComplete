@@ -6,7 +6,7 @@ agp = "9.5.3"
 compose = "1.13.0"
 buildkonfig = "0.24.1"
 mokkery = "3.7.0" # Keep compatible with Kotlin: https://mokkery.dev/docs/Setup/#compatibility
-nucleus = "3.0.7"
+nucleus = "3.0.9"
 
 # Kotlin
 kotlinxCoroutines = "1.11.0"
@@ -29,7 +29,7 @@ osmfeatures = "9.0.0"
 osmOpeningHours = "0.5.0"
 
 # UI
-maplibre = "0.21.0"
+maplibre = "0.22.0"
 navigationevent = "1.1.0"
 navigation3 = "1.2.0"
 lifecycle = "2.11.0"
@@ -65,6 +65,7 @@ android-multiplatformLibrary = { id = "com.android.kotlin.multiplatform.library"
 # Compose
 compose-multiplatform = { id = "org.jetbrains.compose", version.ref = "compose" }
 nucleus = { id = "dev.nucleusframework", version.ref = "nucleus" }
+maplibre-compose = { id = "org.maplibre.compose", version.ref = "maplibre" }
 
 # Code generation and testing
 buildkonfig = { id = "com.codingfeline.buildkonfig", version.ref = "buildkonfig" }
@@ -97,9 +98,6 @@ multiplatform-settings = { module = "com.russhwolf:multiplatform-settings", vers
 
 # I/O
 kotlinx-io = { module = "org.jetbrains.kotlinx:kotlinx-io-core", version.ref = "kotlinxIo" }
-
-# Location
-maplibre-location = { module = "org.maplibre.compose:location", version.ref = "maplibre" }
 
 # SQLite
 androidx-sqlite = { module = "androidx.sqlite:sqlite", version.ref = "sqlite" }
@@ -157,23 +155,11 @@ androidx-lifecycle-viewmodelNavigation3 = { module = "org.jetbrains.androidx.lif
 # UI ViewModel
 androidx-lifecycle-viewmodelCompose = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
 
-# Map
-maplibre-compose = { module = "org.maplibre.compose:maplibre-compose", version.ref = "maplibre" }
-
 # Desktop window, application and OS integration
 nucleus-application = { module = "dev.nucleusframework:nucleus.nucleus-application", version.ref = "nucleus" }
 nucleus-windowRuntime = { module = "dev.nucleusframework:nucleus.window-runtime", version.ref = "nucleus" }
 nucleus-systemInfo = { module = "dev.nucleusframework:nucleus.system-info", version.ref = "nucleus" }
 nucleus-share = { module = "dev.nucleusframework:nucleus.share", version.ref = "nucleus" }
-
-# Map runtimes (selected by platform in the app modules)
-maplibre-runtime-android = { module = "org.maplibre.compose:maplibre-compose-runtime-opengl-android", version.ref = "maplibre" }
-maplibre-runtime-macosArm64 = { module = "org.maplibre.compose:maplibre-compose-runtime-metal-macos-arm64", version.ref = "maplibre" }
-maplibre-runtime-macosX64 = { module = "org.maplibre.compose:maplibre-compose-runtime-metal-macos-x64", version.ref = "maplibre" }
-maplibre-runtime-windowsArm64 = { module = "org.maplibre.compose:maplibre-compose-runtime-vulkan-windows-arm64", version.ref = "maplibre" }
-maplibre-runtime-windowsX64 = { module = "org.maplibre.compose:maplibre-compose-runtime-vulkan-windows-x64", version.ref = "maplibre" }
-maplibre-runtime-linuxArm64 = { module = "org.maplibre.compose:maplibre-compose-runtime-vulkan-linux-arm64", version.ref = "maplibre" }
-maplibre-runtime-linuxX64 = { module = "org.maplibre.compose:maplibre-compose-runtime-vulkan-linux-x64", version.ref = "maplibre" }
 
 # Non-lazy grid
 compose-grid = { module = "com.cheonjaeung.compose.grid:grid", version.ref = "composeGrid" }

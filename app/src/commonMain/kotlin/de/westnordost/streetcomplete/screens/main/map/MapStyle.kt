@@ -12,29 +12,29 @@ import de.westnordost.streetcomplete.resources.map_attribution_osm
 import de.westnordost.streetcomplete.resources.map_oneway_arrow
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
-import org.maplibre.compose.expressions.ast.Expression
-import org.maplibre.compose.expressions.dsl.Feature
-import org.maplibre.compose.expressions.dsl.all
-import org.maplibre.compose.expressions.dsl.asNumber
-import org.maplibre.compose.expressions.dsl.const
-import org.maplibre.compose.expressions.dsl.convertToString
-import org.maplibre.compose.expressions.dsl.feature
-import org.maplibre.compose.expressions.dsl.image
-import org.maplibre.compose.expressions.dsl.not
-import org.maplibre.compose.expressions.value.BooleanValue
-import org.maplibre.compose.expressions.value.IconRotationAlignment
-import org.maplibre.compose.expressions.value.LineCap
-import org.maplibre.compose.expressions.value.LineJoin
-import org.maplibre.compose.expressions.value.SymbolPlacement
-import org.maplibre.compose.layers.BackgroundLayer
-import org.maplibre.compose.layers.CircleLayer
-import org.maplibre.compose.layers.FillLayer
-import org.maplibre.compose.layers.LineLayer
-import org.maplibre.compose.layers.SymbolLayer
-import org.maplibre.compose.sources.VectorSource
-import org.maplibre.compose.sources.rememberVectorTileSource
-import org.maplibre.compose.util.DpPadding
-import org.maplibre.compose.util.MaplibreComposable
+import org.maplibre.compose.MaplibreComposable
+import org.maplibre.compose.camera.DpPadding
+import org.maplibre.compose.expression.Expression
+import org.maplibre.compose.expression.dsl.Feature
+import org.maplibre.compose.expression.dsl.all
+import org.maplibre.compose.expression.dsl.asNumber
+import org.maplibre.compose.expression.dsl.const
+import org.maplibre.compose.expression.dsl.convertToString
+import org.maplibre.compose.expression.dsl.feature
+import org.maplibre.compose.expression.dsl.image
+import org.maplibre.compose.expression.dsl.not
+import org.maplibre.compose.expression.value.BooleanValue
+import org.maplibre.compose.expression.value.IconRotationAlignment
+import org.maplibre.compose.expression.value.LineCap
+import org.maplibre.compose.expression.value.LineJoin
+import org.maplibre.compose.expression.value.SymbolPlacement
+import org.maplibre.compose.layer.BackgroundLayer
+import org.maplibre.compose.layer.CircleLayer
+import org.maplibre.compose.layer.FillLayer
+import org.maplibre.compose.layer.LineLayer
+import org.maplibre.compose.layer.SymbolLayer
+import org.maplibre.compose.source.VectorSource
+import org.maplibre.compose.source.rememberVectorTileSource
 import kotlin.math.max
 
 /** Labels of the background map that can be hidden, e.g. by an overlay that replaces them */
@@ -180,75 +180,56 @@ fun MapStyle(
 
 @Composable @MaplibreComposable
 private fun LandLayers(source: VectorSource, colors: MapColors) {
-    BackgroundLayer(
-        id = "background",
+    BackgroundLayer(id = "background") {
         color = const(colors.earth)
-    )
-    FillLayer(
-        id = "landuse-town",
-        source = source,
-        sourceLayer = "landuse",
-        minZoom = 11f,
-        filter = !feature.inClass("pitch", "park", "grass", "cemetery", "wood", "scrub", "national_park"),
-        opacity = fadeInAtZoom(11f),
-        color = const(colors.town),
-    )
-    FillLayer(
-        id = "landuse-green",
-        source = source,
-        sourceLayer = "landuse",
-        minZoom = 5f,
-        filter = feature.inClass("pitch", "park", "grass", "cemetery"),
-        opacity = fadeInAtZoom(5f),
-        color = const(colors.green),
-    )
-    FillLayer(
-        id = "landuse-forest",
-        source = source,
-        sourceLayer = "landuse",
-        minZoom = 5f,
-        filter = feature.inClass("wood", "scrub"),
-        opacity = fadeInAtZoom(5f),
-        color = const(colors.forest),
-    )
-    LineLayer(
-        id = "landuse-pitch-outline",
-        source = source,
-        sourceLayer = "landuse",
-        minZoom = 15f,
-        filter = feature.inClass("pitch"),
-        opacity = fadeInAtZoom(15f),
-        color = const(colors.earth),
-        width = byZoom(16 to 1.dp, 24 to 128.dp),
+    }
+    FillLayer(id = "landuse-town", source = source, sourceLayer = "landuse") {
+        minZoom = 11f
+        filter = !feature.inClass("pitch", "park", "grass", "cemetery", "wood", "scrub", "national_park")
+        opacity = fadeInAtZoom(11f)
+        color = const(colors.town)
+    }
+    FillLayer(id = "landuse-green", source = source, sourceLayer = "landuse") {
+        minZoom = 5f
+        filter = feature.inClass("pitch", "park", "grass", "cemetery")
+        opacity = fadeInAtZoom(5f)
+        color = const(colors.green)
+    }
+    FillLayer(id = "landuse-forest", source = source, sourceLayer = "landuse") {
+        minZoom = 5f
+        filter = feature.inClass("wood", "scrub")
+        opacity = fadeInAtZoom(5f)
+        color = const(colors.forest)
+    }
+    LineLayer(id = "landuse-pitch-outline", source = source, sourceLayer = "landuse") {
+        minZoom = 15f
+        filter = feature.inClass("pitch")
+        opacity = fadeInAtZoom(15f)
+        color = const(colors.earth)
+        width = byZoom(16 to 1.dp, 24 to 128.dp)
         offset = byZoom(16 to 0.5.dp, 24 to 64.dp)
-    )
+    }
 }
 
 @Composable @MaplibreComposable
 private fun HillshadeLayers(source: VectorSource, colors: MapColors) {
     for (i in 1..2) {
-        FillLayer(
-            id = "hillshade-highlight-$i",
-            source = source,
-            sourceLayer = "hillshade",
-            maxZoom = 16f,
-            filter = feature.has("highlight", i),
-            opacity = fadeOutAtZoom(12f, range = 4f, startOpacity = 0.12f),
-            color = const(colors.hillshadeLight),
-            antialias = const(false),
-        )
+        FillLayer(id = "hillshade-highlight-$i", source = source, sourceLayer = "hillshade") {
+            maxZoom = 16f
+            filter = feature.has("highlight", i)
+            opacity = fadeOutAtZoom(12f, range = 4f, startOpacity = 0.12f)
+            color = const(colors.hillshadeLight)
+            antialias = const(false)
+        }
     }
     for (i in 1..4) {
-        FillLayer(
-            id = "hillshade-shadow-$i",
-            source = source,
-            sourceLayer = "hillshade",
-            maxZoom = 16f,
-            filter = feature.has("shadow", i),
-            opacity = fadeOutAtZoom(12f, range = 4f, startOpacity = 0.05f),
-            color = const(colors.hillshadeShadow),
-            antialias = const(false),
-        )
+        FillLayer(id = "hillshade-shadow-$i", source = source, sourceLayer = "hillshade") {
+            maxZoom = 16f
+            filter = feature.has("shadow", i)
+            opacity = fadeOutAtZoom(12f, range = 4f, startOpacity = 0.05f)
+            color = const(colors.hillshadeShadow)
+            antialias = const(false)
+        }
     }
 }
 
@@ -258,88 +239,83 @@ private fun WaterLayers(source: VectorSource, colors: MapColors, structure: Stru
         id = listOfNotNull("water-areas", structure.id).joinToString("-"),
         source = source,
         sourceLayer = "water",
-        filter = feature.isStructure(structure),
+    ) {
+        filter = feature.isStructure(structure)
         color = const(colors.water)
-    )
+    }
     // drawing these lines on bridges looks weird
     if (structure == Structure.None) {
         LineLayer(
             id = listOfNotNull("water-shore-lines", structure.id).joinToString("-"),
             source = source,
             sourceLayer = "water",
-            minZoom = 15f,
-            filter = feature.isStructure(structure),
-            opacity = fadeInAtZoom(15f, range = 3f),
-            color = const(colors.waterShore),
-            width = byZoom(15 to 1.dp, 18 to 4.dp, 24 to 256.dp),
-            offset = byZoom(15 to 1.dp, 18 to 4.dp, 24 to 256.dp),
+        ) {
+            minZoom = 15f
+            filter = feature.isStructure(structure)
+            opacity = fadeInAtZoom(15f, range = 3f)
+            color = const(colors.waterShore)
+            width = byZoom(15 to 1.dp, 18 to 4.dp, 24 to 256.dp)
+            offset = byZoom(15 to 1.dp, 18 to 4.dp, 24 to 256.dp)
             miterLimit = const(6)
-        )
+        }
     }
     LineLayer(
         id = listOfNotNull("rivers", structure.id).joinToString("-"),
         source = source,
         sourceLayer = "waterway",
-        minZoom = 10f,
+    ) {
+        minZoom = 10f
         filter = all(
             feature.inClass("river", "canal"),
             feature.isStructure(structure),
             feature.isLines()
-        ),
-        color = const(colors.water),
-        width = byZoom(10 to 1.dp, 16 to 3.dp, 24 to 768.dp),
-        cap = const(LineCap.Round),
+        )
+        color = const(colors.water)
+        width = byZoom(10 to 1.dp, 16 to 3.dp, 24 to 768.dp)
+        cap = const(LineCap.Round)
         join = const(LineJoin.Round)
-    )
+    }
     LineLayer(
         id = listOfNotNull("streams", structure.id).joinToString("-"),
         source = source,
         sourceLayer = "waterway",
-        minZoom = 10f,
+    ) {
+        minZoom = 10f
         filter = all(
             feature.inClass("stream", "ditch", "drain"),
             feature.isStructure(structure),
             feature.isLines()
-        ),
-        color = const(colors.water),
-        width = byZoom(16 to 1.dp, 24 to 256.dp),
-        cap = const(LineCap.Round),
+        )
+        color = const(colors.water)
+        width = byZoom(16 to 1.dp, 24 to 256.dp)
+        cap = const(LineCap.Round)
         join = const(LineJoin.Round)
-    )
+    }
 }
 
 @Composable @MaplibreComposable
 private fun AerowaysLayer(source: VectorSource, colors: MapColors) {
-    LineLayer(
-        id = "aeroways",
-        source = source,
-        sourceLayer = "aeroway",
-        filter = feature.isLines(),
-        color = const(colors.aeroway),
-        width = byZoom(10 to 1.dp, 24 to 8192.dp),
+    LineLayer(id = "aeroways", source = source, sourceLayer = "aeroway") {
+        filter = feature.isLines()
+        color = const(colors.aeroway)
+        width = byZoom(10 to 1.dp, 24 to 8192.dp)
         join = const(LineJoin.Round)
-    )
+    }
 }
 
 @Composable @MaplibreComposable
 private fun BuildingLayers(source: VectorSource, colors: MapColors) {
-    FillLayer(
-        id = "buildings",
-        source = source,
-        sourceLayer = "building",
-        minZoom = 15f,
-        opacity = fadeInAtZoom(15f),
+    FillLayer(id = "buildings", source = source, sourceLayer = "building") {
+        minZoom = 15f
+        opacity = fadeInAtZoom(15f)
         color = const(colors.building)
-    )
-    LineLayer(
-        id = "buildings-outline",
-        source = source,
-        sourceLayer = "building",
-        minZoom = 15f,
-        opacity = fadeInAtZoom(15.5f, range = 0.5f),
-        color = const(colors.buildingOutline),
+    }
+    LineLayer(id = "buildings-outline", source = source, sourceLayer = "building") {
+        minZoom = 15f
+        opacity = fadeInAtZoom(15.5f, range = 0.5f)
+        color = const(colors.buildingOutline)
         width = byZoom(16 to 1.dp, 24 to 128.dp)
-    )
+    }
 }
 
 @Composable @MaplibreComposable
@@ -354,22 +330,24 @@ private fun PedestrianAreaLayers(source: VectorSource, colors: MapColors, struct
         id = listOfNotNull("pedestrian-areas-casing", structure.id).joinToString("-"),
         source = source,
         sourceLayer = "road",
-        minZoom = 16f,
-        filter = filter,
-        opacity = fadeInAtZoom(16f),
-        color = const(colors.roadOutline),
-        width = byZoom(16 to 1.dp, 24 to 128.dp),
-        offset = byZoom(16 to -0.5.dp, 24 to -64.dp),
-    )
+    ) {
+        minZoom = 16f
+        this.filter = filter
+        opacity = fadeInAtZoom(16f)
+        color = const(colors.roadOutline)
+        width = byZoom(16 to 1.dp, 24 to 128.dp)
+        offset = byZoom(16 to -0.5.dp, 24 to -64.dp)
+    }
     FillLayer(
         id = listOfNotNull("pedestrian-areas", structure.id).joinToString("-"),
         source = source,
         sourceLayer = "road",
-        minZoom = 15f,
-        filter = filter,
-        opacity = fadeInAtZoom(15f),
+    ) {
+        minZoom = 15f
+        this.filter = filter
+        opacity = fadeInAtZoom(15f)
         color = const(colors.pedestrian)
-    )
+    }
 }
 
 @Composable @MaplibreComposable
@@ -397,104 +375,81 @@ private fun RoadLayers(
 
 @Composable @MaplibreComposable
 private fun BarriersLayers(source: VectorSource, colors: MapColors) {
-    LineLayer(
-        id = "barriers-large",
-        source = source,
-        sourceLayer = "structure",
-        minZoom = 15f,
-        filter = feature.inType("city_wall", "dam", "cliff"),
-        opacity = fadeInAtZoom(15f),
-        color = const(colors.buildingOutline),
-        width = byZoom(16 to 4.dp, 24 to 768.dp),
-    )
-    LineLayer(
-        id = "barriers-wall",
-        source = source,
-        sourceLayer = "structure",
-        minZoom = 15f,
+    LineLayer(id = "barriers-large", source = source, sourceLayer = "structure") {
+        minZoom = 15f
+        filter = feature.inType("city_wall", "dam", "cliff")
+        opacity = fadeInAtZoom(15f)
+        color = const(colors.buildingOutline)
+        width = byZoom(16 to 4.dp, 24 to 768.dp)
+    }
+    LineLayer(id = "barriers-wall", source = source, sourceLayer = "structure") {
+        minZoom = 15f
         filter = all(
             feature.inClass("fence"),
             !feature.inType("city_wall"),
-        ),
-        opacity = fadeInAtZoom(15f),
-        color = const(colors.buildingOutline),
-        width = byZoom(16 to 1.dp, 24 to 256.dp),
-    )
-    LineLayer(
-        id = "barriers-hedges",
-        source = source,
-        sourceLayer = "structure",
-        minZoom = 15f,
-        filter = feature.inClass("hedge"),
-        opacity = fadeInAtZoom(15f),
-        color = const(colors.forest),
-        width = byZoom(16 to 1.dp, 24 to 512.dp),
-    )
-    CircleLayer(
-        id = "point-barriers",
-        source = source,
-        sourceLayer = "structure",
-        minZoom = 17f,
-        filter = feature.isPoint(),
-        color = const(colors.pointBarrier),
-        radius = byZoom(17 to 2.dp, 24 to 256.dp),
-    )
+        )
+        opacity = fadeInAtZoom(15f)
+        color = const(colors.buildingOutline)
+        width = byZoom(16 to 1.dp, 24 to 256.dp)
+    }
+    LineLayer(id = "barriers-hedges", source = source, sourceLayer = "structure") {
+        minZoom = 15f
+        filter = feature.inClass("hedge")
+        opacity = fadeInAtZoom(15f)
+        color = const(colors.forest)
+        width = byZoom(16 to 1.dp, 24 to 512.dp)
+    }
+    CircleLayer(id = "point-barriers", source = source, sourceLayer = "structure") {
+        minZoom = 17f
+        filter = feature.isPoint()
+        color = const(colors.pointBarrier)
+        radius = byZoom(17 to 2.dp, 24 to 256.dp)
+    }
 }
 
 @Composable @MaplibreComposable
 private fun BridgeAreasLayers(source: VectorSource, colors: MapColors) {
-    FillLayer(
-        id = "bridge-areas",
-        source = source,
-        sourceLayer = "structure",
-        filter = all(feature.isArea(), feature.inClass("bridge")),
-        opacity = const(0.8f),
+    FillLayer(id = "bridge-areas", source = source, sourceLayer = "structure") {
+        filter = all(feature.isArea(), feature.inClass("bridge"))
+        opacity = const(0.8f)
         color = const(colors.building)
-    )
-    LineLayer(
-        id = "bridge-lines",
-        source = source,
-        sourceLayer = "structure",
-        filter = all(feature.isLines(), feature.inClass("bridge")),
-        opacity = const(0.8f),
-        color = const(colors.building),
-        width = byZoom(16 to 4.dp, 24 to 512.dp),
-    )
+    }
+    LineLayer(id = "bridge-lines", source = source, sourceLayer = "structure") {
+        filter = all(feature.isLines(), feature.inClass("bridge"))
+        opacity = const(0.8f)
+        color = const(colors.building)
+        width = byZoom(16 to 4.dp, 24 to 512.dp)
+    }
 }
 
 @Composable @MaplibreComposable
 private fun OnewayArrowsLayer(source: VectorSource, colors: MapColors) {
-    SymbolLayer(
-        id = "oneway-arrows",
-        source = source,
-        sourceLayer = "road",
-        minZoom = 17f,
-        filter = all(feature.isLines(), feature.has("oneway", true)),
-        placement = const(SymbolPlacement.LineCenter),
-        spacing = byZoom(17 to 200.dp, 24 to 25600.dp),
-        iconImage = image(painterResource(Res.drawable.map_oneway_arrow)),
-        iconOpacity = const(0.5f),
-        iconSize = byZoom(17 to 0.25f, 24 to 16.0f),
-        iconPadding = const(DpPadding(5.dp, 5.dp, 5.dp, 5.dp)),
-        iconRotate = const(90),
+    val arrow = painterResource(Res.drawable.map_oneway_arrow)
+    SymbolLayer(id = "oneway-arrows", source = source, sourceLayer = "road") {
+        minZoom = 17f
+        filter = all(feature.isLines(), feature.has("oneway", true))
+        placement = const(SymbolPlacement.LineCenter)
+        spacing = byZoom(17 to 200.dp, 24 to 25600.dp)
+        iconImage = image(arrow)
+        iconOpacity = const(0.5f)
+        iconSize = byZoom(17 to 0.25f, 24 to 16.0f)
+        iconPadding = const(DpPadding(5.dp, 5.dp, 5.dp, 5.dp))
+        iconRotate = const(90)
         iconRotationAlignment = const(IconRotationAlignment.Map)
-    )
+    }
 }
 
 @Composable @MaplibreComposable
 private fun BoundaryLayer(source: VectorSource, colors: MapColors) {
-    LineLayer(
-        id = "boundaries",
-        source = source,
-        sourceLayer = "admin",
+    LineLayer(id = "boundaries", source = source, sourceLayer = "admin") {
         filter = all(
             !feature.has("maritime", true),
             feature.has("admin_level", 2),
-        ),
-        color = const(colors.adminBoundary),
-        width = const(1.dp),
+        )
+        color = const(colors.adminBoundary)
+        width = const(1.dp)
         dasharray = const(listOf(1, 2))
-    )
+    }
 }
 
 @Composable @MaplibreComposable
@@ -506,106 +461,81 @@ private fun LabelLayers(
 ) {
     val localizedName = feature.localizedName(languages)
     val haloWidth = const(2.dp)
-    val textFont = const(listOf("Roboto Regular"))
     val textSize = byZoom(1.0 to 13.sp, 24 to 64.sp)
     val textPadding = const(12.dp)
 
-    SymbolLayer(
-        id = "labels-country",
-        visible = MapLabel.COUNTRIES !in hiddenLabels,
-        source = source,
-        sourceLayer = "place_label",
-        filter = feature.inClass("country"),
-        sortKey = feature["scalerank"].asNumber(),
-        textField = localizedName,
-        textColor = const(colors.text),
-        textHaloColor = const(colors.textOutline),
-        textHaloWidth = haloWidth,
-        textFont = textFont,
-        textSize = textSize,
-        textPadding = textPadding,
-    )
-    SymbolLayer(
-        id = "labels-localities",
-        visible = MapLabel.LOCALITIES !in hiddenLabels,
-        source = source,
-        sourceLayer = "place_label",
-        filter = feature.inClass("locality"),
-        sortKey = feature["scalerank"].asNumber(),
-        textField = localizedName,
-        textColor = const(colors.text),
-        textHaloColor = const(colors.textOutline),
-        textHaloWidth = haloWidth,
-        textFont = textFont,
-        textSize = textSize,
-        textPadding = textPadding,
-    )
-    SymbolLayer(
-        id = "labels-housenumbers",
-        visible = MapLabel.HOUSE_NUMBERS !in hiddenLabels,
-        source = source,
-        sourceLayer = "housenum_label",
-        minZoom = 18f,
-        sortKey = feature["scalerank"].asNumber(),
-        textField = feature["house_num"].convertToString(),
-        textColor = const(colors.text),
-        textHaloColor = const(colors.textOutline),
-        textHaloWidth = haloWidth,
-        textFont = textFont,
-        textSize = textSize,
-        textPadding = textPadding,
-    )
-    SymbolLayer(
-        id = "labels-road",
-        visible = MapLabel.ROADS !in hiddenLabels,
-        source = source,
-        sourceLayer = "road",
-        minZoom = 14f,
-        filter = feature.isLines(),
-        placement = const(SymbolPlacement.LineCenter),
-        sortKey = feature["scalerank"].asNumber(),
-        textField = localizedName,
-        textColor = const(colors.text),
-        textHaloColor = const(colors.textOutline),
-        textHaloWidth = haloWidth,
-        textFont = textFont,
-        textSize = textSize,
-        textPadding = textPadding,
-    )
-    SymbolLayer(
-        id = "labels-rivers",
-        visible = MapLabel.RIVERS !in hiddenLabels,
-        source = source,
-        sourceLayer = "waterway",
-        minZoom = 14f,
-        filter = all(!feature.isTunnel(), feature.inClass("river", "canal")),
-        placement = const(SymbolPlacement.LineCenter),
-        sortKey = feature["scalerank"].asNumber(),
-        textField = localizedName,
-        textColor = const(colors.textWater),
-        textHaloColor = const(colors.textWaterOutline),
-        textHaloWidth = haloWidth,
-        textFont = textFont,
-        textSize = textSize,
-        textPadding = textPadding,
-    )
-    SymbolLayer(
-        id = "labels-streams",
-        visible = MapLabel.STREAMS !in hiddenLabels,
-        source = source,
-        sourceLayer = "waterway",
-        minZoom = 16f,
-        filter = all(!feature.isTunnel(), feature.inClass("stream", "ditch", "drain")),
-        placement = const(SymbolPlacement.LineCenter),
-        sortKey = feature["scalerank"].asNumber(),
-        textField = localizedName,
-        textColor = const(colors.textWater),
-        textHaloColor = const(colors.textWaterOutline),
-        textHaloWidth = haloWidth,
-        textFont = textFont,
-        textSize = textSize,
-        textPadding = textPadding,
-    )
+    SymbolLayer(id = "labels-country", source = source, sourceLayer = "place_label") {
+        visible = MapLabel.COUNTRIES !in hiddenLabels
+        filter = feature.inClass("country")
+        sortKey = feature["scalerank"].asNumber()
+        textField = localizedName
+        textColor = const(colors.text)
+        textHaloColor = const(colors.textOutline)
+        textHaloWidth = haloWidth
+        this.textSize = textSize
+        this.textPadding = textPadding
+    }
+    SymbolLayer(id = "labels-localities", source = source, sourceLayer = "place_label") {
+        visible = MapLabel.LOCALITIES !in hiddenLabels
+        filter = feature.inClass("locality")
+        sortKey = feature["scalerank"].asNumber()
+        textField = localizedName
+        textColor = const(colors.text)
+        textHaloColor = const(colors.textOutline)
+        textHaloWidth = haloWidth
+        this.textSize = textSize
+        this.textPadding = textPadding
+    }
+    SymbolLayer(id = "labels-housenumbers", source = source, sourceLayer = "housenum_label") {
+        visible = MapLabel.HOUSE_NUMBERS !in hiddenLabels
+        minZoom = 18f
+        sortKey = feature["scalerank"].asNumber()
+        textField = feature["house_num"].convertToString()
+        textColor = const(colors.text)
+        textHaloColor = const(colors.textOutline)
+        textHaloWidth = haloWidth
+        this.textSize = textSize
+        this.textPadding = textPadding
+    }
+    SymbolLayer(id = "labels-road", source = source, sourceLayer = "road") {
+        visible = MapLabel.ROADS !in hiddenLabels
+        minZoom = 14f
+        filter = feature.isLines()
+        placement = const(SymbolPlacement.LineCenter)
+        sortKey = feature["scalerank"].asNumber()
+        textField = localizedName
+        textColor = const(colors.text)
+        textHaloColor = const(colors.textOutline)
+        textHaloWidth = haloWidth
+        this.textSize = textSize
+        this.textPadding = textPadding
+    }
+    SymbolLayer(id = "labels-rivers", source = source, sourceLayer = "waterway") {
+        visible = MapLabel.RIVERS !in hiddenLabels
+        minZoom = 14f
+        filter = all(!feature.isTunnel(), feature.inClass("river", "canal"))
+        placement = const(SymbolPlacement.LineCenter)
+        sortKey = feature["scalerank"].asNumber()
+        textField = localizedName
+        textColor = const(colors.textWater)
+        textHaloColor = const(colors.textWaterOutline)
+        textHaloWidth = haloWidth
+        this.textSize = textSize
+        this.textPadding = textPadding
+    }
+    SymbolLayer(id = "labels-streams", source = source, sourceLayer = "waterway") {
+        visible = MapLabel.STREAMS !in hiddenLabels
+        minZoom = 16f
+        filter = all(!feature.isTunnel(), feature.inClass("stream", "ditch", "drain"))
+        placement = const(SymbolPlacement.LineCenter)
+        sortKey = feature["scalerank"].asNumber()
+        textField = localizedName
+        textColor = const(colors.textWater)
+        textHaloColor = const(colors.textWaterOutline)
+        textHaloWidth = haloWidth
+        this.textSize = textSize
+        this.textPadding = textPadding
+    }
 }
 
 @Composable @MaplibreComposable
@@ -618,22 +548,23 @@ private fun RoadLayer(
         id = listOfNotNull(road.id, structure.id).joinToString("-"),
         source = source,
         sourceLayer = "road",
-        minZoom = road.minZoom,
+    ) {
+        minZoom = road.minZoom
         filter = all(
             feature.isLines(),
             feature.isStructure(structure),
             road.filters,
-        ),
+        )
         opacity = when {
             structure == Structure.Tunnel -> const(0.25f)
             road.minZoom != 0f -> fadeInAtZoom(road.minZoom)
             else -> const(1f)
-        },
-        color = const(road.color),
-        width = byZoom(*road.widthStops.toTypedArray()),
-        cap = const(LineCap.Round),
-        join = const(LineJoin.Round),
-    )
+        }
+        color = const(road.color)
+        width = byZoom(*road.widthStops.toTypedArray())
+        cap = const(LineCap.Round)
+        join = const(LineJoin.Round)
+    }
 }
 
 @Composable @MaplibreComposable
@@ -642,21 +573,22 @@ private fun RoadCasingLayer(road: RoadType, source: VectorSource, structure: Str
         id = listOfNotNull(road.id, structure.id, "casing").joinToString("-"),
         source = source,
         sourceLayer = "road",
-        minZoom = max(15.5f, road.minZoom),
+    ) {
+        minZoom = max(15.5f, road.minZoom)
         filter = all(
             feature.isLines(),
             feature.isStructure(structure),
             road.filters
-        ),
-        opacity = fadeInAtZoom(15f),
-        color = const(road.colorOutline),
-        dasharray = if (structure == Structure.Tunnel) const(listOf(4, 4)) else null,
-        width = byZoom(16 to 1.dp, 24 to 128.dp),
-        gapWidth = byZoom(*road.widthStops.toTypedArray()),
+        )
+        opacity = fadeInAtZoom(15f)
+        color = const(road.colorOutline)
+        dasharray = if (structure == Structure.Tunnel) const(listOf(4, 4)) else null
+        width = byZoom(16 to 1.dp, 24 to 128.dp)
+        gapWidth = byZoom(*road.widthStops.toTypedArray())
         // cap must not be round for bridges so that the casing is not drawn on top of normal roads
-        cap = if (structure == Structure.None) const(LineCap.Round) else const(LineCap.Butt),
+        cap = if (structure == Structure.None) const(LineCap.Round) else const(LineCap.Butt)
         join = const(LineJoin.Round)
-    )
+    }
 }
 
 @Composable @MaplibreComposable
@@ -665,19 +597,20 @@ private fun RoadPrivateOverlayLayer(road: RoadType, source: VectorSource, colors
         id = listOfNotNull(road.id, structure.id, "private").joinToString("-"),
         source = source,
         sourceLayer = "road",
-        minZoom = road.minZoom,
+    ) {
+        minZoom = road.minZoom
         filter = all(
             feature.isLines(),
             feature.hasAny("access", listOf("no", "private", "destination", "customers", "delivery", "agricultural", "forestry", "emergency")),
             feature.isStructure(structure),
             road.filters
-        ),
-        color = const(colors.privateOverlay),
-        dasharray = const(listOf(1, 2)),
-        width = byZoom(*road.widthStops.map { (z, w) -> z to (w * 0.5f) }.toTypedArray()),
-        cap = const(LineCap.Round),
-        join = const(LineJoin.Round),
-    )
+        )
+        color = const(colors.privateOverlay)
+        dasharray = const(listOf(1, 2))
+        width = byZoom(*road.widthStops.map { (z, w) -> z to (w * 0.5f) }.toTypedArray())
+        cap = const(LineCap.Round)
+        join = const(LineJoin.Round)
+    }
 }
 
 @Composable @MaplibreComposable
@@ -686,19 +619,20 @@ private fun RailwayLayer(source: VectorSource, colors: MapColors, structure: Str
         id = listOfNotNull("railways", structure.id).joinToString("-"),
         source = source,
         sourceLayer = "road",
-        minZoom = 12f,
+    ) {
+        minZoom = 12f
         filter = all(
             feature.inClass("major_rail", "minor_rail"),
             feature.isLines(),
             feature.isStructure(structure)
-        ),
-        opacity = fadeInAtZoom(12f),
-        color = const(colors.railway),
+        )
+        opacity = fadeInAtZoom(12f)
+        color = const(colors.railway)
         // at zoom 17, the line spits up into two lines, to mimic the two tracks of a railway
-        width = byZoom(12 to 0.75.dp, 13 to 2.dp, 16.999 to 4.dp, 17.0 to 2.dp, 24.0 to 128.dp),
-        gapWidth = byZoom(12 to 0.dp, 17 to 0.dp, 24 to 256.dp),
+        width = byZoom(12 to 0.75.dp, 13 to 2.dp, 16.999 to 4.dp, 17.0 to 2.dp, 24.0 to 128.dp)
+        gapWidth = byZoom(12 to 0.dp, 17 to 0.dp, 24 to 256.dp)
         join = const(LineJoin.Round)
-    )
+    }
 }
 
 @Composable @MaplibreComposable
@@ -707,19 +641,20 @@ private fun StepsOverlayLayer(source: VectorSource, colors: MapColors, structure
         id = listOfNotNull("steps", structure.id).joinToString("-"),
         source = source,
         sourceLayer = "road",
-        minZoom = 15f,
+    ) {
+        minZoom = 15f
         filter = all(
             feature.inClass("path"),
             feature.inType("steps"),
             feature.isLines(),
             feature.isStructure(structure)
-        ),
-        opacity = if (structure == Structure.Tunnel) const(0.25f) else const(1f),
-        color = const(colors.pedestrian),
-        dasharray = const(listOf(0.6f, 0.4f)),
+        )
+        opacity = if (structure == Structure.Tunnel) const(0.25f) else const(1f)
+        color = const(colors.pedestrian)
+        dasharray = const(listOf(0.6f, 0.4f))
         // 75% of path width
         width = byZoom(14 to 0.375.dp, 16 to 0.75.dp, 24 to 192.dp)
-    )
+    }
 }
 
 @Immutable

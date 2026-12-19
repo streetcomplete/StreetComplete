@@ -9,7 +9,7 @@ import de.westnordost.streetcomplete.screens.main.ShownBottomSheet
 import de.westnordost.streetcomplete.util.ktx.toLatLon
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.first
-import org.maplibre.compose.util.DpPadding
+import org.maplibre.compose.camera.DpPadding
 import org.maplibre.spatialk.geojson.Position
 
 /** Moves the camera to what the user inspects: the object of the open bottom sheet or the edit
