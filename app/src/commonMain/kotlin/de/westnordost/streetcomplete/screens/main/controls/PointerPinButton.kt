@@ -8,10 +8,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import org.maplibre.compose.overlay.BasicPointerPinButton
 import org.maplibre.compose.overlay.MapOverlayScope
 import org.maplibre.compose.overlay.PointerPinButtonStyle
 import org.maplibre.spatialk.geojson.Position
-import org.maplibre.compose.overlay.PointerPinButton as MapLibrePointerPinButton
 
 /** A pointer at the edge of the unobstructed map, shown while [targetPosition] lies outside
  *  its inscribed ellipse. The pin points towards the target; its content stays upright. */
@@ -25,7 +25,7 @@ fun MapOverlayScope.PointerPinButton(
     contentPadding: PaddingValues = PaddingValues(12.dp),
     content: @Composable BoxScope.() -> Unit,
 ) {
-    MapLibrePointerPinButton(
+    BasicPointerPinButton(
         targetPosition = targetPosition,
         modifier = modifier,
         onClick = onClick,

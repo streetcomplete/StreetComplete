@@ -7,6 +7,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.graphics.TransformOrigin
 import de.westnordost.streetcomplete.data.osm.geometry.ElementGeometry
 import de.westnordost.streetcomplete.data.osm.mapdata.LatLon
 import de.westnordost.streetcomplete.ui.util.rememberSerializable
@@ -15,8 +16,8 @@ import kotlinx.serialization.Serializable
 import org.maplibre.compose.camera.CameraAnimation
 import org.maplibre.compose.camera.CameraPosition
 import org.maplibre.compose.camera.CameraUpdate
+import org.maplibre.compose.camera.DpPadding
 import org.maplibre.compose.map.MapState
-import org.maplibre.compose.util.DpPadding
 import kotlin.math.abs
 import kotlin.time.Duration.Companion.milliseconds
 
@@ -125,7 +126,7 @@ class MainMapCameraState internal constructor(
                 bearing = if (isNavigationMode) bearing else null,
                 pitch = if (isNavigationMode) 60.0 else null,
                 // browsing has no sheet padding
-                padding = DpPadding.Zero,
+                focus = TransformOrigin.Center,
             ),
             animation = LocateAnimation
         )
@@ -156,7 +157,10 @@ class MainMapCameraState internal constructor(
     suspend fun focus(position: LatLon, padding: DpPadding) {
         rememberPositionBeforeSheet()
         map.animateCamera(
-            update = CameraUpdate(center = position.toPosition(), padding = padding),
+            update = CameraUpdate(
+                center = position.toPosition(),
+                focus = map.viewport?.focusFor(padding) ?: TransformOrigin.Center,
+            ),
             animation = SnapAnimation
         )
     }
@@ -185,7 +189,7 @@ class MainMapCameraState internal constructor(
                 update = CameraUpdate(
                     center = sheet.previous.center,
                     zoom = sheet.previous.zoom,
-                    padding = DpPadding.Zero,
+                    focus = TransformOrigin.Center,
                 ),
                 animation = zoomAnimation(map.cameraPosition.zoom - sheet.previous.zoom),
             )
@@ -196,7 +200,7 @@ class MainMapCameraState internal constructor(
     fun moveTo(position: CameraPosition) {
         isNavigationMode = false
         isFollowingPosition = false
-        map.setCameraPosition(position)
+        map.moveCamera(position.toCameraUpdate())
     }
 
     companion object {

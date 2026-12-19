@@ -11,6 +11,7 @@ import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.WindowInsets
@@ -33,6 +34,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.positionInWindow
 import androidx.compose.ui.platform.LocalDensity
@@ -70,7 +72,6 @@ import de.westnordost.streetcomplete.screens.main.map.getTrackBearing
 import de.westnordost.streetcomplete.screens.main.map.offsetInWindow
 import de.westnordost.streetcomplete.screens.main.map.positionAtCenter
 import de.westnordost.streetcomplete.screens.main.map.rememberMainMapCameraState
-import de.westnordost.streetcomplete.screens.main.map.toDpPadding
 import de.westnordost.streetcomplete.screens.main.map.toStreetCompleteBoundingBox
 import de.westnordost.streetcomplete.screens.main.messages.MessageDialog
 import de.westnordost.streetcomplete.screens.main.urlconfig.ApplyUrlConfigDialog
@@ -89,12 +90,15 @@ import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
+import org.maplibre.compose.camera.DpPadding
+import org.maplibre.compose.camera.toDpPadding
 import org.maplibre.compose.interaction.ClickEvent
 import org.maplibre.compose.interaction.ClickResult
 import org.maplibre.compose.location.HeadingEvent
 import org.maplibre.compose.location.HeadingRequest
 import org.maplibre.compose.location.LocationEvent
 import org.maplibre.compose.location.LocationMeasurement
+import org.maplibre.compose.expression.value.ProjectionType
 import org.maplibre.compose.location.LocationPermission
 import org.maplibre.compose.location.LocationUnavailableReason
 import org.maplibre.compose.location.rememberDefaultHeadingProvider
@@ -104,7 +108,8 @@ import org.maplibre.compose.map.MapRuntime
 import org.maplibre.compose.map.rememberMapState
 import org.maplibre.compose.overlay.GeographicLayout
 import org.maplibre.compose.style.BaseStyle
-import org.maplibre.compose.util.DpPadding
+import org.maplibre.compose.style.Projection
+import org.maplibre.compose.style.StyleOptions
 import org.maplibre.spatialk.units.Bearing
 import org.maplibre.spatialk.units.extensions.inDegrees
 import kotlin.time.Duration.Companion.milliseconds
@@ -223,6 +228,9 @@ fun MainScreen(
     val mapState = rememberMapState(
         runtime = runtime,
         baseStyle = BaseStyle.Json(BASE_STYLE),
+        styleOptions = StyleOptions {
+            projection = Projection(ProjectionType.Globe)
+        },
         initialCameraPosition = initialCamera
     ) {
         MainMapContent(
@@ -266,7 +274,7 @@ fun MainScreen(
         mapState.viewport?.positionAtCenter(sheetPadding)?.toLatLon()
 
     fun getMetersPerDp(): Double =
-        mapState.viewport?.metersPerDpAtCenter ?: 0.0
+        mapState.viewport?.metersPerDpAtCenter() ?: 0.0
 
     fun ClickEvent.toMapClick(): MapClick? =
         position?.let { MapClick(it.toLatLon(), screenOffset, clickAreaSizeInMeters = getMetersPerDp() * 20) }
@@ -310,7 +318,7 @@ fun MainScreen(
     }
 
     fun download() {
-        val displayedArea = mapState.viewport?.visibleBounds?.toStreetCompleteBoundingBox()
+        val displayedArea = mapState.viewport?.visibleBounds()?.toStreetCompleteBoundingBox()
         if (displayedArea == null) {
             showToast = Toast.CannotFindBounds
         } else if (!viewModel.download(displayedArea, mapState.cameraPosition.center.toLatLon())) {
@@ -400,7 +408,7 @@ fun MainScreen(
 
     // Apply the MapLibre viewport to StreetComplete's quest and overlay data sources.
     LaunchedEffect(mapState, mapViewModel) {
-        snapshotFlow { mapState.cameraPosition.zoom to mapState.viewport?.visibleBounds }
+        snapshotFlow { mapState.cameraPosition.zoom to mapState.viewport?.visibleBounds() }
             .collect { (zoom, bounds) -> mapViewModel.onViewportChanged(zoom, bounds?.toStreetCompleteBoundingBox()) }
     }
 
@@ -488,7 +496,7 @@ fun MainScreen(
 
     //region content
 
-    Box(modifier) {
+    Box(modifier.background(Color.Black)) {
         MainMap(
             state = mapState,
             modifier = Modifier

@@ -15,12 +15,12 @@ import de.westnordost.streetcomplete.resources.ic_info_outline_24
 import de.westnordost.streetcomplete.resources.map_attribution
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
-import org.maplibre.compose.overlay.AttributionLinks
 import org.maplibre.compose.overlay.AttributionStyle
-import org.maplibre.compose.overlay.ExpandingAttributionButton
+import org.maplibre.compose.overlay.BasicAttributionLinks
+import org.maplibre.compose.overlay.BasicExpandingAttributionButton
 
 /** Info button from which the map attribution is expanded. It collapses when the user interacts
- *  with the map. This is [ExpandingAttributionButton] with the colors, typography and widgets of
+ *  with the map. This is [BasicExpandingAttributionButton] with the colors, typography and widgets of
  *  the Material theme. */
 @Composable
 fun AttributionButton(
@@ -30,7 +30,7 @@ fun AttributionButton(
     val color = MaterialTheme.colors.surface
     val contentColor = contentColorFor(color)
     val textStyle = MaterialTheme.typography.body2.copy(color = contentColor)
-    ExpandingAttributionButton(
+    BasicExpandingAttributionButton(
         modifier = modifier,
         contentAlignment = contentAlignment,
         toggleButton = { onClick ->
@@ -42,7 +42,7 @@ fun AttributionButton(
             }
         },
         expandedContent = { attributions, style ->
-            AttributionLinks(
+            BasicAttributionLinks(
                 attributions,
                 textStyle = style,
                 linkStyles = TextLinkStyles(),
