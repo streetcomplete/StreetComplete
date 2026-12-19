@@ -6,13 +6,19 @@ import androidx.compose.material.IconButton
 import androidx.compose.material.MaterialTheme
 import androidx.compose.material.contentColorFor
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.unit.dp
 import de.westnordost.streetcomplete.resources.Res
 import de.westnordost.streetcomplete.resources.ic_info_outline_24
 import de.westnordost.streetcomplete.resources.map_attribution
+import de.westnordost.streetcomplete.ui.util.ColorFilterPainter
+import de.westnordost.streetcomplete.ui.util.WithHaloPainter
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.maplibre.compose.overlay.AttributionStyle
@@ -35,9 +41,15 @@ fun AttributionButton(
         contentAlignment = contentAlignment,
         toggleButton = { onClick ->
             IconButton(onClick = onClick) {
+                val icon = painterResource(Res.drawable.ic_info_outline_24)
+                val density = LocalDensity.current
                 Icon(
-                    painter = painterResource(Res.drawable.ic_info_outline_24),
+                    painter = remember(icon, density, contentColor, color) {
+                        val tinted = ColorFilterPainter(icon, ColorFilter.tint(contentColor))
+                        WithHaloPainter(tinted, density, 1.dp, color)
+                    },
                     contentDescription = stringResource(Res.string.map_attribution),
+                    tint = Color.Unspecified,
                 )
             }
         },

@@ -247,6 +247,7 @@ fun MainScreenControls(
                     ) {
                         ScaleBar(
                             metersPerDp = metersPerDp,
+                            haloWidth = 1.dp,
                             modifier = Modifier
                                 .align(Alignment.CenterEnd)
                                 .padding(horizontal = 12.dp),
