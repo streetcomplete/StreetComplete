@@ -1246,8 +1246,8 @@
 
     <string name="quest_lit_title">Is it lit here?</string>
 
-    <string name="quest_lockable_title">Can you lock your battery inside a locker while it is charging?</string>
-    <string name="quest_lockable_title2">Can you lock your device inside a locker while it is charging?</string>
+    <string name="quest_lockable_title">Can you put your battery inside a locker while it is charging?</string>
+    <string name="quest_lockable_title2">Can you put your device inside a locker while it is charging?</string>
 
     <string name="quest_maxheight_title">Measure the maximum height here.</string>
     <string name="quest_maxheight_below_bridge_title">Measure the height below the highlighted bridge (or other structure).</string>
