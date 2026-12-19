@@ -44,11 +44,11 @@ class AddLockable : OsmFilterQuestType<Boolean>() {
     override fun Form(on: (QuestAction<Boolean>) -> Unit, element: Element, geometry: ElementGeometry, countryInfo: CountryInfo) {
         YesNoQuestForm(on,
             title = stringResource(
-            if (element.tags["amenity"] == "charging_station") {
-                Res.string.quest_lockable_title
-            } else {
-                Res.string.quest_lockable_title2
-            }
+                if (element.tags["amenity"] == "charging_station") {
+                    Res.string.quest_lockable_title
+                } else {
+                   Res.string.quest_lockable_title2
+                }
             )
         )
     }
