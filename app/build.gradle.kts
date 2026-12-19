@@ -403,7 +403,7 @@ tasks.register<DownloadAndConvertPresetIconsTask>("downloadAndConvertPresetIcons
     group = "streetcomplete"
     version = presetsVersion
     targetDir = projectDir.resolve("src/commonMain/composeResources/drawable")
-    iconSize = 34
+    iconSize = 30
     transformName = { "preset_" + it.replace('-', '_') }
 }
 
