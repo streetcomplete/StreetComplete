@@ -2,10 +2,10 @@ package de.westnordost.streetcomplete.screens.main.map
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import org.maplibre.compose.camera.CameraConstraints
 import org.maplibre.compose.interaction.ClickEvent
 import org.maplibre.compose.interaction.ClickResult
 import org.maplibre.compose.interaction.MapInteractions
-import org.maplibre.compose.map.CameraConstraints
 import org.maplibre.compose.map.MapState
 import org.maplibre.compose.map.MaplibreMap
 import org.maplibre.compose.overlay.MapOverlayScope
@@ -29,14 +29,10 @@ fun MainMap(
             maxZoom = 22.0
         },
         interactions = MapInteractions {
-            camera {
-                pan { onStart(onPan) }
-                rotate { onStart(onRotate) }
-            }
-            callbacks {
-                click { onUnhandled(onMapClick) }
-                longClick { onEvent(onMapLongClick) }
-            }
+            onPanStart(onPan)
+            onRotateStart(onRotate)
+            onUnhandledClick(onMapClick)
+            onLongClick(onMapLongClick)
         },
         overlay = overlay,
     )

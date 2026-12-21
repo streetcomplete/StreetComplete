@@ -14,17 +14,17 @@ import de.westnordost.streetcomplete.data.osm.geometry.ElementGeometry
 import de.westnordost.streetcomplete.screens.main.map.isArea
 import de.westnordost.streetcomplete.screens.main.map.isPoint
 import de.westnordost.streetcomplete.screens.main.map.toGeometry
-import org.maplibre.compose.expressions.dsl.const
-import org.maplibre.compose.expressions.dsl.feature
-import org.maplibre.compose.expressions.dsl.not
-import org.maplibre.compose.expressions.value.LineCap
-import org.maplibre.compose.expressions.value.LineJoin
-import org.maplibre.compose.layers.CircleLayer
-import org.maplibre.compose.layers.FillLayer
-import org.maplibre.compose.layers.LineLayer
-import org.maplibre.compose.sources.GeoJsonData
-import org.maplibre.compose.sources.rememberGeoJsonSource
-import org.maplibre.compose.util.MaplibreComposable
+import org.maplibre.compose.MaplibreComposable
+import org.maplibre.compose.expression.dsl.const
+import org.maplibre.compose.expression.dsl.feature
+import org.maplibre.compose.expression.dsl.not
+import org.maplibre.compose.expression.value.LineCap
+import org.maplibre.compose.expression.value.LineJoin
+import org.maplibre.compose.layer.CircleLayer
+import org.maplibre.compose.layer.FillLayer
+import org.maplibre.compose.layer.LineLayer
+import org.maplibre.compose.source.GeoJsonData
+import org.maplibre.compose.source.rememberGeoJsonSource
 import kotlin.math.PI
 import kotlin.math.cos
 
@@ -50,29 +50,23 @@ fun FocusedGeometryLayers(geometry: ElementGeometry) {
     val data = remember(geometry) { GeoJsonData.Features(geometry.toGeometry()) }
     val source = rememberGeoJsonSource(data = data)
 
-    FillLayer(
-        id = "focus-geo-fill",
-        source = source,
-        filter = feature.isArea(),
-        opacity = const(0.3f),
-        color = const(highlightColor),
-    )
-    LineLayer(
-        id = "focus-geo-lines",
-        source = source,
-        filter = !feature.isPoint(),
-        opacity = const(opacity),
-        color = const(highlightColor),
-        width = const(lineWidth),
-        cap = const(LineCap.Round),
+    FillLayer(id = "focus-geo-fill", source = source) {
+        filter = feature.isArea()
+        this.opacity = const(0.3f)
+        color = const(highlightColor)
+    }
+    LineLayer(id = "focus-geo-lines", source = source) {
+        filter = !feature.isPoint()
+        this.opacity = const(opacity)
+        color = const(highlightColor)
+        width = const(lineWidth)
+        cap = const(LineCap.Round)
         join = const(LineJoin.Round)
-    )
-    CircleLayer(
-        id = "focus-geo-circle",
-        source = source,
-        filter = feature.isPoint(),
-        opacity = const(opacity),
-        color = const(highlightColor),
-        radius = const(circleRadius),
-    )
+    }
+    CircleLayer(id = "focus-geo-circle", source = source) {
+        filter = feature.isPoint()
+        this.opacity = const(opacity)
+        color = const(highlightColor)
+        radius = const(circleRadius)
+    }
 }

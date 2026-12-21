@@ -15,13 +15,13 @@ import de.westnordost.streetcomplete.util.ktx.toPosition
 import kotlinx.coroutines.delay
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
-import org.maplibre.compose.expressions.dsl.const
-import org.maplibre.compose.expressions.dsl.image
-import org.maplibre.compose.layers.SymbolLayer
-import org.maplibre.compose.sources.GeoJsonData
-import org.maplibre.compose.sources.rememberGeoJsonSource
-import org.maplibre.compose.util.DpPadding
-import org.maplibre.compose.util.MaplibreComposable
+import org.maplibre.compose.MaplibreComposable
+import org.maplibre.compose.camera.DpPadding
+import org.maplibre.compose.expression.dsl.const
+import org.maplibre.compose.expression.dsl.image
+import org.maplibre.compose.layer.SymbolLayer
+import org.maplibre.compose.source.GeoJsonData
+import org.maplibre.compose.source.rememberGeoJsonSource
 import org.maplibre.spatialk.geojson.MultiPoint
 
 /** Displays "selected" pins. Those pins should always be shown on top of pins displayed by
@@ -45,17 +45,16 @@ fun SelectedPinsLayer(icon: DrawableResource, pinPositions: Collection<LatLon>) 
     val geometry = remember(pinPositions) { MultiPoint(pinPositions.map { it.toPosition() }) }
     val source = rememberGeoJsonSource(data = GeoJsonData.Features(geometry))
 
-    SymbolLayer(
-        id = "selected-pins-layer",
-        source = source,
-        iconImage = image(pinPainter(painterResource(icon)), size = DpSize(71.dp, 71.dp)),
-        iconSize = const(pinsSize.value),
+    val pin = pinPainter(painterResource(icon))
+    SymbolLayer(id = "selected-pins-layer", source = source) {
+        iconImage = image(pin, size = DpSize(71.dp, 71.dp))
+        iconSize = const(pinsSize.value)
         iconPadding = const(DpPadding(
             left = 2.5.dp,
             top = -2.5.dp,
             right = 0.dp,
             bottom = -7.dp,
-        )),
-        iconOffset = const(DpOffset((-4.5).dp, (-34.5).dp)),
-    )
+        ))
+        iconOffset = const(DpOffset((-4.5).dp, (-34.5).dp))
+    }
 }

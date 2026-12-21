@@ -27,8 +27,8 @@ import kotlinx.coroutines.sync.withLock
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
 import org.maplibre.compose.map.MapState
-import org.maplibre.compose.map.ResolvedStyleImage
-import org.maplibre.compose.map.StyleLoadState
+import org.maplibre.compose.style.ResolvedStyleImage
+import org.maplibre.compose.style.StyleLoadState
 import kotlin.math.min
 
 @Composable

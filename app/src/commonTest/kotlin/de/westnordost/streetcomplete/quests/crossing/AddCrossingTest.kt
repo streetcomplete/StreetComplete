@@ -1,9 +1,16 @@
 package de.westnordost.streetcomplete.quests.crossing
 
+import de.westnordost.streetcomplete.data.osm.edits.update_tags.StringMapEntryAdd
+import de.westnordost.streetcomplete.data.osm.edits.update_tags.StringMapEntryDelete
 import de.westnordost.streetcomplete.testutils.TestMapDataWithGeometry
 import de.westnordost.streetcomplete.testutils.node
 import de.westnordost.streetcomplete.testutils.p
 import de.westnordost.streetcomplete.testutils.way
+import de.westnordost.streetcomplete.quests.answerApplied
+import de.westnordost.streetcomplete.quests.answerAppliedTo
+import de.westnordost.streetcomplete.quests.crossing.CrossingAnswer.INFORMAL
+import de.westnordost.streetcomplete.quests.crossing.CrossingAnswer.PROHIBITED
+import de.westnordost.streetcomplete.quests.crossing.CrossingAnswer.YES
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
@@ -199,5 +206,25 @@ class AddCrossingTest {
             way(3, nodes = listOf(4, 2, 5), tags = mapOf("highway" to "footway")),
         ))
         assertEquals(0, questType.getApplicableElements(mapData).toList().size)
+    }
+
+    @Test fun `yes answer sets highway crossing and removes crossing tag`() {
+        assertEquals(
+            setOf(
+                StringMapEntryAdd("highway", "crossing"),
+                StringMapEntryDelete("crossing", "informal")
+            ),
+            questType.answerAppliedTo(YES, mapOf("crossing" to "informal"))
+        )
+    }
+
+    @Test fun `prohibited answer sets crossing no and removes highway crossing`() {
+        assertEquals(
+            setOf(
+                StringMapEntryAdd("crossing", "no"),
+                StringMapEntryDelete("highway", "crossing")
+            ),
+            questType.answerAppliedTo(PROHIBITED, mapOf("highway" to "crossing"))
+        )
     }
 }

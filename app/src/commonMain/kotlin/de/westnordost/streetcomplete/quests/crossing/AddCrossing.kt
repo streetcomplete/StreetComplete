@@ -32,6 +32,11 @@ class AddCrossing : OsmElementQuestType<CrossingAnswer> {
           and access !~ private|no
     """.toElementFilterExpression() }
 
+    private val invalidCrossingFilter by lazy { """
+        nodes with
+          highway = crossing and crossing ~ informal|no
+    """.toElementFilterExpression() }
+
     override val changesetComment = "Specify whether there are crossings at intersections of paths and roads"
     override val wikiLink = "Tag:highway=crossing"
     override val icon = Res.drawable.quest_pedestrian
@@ -46,7 +51,7 @@ class AddCrossing : OsmElementQuestType<CrossingAnswer> {
         mapData.filter { it.isCrossing() }.asSequence()
 
     override fun isApplicableTo(element: Element): Boolean? =
-        if (element is Node && element.tags.isEmpty()) null else false
+        if (element is Node && (element.tags.isEmpty() || invalidCrossingFilter.matches(element))) null else false
 
     override fun getApplicableElements(mapData: MapDataWithGeometry): Iterable<Element> {
         val barrierWays = mapData.ways.asSequence()
@@ -68,7 +73,11 @@ class AddCrossing : OsmElementQuestType<CrossingAnswer> {
             crossing.barrierWays.all { it.tags["sidewalk"] in anySidewalk } ||
             crossing.barrierWays.all { it.tags["sidewalk"] !in anySidewalk }
         }
-        return crossings.map { it.node }.filter { it.tags.isEmpty() }
+
+        val invalidCrossings = mapData.nodes.asSequence()
+            .filter { invalidCrossingFilter.matches(it) }
+
+        return crossings.map { it.node }.filter { it.tags.isEmpty()} + invalidCrossings
     }
 
     @Composable
@@ -78,9 +87,18 @@ class AddCrossing : OsmElementQuestType<CrossingAnswer> {
 
     override fun applyAnswerTo(answer: CrossingAnswer, tags: Tags, geometry: ElementGeometry, timestampEdited: Long) {
         when (answer) {
-            YES -> tags["highway"] = "crossing"
-            INFORMAL -> tags["crossing"] = "informal"
-            PROHIBITED -> tags["crossing"] = "no"
+            YES -> {
+                tags.remove("crossing")
+                tags["highway"] = "crossing"
+            }
+            INFORMAL -> {
+                if (tags["highway"] == "crossing") tags.remove("highway")
+                tags["crossing"] = "informal"
+            }
+            PROHIBITED -> {
+                if (tags["highway"] == "crossing") tags.remove("highway")
+                tags["crossing"] = "no"
+            }
         }
     }
 }
