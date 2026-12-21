@@ -50,7 +50,6 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.android.multiplatformLibrary)
     alias(libs.plugins.compose.multiplatform)
-    alias(libs.plugins.maplibre.compose)
     alias(libs.plugins.buildkonfig)
     alias(libs.plugins.mokkery)
     alias(libs.plugins.kotlin.allopen)
@@ -170,7 +169,7 @@ kotlin {
                 implementation(libs.kotlinx.io)
 
                 // location
-                implementation(maplibreCompose.location)
+                implementation(libs.maplibre.location)
 
                 // SQLite
                 implementation(libs.androidx.sqlite)
@@ -224,7 +223,7 @@ kotlin {
                 // UI widgets
 
                 // Map
-                implementation(maplibreCompose.core)
+                implementation(libs.maplibre.compose)
 
                 // non-lazy grid
                 // NOTE: might replace with
@@ -271,6 +270,9 @@ kotlin {
                 // HTTP Client
                 // cio, not android, because of https://youtrack.jetbrains.com/issue/KTOR-9848
                 implementation(libs.ktor.client.cio)
+
+                // map
+                implementation(libs.maplibre.runtime.android)
 
                 // required to @Preview composables in Android Studio
                 runtimeOnly(libs.androidx.compose.uiTooling)

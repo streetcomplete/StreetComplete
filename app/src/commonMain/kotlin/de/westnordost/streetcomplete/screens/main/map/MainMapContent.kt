@@ -38,13 +38,13 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.JsonObject
-import org.maplibre.compose.MaplibreComposable
 import org.maplibre.compose.camera.CameraUpdate
 import org.maplibre.compose.interaction.ClickResult
 import org.maplibre.compose.location.LocationMeasurement
 import org.maplibre.compose.map.LocalMapState
-import org.maplibre.compose.source.GeoJsonData
-import org.maplibre.compose.source.rememberGeoJsonSource
+import org.maplibre.compose.sources.GeoJsonData
+import org.maplibre.compose.sources.rememberGeoJsonSource
+import org.maplibre.compose.util.MaplibreComposable
 import org.maplibre.spatialk.geojson.Feature
 import org.maplibre.spatialk.geojson.FeatureCollection
 import org.maplibre.spatialk.geojson.Geometry
@@ -239,6 +239,12 @@ internal val BASE_STYLE = """
       "name": "Empty",
       "metadata": {},
       "sources": {},
+      "glyphs": "${
+        Res.getUri("files/glyphs/Roboto Regular/0-255.pbf")
+            .replace("Roboto%20Regular", "{fontstack}")
+            .replace("Roboto Regular", "{fontstack}")
+            .replace("0-255", "{range}")
+      }",
       "layers": []
     }
     """.trimIndent()

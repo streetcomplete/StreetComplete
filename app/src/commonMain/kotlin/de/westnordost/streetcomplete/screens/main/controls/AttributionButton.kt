@@ -21,12 +21,12 @@ import de.westnordost.streetcomplete.ui.util.ColorFilterPainter
 import de.westnordost.streetcomplete.ui.util.WithHaloPainter
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
+import org.maplibre.compose.overlay.AttributionLinks
 import org.maplibre.compose.overlay.AttributionStyle
-import org.maplibre.compose.overlay.BasicAttributionLinks
-import org.maplibre.compose.overlay.BasicExpandingAttributionButton
+import org.maplibre.compose.overlay.ExpandingAttributionButton
 
 /** Info button from which the map attribution is expanded. It collapses when the user interacts
- *  with the map. This is [BasicExpandingAttributionButton] with the colors, typography and widgets of
+ *  with the map. This is [ExpandingAttributionButton] with the colors, typography and widgets of
  *  the Material theme. */
 @Composable
 fun AttributionButton(
@@ -36,7 +36,7 @@ fun AttributionButton(
     val color = MaterialTheme.colors.surface
     val contentColor = contentColorFor(color)
     val textStyle = MaterialTheme.typography.body2.copy(color = contentColor)
-    BasicExpandingAttributionButton(
+    ExpandingAttributionButton(
         modifier = modifier,
         contentAlignment = contentAlignment,
         toggleButton = { onClick ->
@@ -54,7 +54,7 @@ fun AttributionButton(
             }
         },
         expandedContent = { attributions, style ->
-            BasicAttributionLinks(
+            AttributionLinks(
                 attributions,
                 textStyle = style,
                 linkStyles = TextLinkStyles(),

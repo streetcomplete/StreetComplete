@@ -12,15 +12,15 @@ import de.westnordost.streetcomplete.util.ktx.toPosition
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.jetbrains.compose.resources.painterResource
-import org.maplibre.compose.MaplibreComposable
-import org.maplibre.compose.expression.dsl.const
-import org.maplibre.compose.expression.dsl.image
-import org.maplibre.compose.expression.dsl.interpolate
-import org.maplibre.compose.expression.dsl.linear
-import org.maplibre.compose.expression.dsl.zoom
-import org.maplibre.compose.layer.FillLayer
-import org.maplibre.compose.source.GeoJsonData
-import org.maplibre.compose.source.rememberGeoJsonSource
+import org.maplibre.compose.expressions.dsl.const
+import org.maplibre.compose.expressions.dsl.image
+import org.maplibre.compose.expressions.dsl.interpolate
+import org.maplibre.compose.expressions.dsl.linear
+import org.maplibre.compose.expressions.dsl.zoom
+import org.maplibre.compose.layers.FillLayer
+import org.maplibre.compose.sources.GeoJsonData
+import org.maplibre.compose.sources.rememberGeoJsonSource
+import org.maplibre.compose.util.MaplibreComposable
 import org.maplibre.spatialk.geojson.Polygon
 
 /** Displays which areas have (not) been downloaded. Adds a hatching to the whole world except the
@@ -32,18 +32,18 @@ fun DownloadedAreaLayer(tiles: Collection<TilePos>) {
     }
     val source = rememberGeoJsonSource(data = GeoJsonData.Features(polygon))
 
-    val hatching = painterResource(Res.drawable.downloaded_area_hatching)
-    FillLayer(id = "downloaded-area", source = source) {
-        // Fade out before globe zoom, where Mercator fill patterns spiral into the poles
-        minZoom = 12f
+    FillLayer(
+        id = "downloaded-area",
+        source = source,
+        minZoom = 12f,
         opacity = interpolate(
             linear(),
             zoom(),
             12 to const(0f),
             13 to const(0.6f),
-        )
-        pattern = image(hatching)
-    }
+        ),
+        pattern = image(painterResource(Res.drawable.downloaded_area_hatching)),
+    )
 }
 
 /** convert the given tile positions into a polygon that spans the whole world but has holes at
