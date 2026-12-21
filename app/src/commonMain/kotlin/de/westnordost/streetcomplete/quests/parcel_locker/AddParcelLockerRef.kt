@@ -13,7 +13,6 @@ import de.westnordost.streetcomplete.resources.*
 class AddParcelLockerRef : OsmFilterQuestType<String>() {
 
     data class ParcelStationOperator(
-        val key: String,
         val valueFilter: Regex,
         val filters: List<Pair<String, String>>,
         val allowLetters : Boolean = false
@@ -21,7 +20,6 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
 
     val operators = listOf(
         ParcelStationOperator( // International
-            key = "name",
             valueFilter = Regex(""".*[^0-9].*"""), // At least one non-numeric character
             filters = listOf(
                 Pair("brand", "Amazon Locker"),
@@ -31,7 +29,6 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
             allowLetters = true
         ),
         ParcelStationOperator( // Germany
-            key = "ref",
             valueFilter = Regex("""^[1-9][0-9]{2}$"""), // 3-digit number
             filters = listOf(
                 Pair("brand", "DHL Packstation"),
@@ -41,7 +38,6 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
             )
         ),
         ParcelStationOperator( // Denmark
-            key = "ref",
             valueFilter = Regex("""^[0-9]{3,4}$"""), // 3 to 4-digit number
             filters = listOf(
                 Pair("brand", "Pakkeboksen"),
@@ -51,7 +47,6 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
             )
         ),
         ParcelStationOperator( // Luxembourg
-            key = "ref",
             valueFilter = Regex("""^0[0-9]{3}$"""), // 4-digit number with leading 0
             filters = listOf(
                 Pair("brand", "PackUp"),
@@ -60,7 +55,6 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
             )
         ),
         ParcelStationOperator( // Ukraine
-            key = "ref",
             valueFilter = Regex("""^[0-9]{1,5}$"""), // 1 to 5-digit number
             filters = listOf(
                 Pair("brand", "Нова Пошта"),
@@ -69,7 +63,6 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
             )
         ),
         ParcelStationOperator( // Bulgaria
-            key = "ref",
             valueFilter = Regex("""^[1-9][0-9]{3}$"""), // 4-digit number
             filters = listOf(
                 Pair("brand", "Speedy"),
@@ -91,7 +84,7 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
             ${operators.flatMap { it.filters }.joinToString(" or ") { "${it.first} = \"${it.second}\"" }}
           )
     """
-    override val changesetComment = "Determine emergency access point refs"
+    override val changesetComment = "Determine parcel locker refs"
     override val wikiLink = "Key:ref"
     override val icon = Res.drawable.quest_parcel_locker_id
     override val title = Res.string.quest_parcel_locker_title
@@ -103,7 +96,6 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
     }
 
     override fun applyAnswerTo(answer: String, tags: Tags, geometry: ElementGeometry, timestampEdited: Long) {
-        val operator = getOperator(tags)
-        tags[operator?.key ?: "ref"] = answer
+        tags["ref"] = answer
     }
 }
