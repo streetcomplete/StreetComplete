@@ -1,8 +1,6 @@
 package de.westnordost.streetcomplete.quests.drinking_water_type
 
 import de.westnordost.streetcomplete.osm.Tags
-import de.westnordost.streetcomplete.osm.hasCheckDate
-import de.westnordost.streetcomplete.osm.updateCheckDate
 import de.westnordost.streetcomplete.quests.drinking_water_type.DrinkingWaterType.*
 import kotlinx.serialization.Serializable
 
@@ -38,7 +36,6 @@ fun DrinkingWaterType.applyTo(tags: Tags) {
             if (tags["disused:amenity"] != "drinking_water") {
                 tags["disused:amenity"] = "drinking_water"
             }
-            tags.updateCheckDate()
         }
     }
 
@@ -48,6 +45,5 @@ fun DrinkingWaterType.applyTo(tags: Tags) {
         if (tags["amenity"] != "drinking_water") {
             tags["amenity"] = "drinking_water"
         }
-        tags.updateCheckDate()
     }
 }
