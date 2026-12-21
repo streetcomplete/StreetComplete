@@ -1,0 +1,62 @@
+// Optional cross-platform staging for a Linux Flatpak; run with -I, see README.md.
+gradle.projectsEvaluated {
+    def desktop = rootProject.findProject(':desktopApp')
+    if (desktop == null) return
+
+    def arch = desktop.findProperty('flatpakArch') ?: 'arm64'
+    if (!(arch in ['arm64', 'x64'])) {
+        throw new GradleException('flatpakArch must be arm64 or x64')
+    }
+    def flatpakArch = arch == 'arm64' ? 'aarch64' : 'x86_64'
+    def catalog = desktop.extensions.getByType(org.gradle.api.artifacts.VersionCatalogsExtension).named('libs')
+    def runtime = desktop.configurations.runtimeClasspath
+    def targetPlatform = "linux-$arch"
+    def mapRuntime = "maplibre-compose-runtime-$targetPlatform"
+
+    // Compilation runs on the host, but the staged native libraries must match Linux.
+    ['macos-arm64', 'macos-x64', 'windows-arm64', 'windows-x64', 'linux-arm64', 'linux-x64'].each { platform ->
+        if (platform != targetPlatform) {
+            runtime.exclude(group: 'org.jetbrains.skiko', module: "skiko-awt-runtime-$platform")
+            runtime.exclude(group: 'org.maplibre.compose', module: "maplibre-compose-runtime-$platform")
+        }
+    }
+    desktop.dependencies.add('runtimeOnly', "org.jetbrains.compose.desktop:desktop-jvm-$targetPlatform:${catalog.findVersion('compose').get()}")
+    desktop.dependencies.add('runtimeOnly', "org.maplibre.compose:$mapRuntime:${catalog.findVersion('maplibre').get()}")
+
+    desktop.tasks.register('stageFlatpak') {
+        group = 'distribution'
+        description = 'Stages the Linux Flatpak files, excluding the separately supplied Java runtime.'
+        dependsOn(desktop.tasks.named('jar'), runtime)
+        doLast {
+            def outDir = desktop.layout.buildDirectory.dir('flatpak/app').get().asFile
+            // Clean staged outputs while preserving any separately placed files/jre directory.
+            desktop.delete(
+                new File(outDir, 'metadata'),
+                new File(outDir, 'files/bin'),
+                new File(outDir, 'files/lib'),
+                new File(outDir, 'files/share'),
+            )
+            desktop.copy {
+                into(outDir)
+                from(desktop.file('flatpak/files')) {
+                    into('files')
+                    filesMatching('bin/*') {
+                        permissions { unix('0755') }
+                    }
+                }
+                from(desktop.file('flatpak/metadata.in')) {
+                    rename { 'metadata' }
+                    filter { line -> line.replace('@ARCH@', flatpakArch) }
+                }
+                from(desktop.tasks.named('jar')) { into('files/lib/app') }
+                runtime.resolvedConfiguration.resolvedArtifacts.each { artifact ->
+                    from(artifact.file) { into("files/lib/${artifact.moduleVersion.id.group}") }
+                }
+                from(rootProject.file('metadata/en/images/icon.png')) {
+                    into('files/share/icons/hicolor/192x192/apps')
+                    rename { 'de.westnordost.streetcomplete.desktop.png' }
+                }
+            }
+        }
+    }
+}
