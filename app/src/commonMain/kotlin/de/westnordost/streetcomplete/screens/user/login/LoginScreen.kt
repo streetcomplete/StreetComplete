@@ -121,8 +121,6 @@ fun LoginScreen(
             }
 
             // handle error response
-            // TODO desktop: load errors aren't reported on desktop, so this is never triggered
-            //      there, see https://github.com/NucleusFramework/ComposeNativeWebview/issues/69
             LaunchedEffect(webViewState.errorsForCurrentRequest) {
                 val error = webViewState.errorsForCurrentRequest.firstOrNull()
                 if (error != null) {
@@ -143,9 +141,6 @@ fun LoginScreen(
                 if (webViewState.loadingState is LoadingState.Loading) {
                     LinearProgressIndicator(Modifier.fillMaxWidth())
                 }
-                // TODO desktop: on macOS, edit shortcuts like ⌘V don't work in the web view, so a
-                //      password can't be pasted, see
-                //      https://github.com/NucleusFramework/ComposeNativeWebview/issues/68
                 WebView(
                     state = webViewState,
                     modifier = Modifier.fillMaxSize(),
