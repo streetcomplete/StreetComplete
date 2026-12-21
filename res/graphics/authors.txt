@@ -446,7 +446,7 @@ quest/
     no_bicycles.svg
     no_cars.svg                      based on car.svg - modified from Twemoji: U+1F698 by Tobias Zwick, negation circle added by Flo Edelmann
     no_cow.svg                       modified from EmojiOne 2: U+1F404 (via cow.svg)
-    no_pedestrians.svg
+    no_pedestrians.svgf
     note_create.svg
     notes.svg
     oneway.svg
@@ -457,6 +457,7 @@ quest/
     parcel_locker_brand.svg          Arthur-GYT, parts from Google Noto Color Emoji: U+1F4E6
     parcel_locker_deposit.svg        Arthur-GYT, parts from Google Noto Color Emoji: U+1F4E6
     parcel_locker_pickup.svg         Arthur-GYT, parts from Google Noto Color Emoji: U+1F4E6
+    parcel_locker_id.svg             modifed from parcel_locker_deposit.svg and fire_hydrant_ref.svg by paulklie
     parking.svg
     parking_access.svg               parts taken from EmojiOne 2: U+1F511
     parking_fee.svg                  parts taken from EmojiOne 2: U+1F4B8

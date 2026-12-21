@@ -15,7 +15,8 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
     data class ParcelStationOperator(
         val key: String,
         val valueFilter: Regex,
-        val filters: List<Pair<String, String>>
+        val filters: List<Pair<String, String>>,
+        val allowLetters : Boolean = false
     )
 
     val operators = listOf(
@@ -26,7 +27,8 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
                 Pair("brand", "Amazon Locker"),
                 Pair("brand:wikidata", "Q16974764"),
                 Pair("operator", "Amazon")
-            )
+            ),
+            allowLetters = true
         ),
         ParcelStationOperator( // Germany
             key = "ref",
@@ -91,7 +93,7 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
     """
     override val changesetComment = "Determine emergency access point refs"
     override val wikiLink = "Key:ref"
-    override val icon = Res.drawable.quest_mail_ref
+    override val icon = Res.drawable.quest_parcel_locker_id
     override val title = Res.string.quest_parcel_locker_title
     override val achievements = listOf(EditTypeAchievement.POSTMAN)
 
