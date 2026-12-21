@@ -2,30 +2,30 @@ package de.westnordost.streetcomplete.screens.main.map
 
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.TextUnit
-import org.maplibre.compose.expression.Expression
-import org.maplibre.compose.expression.dsl.Feature
-import org.maplibre.compose.expression.dsl.all
-import org.maplibre.compose.expression.dsl.any
-import org.maplibre.compose.expression.dsl.branch
-import org.maplibre.compose.expression.dsl.case
-import org.maplibre.compose.expression.dsl.coalesce
-import org.maplibre.compose.expression.dsl.const
-import org.maplibre.compose.expression.dsl.contains
-import org.maplibre.compose.expression.dsl.convertToBoolean
-import org.maplibre.compose.expression.dsl.convertToNumber
-import org.maplibre.compose.expression.dsl.convertToString
-import org.maplibre.compose.expression.dsl.div
-import org.maplibre.compose.expression.dsl.dp
-import org.maplibre.compose.expression.dsl.eq
-import org.maplibre.compose.expression.dsl.exponential
-import org.maplibre.compose.expression.dsl.interpolate
-import org.maplibre.compose.expression.dsl.neq
-import org.maplibre.compose.expression.dsl.plus
-import org.maplibre.compose.expression.dsl.times
-import org.maplibre.compose.expression.dsl.zoom
-import org.maplibre.compose.expression.value.GeometryType
-import org.maplibre.compose.expression.value.NumberValue
-import org.maplibre.compose.expression.value.StringValue
+import org.maplibre.compose.expressions.ast.Expression
+import org.maplibre.compose.expressions.dsl.Feature
+import org.maplibre.compose.expressions.dsl.all
+import org.maplibre.compose.expressions.dsl.any
+import org.maplibre.compose.expressions.dsl.coalesce
+import org.maplibre.compose.expressions.dsl.condition
+import org.maplibre.compose.expressions.dsl.const
+import org.maplibre.compose.expressions.dsl.contains
+import org.maplibre.compose.expressions.dsl.convertToBoolean
+import org.maplibre.compose.expressions.dsl.convertToNumber
+import org.maplibre.compose.expressions.dsl.convertToString
+import org.maplibre.compose.expressions.dsl.div
+import org.maplibre.compose.expressions.dsl.dp
+import org.maplibre.compose.expressions.dsl.eq
+import org.maplibre.compose.expressions.dsl.exponential
+import org.maplibre.compose.expressions.dsl.interpolate
+import org.maplibre.compose.expressions.dsl.neq
+import org.maplibre.compose.expressions.dsl.plus
+import org.maplibre.compose.expressions.dsl.switch
+import org.maplibre.compose.expressions.dsl.times
+import org.maplibre.compose.expressions.dsl.zoom
+import org.maplibre.compose.expressions.value.GeometryType
+import org.maplibre.compose.expressions.value.NumberValue
+import org.maplibre.compose.expressions.value.StringValue
 import kotlin.jvm.JvmName
 import kotlin.math.PI
 import kotlin.math.cos
@@ -93,9 +93,9 @@ fun Feature.localizedName(
     val getLocalizedName = if (localizedNameKeys.isEmpty()) const("") else
         coalesce(*localizedNameKeys.map { get(it) }.toTypedArray()).convertToString()
     val getName = get(nameKey).convertToString()
-    return case(
+    return switch(
         // localized name set and different as main name -> show both
-        branch(
+        condition(
             test = all(getLocalizedName.convertToBoolean(), getName neq getLocalizedName),
             output = getName + const("\n") + getLocalizedName
         ),

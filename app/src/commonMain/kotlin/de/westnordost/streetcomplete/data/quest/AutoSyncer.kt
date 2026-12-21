@@ -122,7 +122,7 @@ class AutoSyncer(
             }
             locationProvider.updates(request).collect { locationEvent ->
                 if (locationEvent is LocationEvent.Update) {
-                    (val position, val accuracy = horizontalAccuracy) = locationEvent.measurement
+                    val (position, accuracy) = locationEvent.measurement
                     if (accuracy == null || accuracy < 300.meters) {
                         pos = LatLon(position.latitude, position.longitude)
                         triggerAutoDownload()
