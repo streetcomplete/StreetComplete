@@ -1,4 +1,4 @@
-package de.westnordost.streetcomplete.quests.parcel_locker_brand
+package de.westnordost.streetcomplete.quests.parcel_locker
 
 import androidx.compose.runtime.Composable
 import de.westnordost.streetcomplete.data.meta.CountryInfo
