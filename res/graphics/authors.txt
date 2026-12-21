@@ -13,7 +13,7 @@ achievement/
     achievement_frame.svg       Sanja Dimitrijevic, License: CC-BY-SA 4.0
     bicyclist.svg               Sanja Dimitrijevic, License: CC-BY-SA 4.0
     blind.svg                   Judith Gastell, License: CC-BY-SA 4.0
-    building.svg                Judith Gastell, License: CC-BY-SA 4.0
+    building.svg                Judith Gastell, License: CC-BY-SA 4.0.
     car.svg                     Sanja Dimitrijevic, License: CC-BY-SA 4.0
     citizen.svg                 Judith Gastell, License: CC-BY-SA 4.0
     first_edit.svg              mashup with https://github.com/openstreetmap/openstreetmap-website/blob/master/app/assets/images/sign-up-illustration.svg
@@ -446,7 +446,7 @@ quest/
     no_bicycles.svg
     no_cars.svg                      based on car.svg - modified from Twemoji: U+1F698 by Tobias Zwick, negation circle added by Flo Edelmann
     no_cow.svg                       modified from EmojiOne 2: U+1F404 (via cow.svg)
-    no_pedestrians.svgf
+    no_pedestrians.svg
     note_create.svg
     notes.svg
     oneway.svg
