@@ -9,6 +9,7 @@ import de.westnordost.streetcomplete.data.osm.osmquests.QuestAction
 import de.westnordost.streetcomplete.data.user.achievements.EditTypeAchievement
 import de.westnordost.streetcomplete.osm.Tags
 import de.westnordost.streetcomplete.resources.*
+import org.jetbrains.compose.resources.stringResource
 
 class AddParcelLockerRef : OsmFilterQuestType<String>() {
 
@@ -92,7 +93,17 @@ class AddParcelLockerRef : OsmFilterQuestType<String>() {
 
     @Composable
     override fun Form(on: (QuestAction<String>) -> Unit, element: Element, geometry: ElementGeometry, countryInfo: CountryInfo) {
-        AddParcelLockerRefForm(on, getOperator(element.tags))
+        AddParcelLockerRefForm(
+            on,
+            getOperator(element.tags),
+            title = stringResource(
+                if (getOperator(element.tags)?.allowLetters ?: true) {
+                    Res.string.quest_parcel_locker_title
+                } else {
+                    Res.string.quest_genericRef_title
+                }
+            ),
+        )
     }
 
     override fun applyAnswerTo(answer: String, tags: Tags, geometry: ElementGeometry, timestampEdited: Long) {

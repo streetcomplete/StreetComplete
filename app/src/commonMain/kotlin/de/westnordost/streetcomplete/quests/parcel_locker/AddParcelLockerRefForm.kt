@@ -12,13 +12,16 @@ import androidx.compose.ui.text.input.KeyboardType
 import de.westnordost.streetcomplete.data.osm.osmquests.Answer
 import de.westnordost.streetcomplete.data.osm.osmquests.QuestAction
 import de.westnordost.streetcomplete.quests.parcel_locker.AddParcelLockerRef.ParcelStationOperator
+import de.westnordost.streetcomplete.ui.common.quest.LocalQuestType
 import de.westnordost.streetcomplete.ui.common.quest.QuestForm
 import de.westnordost.streetcomplete.ui.theme.extraLargeInput
+import org.jetbrains.compose.resources.stringResource
 
 @Composable
 fun AddParcelLockerRefForm(
     on: (QuestAction<String>) -> Unit,
     operator: ParcelStationOperator?,
+    title: String
 ) {
     var ref by rememberSaveable { mutableStateOf("") }
 
@@ -26,6 +29,7 @@ fun AddParcelLockerRefForm(
         on = on,
         isComplete = ref.isNotBlank() && (operator?.valueFilter?.matches(ref) ?: true),
         onClickOk = { on(Answer(ref))},
+        title = title
     ) {
         TextField(
             value = ref,
