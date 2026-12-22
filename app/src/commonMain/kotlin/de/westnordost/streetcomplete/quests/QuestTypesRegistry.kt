@@ -130,7 +130,7 @@ import de.westnordost.streetcomplete.quests.oneway.AddOnewayAerialway
 import de.westnordost.streetcomplete.quests.opening_hours.AddOpeningHours
 import de.westnordost.streetcomplete.quests.opening_hours_signed.CheckOpeningHoursSigned
 import de.westnordost.streetcomplete.quests.orchard_produce.AddOrchardProduce
-import de.westnordost.streetcomplete.quests.parcel_locker_brand.AddParcelLockerBrand
+import de.westnordost.streetcomplete.quests.parcel_locker.AddParcelLockerBrand
 import de.westnordost.streetcomplete.quests.parking_access.AddBikeParkingAccess
 import de.westnordost.streetcomplete.quests.parking_access.AddParkingAccess
 import de.westnordost.streetcomplete.quests.parking_fee.AddBikeParkingFee
@@ -185,6 +185,7 @@ import de.westnordost.streetcomplete.quests.tactile_paving.AddTactilePavingKerb
 import de.westnordost.streetcomplete.quests.tactile_paving.AddTactilePavingSteps
 import de.westnordost.streetcomplete.quests.toilet_availability.AddToiletAvailability
 import de.westnordost.streetcomplete.quests.fee.AddToiletsFee
+import de.westnordost.streetcomplete.quests.parcel_locker.AddParcelLockerRef
 import de.westnordost.streetcomplete.quests.tourism_information.AddInformationToTourism
 import de.westnordost.streetcomplete.quests.tracktype.AddTracktype
 import de.westnordost.streetcomplete.quests.traffic_calming_type.AddTrafficCalmingType
@@ -404,6 +405,7 @@ fun questTypeRegistry(
     167 to AddParcelLockerBrand(),
     // 168 to AddParcelLockerPickup(), - removed in https://github.com/streetcomplete/StreetComplete/commit/bc8fc7907912c507742bdc4f17dcca03ddd49376
     // 169 to AddParcelLockerMailIn(), - removed in https://github.com/streetcomplete/StreetComplete/commit/bc8fc7907912c507742bdc4f17dcca03ddd49376
+    208 to AddParcelLockerRef(),
 
     // address: usually only visible when just in front + sometimes requires to take "other answer"
     75 to AddHousenumber(getCountryInfoByLocation),
