@@ -185,6 +185,7 @@ import de.westnordost.streetcomplete.quests.tactile_paving.AddTactilePavingKerb
 import de.westnordost.streetcomplete.quests.tactile_paving.AddTactilePavingSteps
 import de.westnordost.streetcomplete.quests.toilet_availability.AddToiletAvailability
 import de.westnordost.streetcomplete.quests.fee.AddToiletsFee
+import de.westnordost.streetcomplete.quests.tactile_paving.AddTactilePavingRailwayCrossing
 import de.westnordost.streetcomplete.quests.tourism_information.AddInformationToTourism
 import de.westnordost.streetcomplete.quests.tracktype.AddTracktype
 import de.westnordost.streetcomplete.quests.traffic_calming_type.AddTrafficCalmingType
@@ -329,6 +330,7 @@ fun questTypeRegistry(
     39 to AddCrossingIsland(), // can be done at a glance
     // 40 AddCrossingType(), - removed in https://github.com/streetcomplete/StreetComplete/pull/5471
     163 to AddCrossingMarkings(),
+    209 to AddTactilePavingRailwayCrossing(),
     41 to AddTactilePavingCrosswalk(),
     159 to AddCrossingKerbHeight(),
     44 to AddTrafficSignalsVibration(), // should be asked before question for sound, see #6890
