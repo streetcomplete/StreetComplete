@@ -19,8 +19,9 @@ import kotlin.coroutines.cancellation.CancellationException
 
 class MapLibreMapTilesDownloader(
     private val storage: OfflineStorage,
-    private val pixelRatio: Float,
+    private val getPixelRatio: () -> Float,
 ) : MapTilesDownloader {
+    constructor(storage: OfflineStorage, pixelRatio: Float) : this(storage, { pixelRatio })
 
     override suspend fun download(bbox: BoundingBox) {
         var pack: OfflinePack? = null
@@ -31,7 +32,7 @@ class MapLibreMapTilesDownloader(
                     styleUrl = Res.getUri("files/map-download-style.json"),
                     bounds = bbox.toGeoJsonBoundingBox(),
                     maxZoom = MapTiles.MAX_ZOOM.toDouble(),
-                    pixelRatio = pixelRatio,
+                    pixelRatio = getPixelRatio(),
                 ),
                 // store timestamp as metadata for deleting areas older than X
                 metadata = nowAsEpochMilliseconds().toString().encodeToByteArray(),
