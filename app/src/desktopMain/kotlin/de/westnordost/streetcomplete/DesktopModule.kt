@@ -38,13 +38,12 @@ import kotlinx.io.files.Path
 import org.koin.core.qualifier.named
 import org.koin.dsl.module
 import org.koin.dsl.onClose
-import org.maplibre.compose.ExperimentalMaplibreComposeApi
 import org.maplibre.compose.location.LocationProvider
 import org.maplibre.compose.location.createDefaultLocationProvider
-import org.maplibre.compose.location.LocationPuckPlugin
 import org.maplibre.compose.map.MapRuntime
 import org.maplibre.compose.map.createMapRuntime
 import org.maplibre.compose.offline.offlineStorage
+import org.maplibre.compose.util.ExperimentalMaplibreComposeApi
 import java.awt.GraphicsEnvironment
 import java.util.prefs.Preferences
 
@@ -125,10 +124,7 @@ val desktopModule = module {
 
     single<MapRuntime> {
         @OptIn(ExperimentalMaplibreComposeApi::class)
-        createMapRuntime {
-            cacheFile = Path(FileKit.filesDir.path, "maplibre-cache.db")
-            plugins += LocationPuckPlugin
-        }
+        createMapRuntime { cacheFile = Path(FileKit.filesDir.path, "maplibre-cache.db") }
     } onClose { it?.close() }
 
     factory<MapTilesDownloader> {
