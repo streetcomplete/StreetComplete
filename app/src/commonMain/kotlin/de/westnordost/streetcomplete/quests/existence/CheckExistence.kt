@@ -53,7 +53,7 @@ private val RESURVEY_FILTER_BY_YEARS = listOf(
         amenity ~ bench|lounger|waste_basket|toilets|shower|drinking_water|baby_hatch|luggage_locker|water_point|water_tap|sanitary_dump_station|charging_station
         or amenity = recycling and recycling_type = container
         or man_made = planter
-        or water_way ~ sanitary_dump_station|water_point|fuel
+        or waterway ~ sanitary_dump_station|water_point|fuel
     """,
     // bicycle parkings, motorcycle parkings have capacity quests asked every few years already, so
     // if it's gone now, it will be noticed that way. But some users disable this quests as spammy
