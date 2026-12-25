@@ -1735,6 +1735,7 @@
     <string name="quest_surface_value_acrylic">Synthetic resin</string>
 
     <string name="quest_tactilePaving_title_crosswalk">Is there tactile paving at the kerbs on both ends of this crosswalk?</string>
+    <string name="quest_tactilePaving_title_railway">Is there tactile paving on both ends of this railway crossing?</string>
     <string name="quest_tactilePaving_incorrect">Only on one side</string>
     <string name="quest_tactilePaving_title_steps">Is there tactile paving at the top and bottom of these steps?</string>
     <string name="quest_tactilePaving_steps_top">Only at the top</string>
