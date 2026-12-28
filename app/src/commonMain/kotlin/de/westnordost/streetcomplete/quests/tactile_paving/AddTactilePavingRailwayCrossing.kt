@@ -27,7 +27,7 @@ class AddTactilePavingRailwayCrossing : OsmElementQuestType<TactilePavingCrosswa
     private val crossingFilter by lazy { """
         nodes with
           (
-            railway = crossing
+            railway ~ crossing|tram_crossing
             and foot != no
           )
           and (
