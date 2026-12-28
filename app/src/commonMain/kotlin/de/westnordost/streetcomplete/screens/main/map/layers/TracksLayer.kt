@@ -18,14 +18,14 @@ import de.westnordost.streetcomplete.util.ktx.toPosition
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.jetbrains.compose.resources.painterResource
-import org.maplibre.compose.MaplibreComposable
-import org.maplibre.compose.expression.dsl.const
-import org.maplibre.compose.expression.dsl.image
-import org.maplibre.compose.expression.value.LineCap
-import org.maplibre.compose.layer.LineLayer
-import org.maplibre.compose.source.GeoJsonData
-import org.maplibre.compose.source.VectorSource
-import org.maplibre.compose.source.rememberGeoJsonSource
+import org.maplibre.compose.expressions.dsl.const
+import org.maplibre.compose.expressions.dsl.image
+import org.maplibre.compose.expressions.value.LineCap
+import org.maplibre.compose.layers.LineLayer
+import org.maplibre.compose.sources.GeoJsonData
+import org.maplibre.compose.sources.VectorSource
+import org.maplibre.compose.sources.rememberGeoJsonSource
+import org.maplibre.compose.util.MaplibreComposable
 import org.maplibre.spatialk.geojson.Geometry
 import org.maplibre.spatialk.geojson.GeometryCollection
 import org.maplibre.spatialk.geojson.LineString
@@ -126,15 +126,16 @@ private fun TracksLayerApril1st(
     isRecording: Boolean,
     opacity: Float,
 ) {
-    val nyan = painterResource(
-        if (isRecording) Res.drawable.track_nyan_record
-        else Res.drawable.track_nyan
+    LineLayer(
+        id = id,
+        source = source,
+        opacity = const(opacity),
+        width = const(26.dp),
+        pattern = image(painterResource(
+            if (isRecording) Res.drawable.track_nyan_record
+            else Res.drawable.track_nyan
+        )),
     )
-    LineLayer(id = id, source = source) {
-        this.opacity = const(opacity)
-        width = const(26.dp)
-        pattern = image(nyan)
-    }
 }
 
 @MaplibreComposable @Composable
@@ -144,13 +145,15 @@ private fun TracksLayerDefault(
     isRecording: Boolean,
     opacity: Float,
 ) {
-    LineLayer(id = id, source = source) {
-        this.opacity = const(opacity)
-        cap = const(LineCap.Round)
-        dasharray = const(listOf(0, 2))
-        width = const(6.dp)
-        color = const(if (isRecording) Color.Recording else Color.Location)
-    }
+    LineLayer(
+        id = id,
+        source = source,
+        opacity = const(opacity),
+        cap = const(LineCap.Round),
+        dasharray = const(listOf(0, 2)),
+        width = const(6.dp),
+        color = const(if (isRecording) Color.Recording else Color.Location),
+    )
 }
 
 private val EMPTY_GEOMETRY: Geometry = GeometryCollection(emptyList())

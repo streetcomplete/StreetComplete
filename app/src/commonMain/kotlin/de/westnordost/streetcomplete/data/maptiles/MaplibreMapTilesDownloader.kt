@@ -51,6 +51,8 @@ class MapLibreMapTilesDownloader(
                 }
                 is DownloadProgress.Error ->
                     Log.w(TAG, "Offline download failed (${finalState.reason}): ${finalState.message}")
+                is DownloadProgress.TileLimitExceeded ->
+                    Log.w(TAG, "Offline tile limit ${finalState.limit} was exceeded")
                 else -> Unit // not a finished state
             }
         } catch (error: Exception) {
@@ -110,6 +112,7 @@ private suspend fun OfflineStorage.awaitPacks(): Set<OfflinePack> =
 private val DownloadProgress.isFinished: Boolean get() = when (this) {
     is DownloadProgress.Healthy -> status == DownloadStatus.Complete
     is DownloadProgress.Error,
+    is DownloadProgress.TileLimitExceeded,
     is DownloadProgress.Deleted -> true
     else -> false
 }

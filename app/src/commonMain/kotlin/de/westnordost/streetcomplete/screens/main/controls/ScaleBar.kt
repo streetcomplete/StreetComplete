@@ -9,7 +9,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import org.maplibre.compose.overlay.BasicScaleBar
+import org.maplibre.compose.overlay.ScaleBar
 import org.maplibre.compose.overlay.ScaleBarDefaults
 import org.maplibre.compose.overlay.ScaleBarMeasures
 
@@ -19,7 +19,7 @@ import org.maplibre.compose.overlay.ScaleBarMeasures
  *
  * @param metersPerDp how many meters are displayed in one device independent pixel (dp), i.e. the
  *   scale. See
- *   [Viewport.metersPerDpAtCenter][org.maplibre.compose.camera.Viewport.metersPerDpAtCenter]
+ *   [Viewport.metersPerDpAtTarget][org.maplibre.compose.camera.Viewport.metersPerDpAtTarget]
  * @param modifier the [Modifier] to be applied to this layout node
  * @param measures which measures to show on the scale bar. The default follows the system settings,
  *   or otherwise the user's locale.
@@ -43,7 +43,7 @@ fun ScaleBar(
     textStyle: TextStyle = MaterialTheme.typography.caption,
     alignment: Alignment.Horizontal = Alignment.Start,
 ) {
-    BasicScaleBar(
+    ScaleBar(
         metersPerDp = metersPerDp,
         modifier = modifier,
         measures = measures,
