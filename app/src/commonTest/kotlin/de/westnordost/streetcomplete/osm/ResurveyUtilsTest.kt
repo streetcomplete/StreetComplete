@@ -3,6 +3,8 @@ package de.westnordost.streetcomplete.osm
 import de.westnordost.streetcomplete.data.osm.edits.update_tags.StringMapEntryAdd
 import de.westnordost.streetcomplete.data.osm.edits.update_tags.StringMapEntryDelete
 import de.westnordost.streetcomplete.data.osm.edits.update_tags.StringMapEntryModify
+import de.westnordost.streetcomplete.data.osm.mapdata.LatLon
+import de.westnordost.streetcomplete.data.osm.mapdata.Node
 import de.westnordost.streetcomplete.util.ktx.containsExactlyInAnyOrder
 import kotlinx.datetime.LocalDate
 import kotlin.test.Test
@@ -11,6 +13,26 @@ import kotlin.test.assertFalse
 import kotlin.test.assertTrue
 
 class ResurveyUtilsTest {
+    @Test fun `updateCheckDateForExistence updates some things and places only`() {
+        val elements = listOf(
+            Node(1, LatLon(0.0, 0.0), mapOf("amenity" to "telephone")) to true,
+            Node(2, LatLon(0.0, 0.0), mapOf("shop" to "supermarket")) to true,
+            Node(3, LatLon(0.0, 0.0), mapOf("natural" to "tree")) to false,
+        )
+
+        for ((element, shouldUpdate) in elements) {
+            val tags = Tags(element.tags)
+            element.updateCheckDateForExistence(tags)
+
+            val changes = tags.create().changes
+            if (shouldUpdate) {
+                assertEquals(setOf(StringMapEntryAdd("check_date", nowAsCheckDateString())), changes)
+            } else {
+                assertTrue(changes.isEmpty())
+            }
+        }
+    }
+
     @Test fun toCheckDateString() {
         assertEquals("2007-12-08", LocalDate(2007, 12, 8).toCheckDateString())
     }
@@ -74,19 +96,6 @@ class ResurveyUtilsTest {
         assertEquals(setOf(
             StringMapEntryModify("key", "value", "value"),
             StringMapEntryModify("check_date:key", "2000-11-11", nowAsCheckDateString())
-        ), changes)
-    }
-
-    @Test fun `updateWithCheckDate updates general check date`() {
-        val builder = Tags(mapOf("key" to "value", "survey:date" to "1999-01-01"))
-        builder.updateWithCheckDate("key", "value")
-        val changes = builder.create().changes
-
-        assertEquals(setOf(
-            StringMapEntryModify("key", "value", "value"),
-            StringMapEntryAdd("check_date:key", nowAsCheckDateString()),
-            StringMapEntryDelete("survey:date", "1999-01-01"),
-            StringMapEntryAdd("check_date", nowAsCheckDateString()),
         ), changes)
     }
 

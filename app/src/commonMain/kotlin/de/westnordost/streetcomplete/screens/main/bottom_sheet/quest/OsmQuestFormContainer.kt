@@ -28,6 +28,7 @@ import de.westnordost.streetcomplete.data.osm.osmquests.Action
 import de.westnordost.streetcomplete.data.osm.osmquests.Answer
 import de.westnordost.streetcomplete.data.osm.osmquests.OsmElementQuestType
 import de.westnordost.streetcomplete.data.osm.osmquests.QuestAction
+import de.westnordost.streetcomplete.osm.updateCheckDateForExistence
 import de.westnordost.streetcomplete.osm.places.applyReplacePlaceTo
 import de.westnordost.streetcomplete.osm.places.getPlaceAsDisused
 import de.westnordost.streetcomplete.quests.shop_type.ShopGoneDialog
@@ -122,6 +123,7 @@ fun <T> OsmQuestFormContainer(
             is Answer<T> -> {
                 val changesBuilder = StringMapChangesBuilder(element.tags)
                 questType.applyAnswerTo(action.value, changesBuilder, geometry, element.timestampEdited)
+                element.updateCheckDateForExistence(changesBuilder)
                 val changes = changesBuilder.create()
                 onEdit(UpdateElementTagsAction(element, changes))
             }

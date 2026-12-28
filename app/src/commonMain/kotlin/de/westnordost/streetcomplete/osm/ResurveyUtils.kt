@@ -1,5 +1,11 @@
 package de.westnordost.streetcomplete.osm
 
+import de.westnordost.streetcomplete.data.osm.mapdata.Element
+import de.westnordost.streetcomplete.data.osm.mapdata.Node
+import de.westnordost.streetcomplete.data.osm.mapdata.Relation
+import de.westnordost.streetcomplete.data.osm.mapdata.Way
+import de.westnordost.streetcomplete.quests.existence.isThingWhoseExistenceIsResurveyed
+import de.westnordost.streetcomplete.osm.places.isPlaceOrDisusedPlace
 import de.westnordost.streetcomplete.util.ktx.systemTimeNow
 import de.westnordost.streetcomplete.util.ktx.toLocalDate
 import kotlinx.datetime.LocalDate
@@ -47,19 +53,15 @@ fun Tags.updateWithCheckDate(key: String, value: String) {
     updateCheckDateForKey(key)
 }
 
-/** Set/update solely the check date to today for the given [key], this also removes other less
- *  preferred check date keys. To avoid ambiguities, this also updates (existence) check date, if
- *  if set. */
+/** Set/update the check date for the given [key], removing less preferred check date keys. */
 fun Tags.updateCheckDateForKey(key: String) {
     setCheckDateForKey(key, systemTimeNow().toLocalDate())
 }
 
-/** Set the check date for the given [key]. To avoid ambiguities, this also updates (existence)
- *  check date, if set. */
+/** Set the check date for the given [key], removing less preferred check date keys. */
 fun Tags.setCheckDateForKey(key: String, date: LocalDate) {
     removeCheckDatesForKey(key)
     set("$SURVEY_MARK_KEY:$key", date.toCheckDateString())
-    if (hasCheckDate()) setCheckDate(date)
 }
 
 /** Return whether a check date is set for the given [key] */
@@ -81,6 +83,21 @@ fun Tags.removeCheckDatesForKey(key: String) {
  *  preferred check date keys for the entire item. */
 fun Tags.updateCheckDate() {
     setCheckDate(systemTimeNow().toLocalDate())
+}
+
+/** Update the check date if the element is a thing or place whose existence is resurveyed. */
+fun Element.updateCheckDateForExistence(tags: Tags) {
+    val updatedElement = when (this) {
+        is Node -> copy(tags = tags)
+        is Way -> copy(tags = tags)
+        is Relation -> copy(tags = tags)
+    }
+    if (tags.hasCheckDate() ||
+        updatedElement.isThingWhoseExistenceIsResurveyed() ||
+        updatedElement.isPlaceOrDisusedPlace()
+    ) {
+        tags.updateCheckDate()
+    }
 }
 
 /** Set the check date to the given [date] */
