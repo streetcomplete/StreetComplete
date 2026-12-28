@@ -1,8 +1,10 @@
 package de.westnordost.streetcomplete
 
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.ExperimentalComposeUiApi
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
 import de.westnordost.streetcomplete.util.error_reporting.CrashReportsUncaughtExceptionHandler
@@ -45,6 +47,8 @@ fun main(args: Array<String>) {
             icon = painterResource(Res.drawable.app_icon),
             minSize = DpSize(320.dp, 320.dp),
         ) {
+            val density = LocalDensity.current
+            SideEffect { desktopPixelRatio = density.density }
             ProvideDesktopMapPresentationHost(rememberNucleusMapPresentationHost()) {
                 App(
                     uri = uri,

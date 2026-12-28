@@ -45,12 +45,15 @@ import org.maplibre.compose.location.LocationPuckPlugin
 import org.maplibre.compose.map.MapRuntime
 import org.maplibre.compose.map.createMapRuntime
 import org.maplibre.compose.offline.offlineStorage
-import java.awt.GraphicsEnvironment
+import kotlin.concurrent.Volatile
 import java.util.prefs.Preferences
 
 /** Identifies the desktop app to the system, e.g. for the app's data directories and settings.
  *  Keep in sync with bundleID in desktopApp/build.gradle.kts */
 const val DESKTOP_APP_ID = "de.westnordost.streetcomplete.desktop"
+
+@Volatile
+var desktopPixelRatio: Float = 1f
 
 /** Services for the local development launcher; metadata is read directly from the checkout. */
 val desktopModule = module {
@@ -132,9 +135,7 @@ val desktopModule = module {
     } onClose { it?.close() }
 
     factory<MapTilesDownloader> {
-        val density = GraphicsEnvironment.getLocalGraphicsEnvironment()
-            .defaultScreenDevice.defaultConfiguration.defaultTransform.scaleX.toFloat()
-        MapLibreMapTilesDownloader(get<MapRuntime>().offlineStorage, density)
+        MapLibreMapTilesDownloader(get<MapRuntime>().offlineStorage) { desktopPixelRatio }
     }
 
     // background jobs
