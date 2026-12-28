@@ -432,6 +432,7 @@ fun MainScreen(
     }
 
     LaunchedEffect(locationProvider) {
+        locationState = LocationState.SEARCHING
         locationProvider.updates().collect { event ->
             when (event) {
                 is LocationEvent.Update -> {
@@ -452,7 +453,8 @@ fun MainScreen(
                         LocationUnavailableReason.ServicesDisabled -> LocationState.ALLOWED
                         LocationUnavailableReason.TemporarilyUnavailable -> LocationState.SEARCHING
                         LocationUnavailableReason.PermissionDenied -> LocationState.DENIED
-                        else -> null // unsupported or unclassified
+                        LocationUnavailableReason.Unsupported -> null
+                        else -> null // unclassified
                     }
 
                     tracks.clear()
