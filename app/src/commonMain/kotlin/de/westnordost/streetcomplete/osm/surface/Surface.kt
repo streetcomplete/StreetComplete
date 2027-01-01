@@ -59,7 +59,7 @@ enum class Surface(val osmValue: String?) {
         private val selectableValuesForWaysWithoutLaterite = listOf(
             // paved surfaces
             ASPHALT, PAVING_STONES, CONCRETE, CONCRETE_LANES,
-            SETT, UNHEWN_COBBLESTONE, GRASS_PAVER, WOOD, METAL,
+            SETT, UNHEWN_COBBLESTONE, GRASS_PAVER, WOOD, METAL, METAL_GRID,
             // unpaved surfaces
             COMPACTED, FINE_GRAVEL, GRAVEL, PEBBLES, WOODCHIPS,
             // ground surfaces
